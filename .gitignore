@@ -1,0 +1,7 @@
+# WikiLoop .gitignore
+results.tsv          # loop run history — untracked by design (autoresearch pattern)
+.env                 # API keys
+__pycache__/
+*.pyc
+logs/*.log
+.DS_Store
