@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/context-window-management.md](wiki/concepts/context-window-management.md) — Core techniques for managing AI model working memory to maintain consistent performance during extended conversations and coding sessions | concepts: context-window-management, token-budgeting, claude-code, session-management | confidence: 0.95
+- [wiki/concepts/chain-of-thought.md](wiki/concepts/chain-of-thought.md) — Technique where language models show step-by-step reasoning process to improve complex task performance | concepts: chain-of-thought, adaptive-thinking, extended-thinking, prompt-engineering | confidence: 0.95

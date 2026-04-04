@@ -9,6 +9,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -48,7 +49,12 @@
 
 
 
+
 ## Edges
+- chain-of-thought → prompt-engineering [EXTENDS]
+- adaptive-thinking → chain-of-thought [EXTENDS]
+- extended-thinking → chain-of-thought [EXTENDS]
+- chain-of-thought → agentic-workflows [EXTENDS]
 - context-window-management → token-budgeting [REQUIRES]
 - context-window-management → claude-code [EXTENDS]
 - context-window-management → session-management [EXTENDS]
@@ -240,6 +246,13 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- reasoning
+- step-by-step-analysis
+- multi-step-problems
+- claude-opus-4-6
+- thinking-block-management
+- self-verification
+- model-reasoning-capabilities
 - auto-compaction
 - context-degradation-analysis
 - session-segmentation

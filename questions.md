@@ -1,18 +1,18 @@
 # Research Questions
-Generated: 2026-04-04T15:58:48.572999+00:00
+Generated: 2026-04-04T16:59:00.474041+00:00
 
-1. What are the five domains of the Claude Certified Architect Foundation (CCAF) exam and what specific competencies does each domain assess?
-   *This directly addresses the lowest-scoring query (0.10) and would connect the isolated claude-certified-architect concept to missing domains like ccaf-domain3 and ccaf-domain4, filling critical gaps in certification coverage.*
+1. What is the Model Context Protocol (MCP) architecture and how does it enable standardized tool integration across AI applications?
+   *This directly addresses the weakest query (0.30 score) and would connect the isolated MCP concepts to the broader tool design and agentic workflow patterns.*
 
-2. How does the Model Context Protocol (MCP) differ from traditional tool use patterns, and what specific advantages does its client-server architecture provide for agentic workflows?
-   *This targets the second-lowest scoring query (0.20) while connecting the well-documented model-context-protocol concept to missing transport mechanisms, runtime capability discovery, and JSON-RPC messaging patterns.*
+2. How do Claude Code hooks integrate with production AI safety patterns and what are the security implications?
+   *This would bridge the gap between claude-hooks, production-ai-safety, and security-protocols concepts that currently exist as separate nodes with minimal connections.*
 
-3. What is the architectural difference between Claude Code subagents and orchestrators, and how do they handle context isolation and task delegation differently?
-   *This addresses the 0.20 scoring gap while bridging the existing claude-code-subagents concept to missing orchestration patterns, subagent-security-model, and agent-performance-monitoring concepts.*
+3. What are the core components and lifecycle stages of agentic loops in production AI systems?
+   *This would strengthen the foundational agentic-loop concept that multiple other domains depend on but is currently underspecified, connecting to tool-design, context-management, and autonomous-systems.*
 
-4. How does context management scale in production Claude systems, and what are the key strategies for handling context degradation, token budgeting, and multi-session workflows?
-   *This targets the 0.30 scoring weakness while connecting existing context-management concepts to critical missing gaps like context-degradation-analysis, token-counting-api, and multi-session-workflows.*
+4. How does context window management work at scale with 1M+ token limits and what optimization strategies prevent degradation?
+   *This would fill critical gaps around context-degradation-analysis, server-side-compaction, and thinking-block-management while connecting to cost-optimization patterns.*
 
-5. What are the security implications and implementation patterns for Claude hooks in production environments, including validation patterns and permission systems?
-   *This would strengthen the moderately-covered claude-hooks concept by connecting it to missing security-patterns, hook-validation-patterns, and permission-systems, creating a more complete security architecture framework.*
+5. What are the authentication and security frameworks required for multi-agent systems using MCP in production environments?
+   *This would connect the isolated security concepts (authentication, security-protocols, mcp-security-considerations) with the growing multi-agent orchestration patterns, addressing a major architectural gap.*
 
