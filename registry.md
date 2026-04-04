@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/chain-of-thought.md](wiki/concepts/chain-of-thought.md) — Technique where language models show step-by-step reasoning process to improve complex task performance | concepts: chain-of-thought, adaptive-thinking, extended-thinking, prompt-engineering | confidence: 0.95
+- [wiki/concepts/xml-tags.md](wiki/concepts/xml-tags.md) — XML tags for structuring complex prompts to reduce ambiguity and improve Claude's parsing | concepts: xml-tags, prompt-engineering | confidence: 0.95

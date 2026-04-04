@@ -10,6 +10,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -50,7 +51,9 @@
 
 
 
+
 ## Edges
+- xml-tags → prompt-engineering [EXTENDS]
 - chain-of-thought → prompt-engineering [EXTENDS]
 - adaptive-thinking → chain-of-thought [EXTENDS]
 - extended-thinking → chain-of-thought [EXTENDS]
@@ -246,6 +249,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- structured-prompting
+- few-shot-prompting
+- multi-document-processing
+- chain-of-thought
+- tool-use
 - reasoning
 - step-by-step-analysis
 - multi-step-problems

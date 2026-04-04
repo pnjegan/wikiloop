@@ -3,7 +3,8 @@ source: https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/
 ingested_at: 2026-04-04T16:58:01.839544+00:00
 file_type: url
 word_count: 5685
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T17:02:31.820793+00:00
 ---
 
 # Prompting best practices - Claude API Docs
