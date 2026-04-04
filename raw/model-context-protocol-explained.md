@@ -3,7 +3,8 @@ source: https://codilime.com/blog/model-context-protocol-explained/
 ingested_at: 2026-04-04T15:59:49.866867+00:00
 file_type: url
 word_count: 6346
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T16:09:34.951075+00:00
 ---
 
 # Model Context Protocol (MCP) explained: A practical technical overview for developers and architects

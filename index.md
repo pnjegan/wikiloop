@@ -39,7 +39,18 @@
 
 - [wiki/concepts/model-context-protocol.md](wiki/concepts/model-context-protocol.md) — The Model Context Protocol (MCP) is an open standard that solves the N×M integration problem by enabling AI applications to connect seamlessly with external data sources through a standardized client-server architecture with runtime capability discovery | concepts: model-context-protocol, n-m-integration-problem, client-server-architecture, runtime-capability-discovery, json-rpc-messaging, bidirectional-communication, tool-discovery, agentic-workflows | confidence: 0.95
 
+- [wiki/concepts/mcp-security-considerations.md](wiki/concepts/mcp-security-considerations.md) — Security threats and mitigations for Model Context Protocol implementations including confused deputy, token passthrough, session hijacking, prompt injection, and tool poisoning attacks | concepts: mcp-security-considerations, confused-deputy-problem, token-passthrough-vulnerability, session-hijacking, prompt-injection, tool-poisoning, supply-chain-attacks, defense-in-depth | confidence: 0.92
+
 ## Edges
+- mcp-security-considerations → model-context-protocol [EXTENDS]
+- confused-deputy-problem → authentication [REQUIRES]
+- token-passthrough-vulnerability → authentication [REQUIRES]
+- session-hijacking → security-protocols [REQUIRES]
+- prompt-injection → prompt-engineering [CONTRASTS]
+- tool-poisoning → supply-chain-attacks [EXTENDS]
+- defense-in-depth → security-protocols [EXTENDS]
+- mcp-security-considerations → authentication [REQUIRES]
+- mcp-security-considerations → security-protocols [REQUIRES]
 - model-context-protocol → tool-design [EXTENDS]
 - model-context-protocol → autonomous-systems [REQUIRES]
 - model-context-protocol → json-rpc-messaging [REQUIRES]
@@ -163,6 +174,16 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- oauth-security
+- transport-security
+- supply-chain-attacks
+- tls-configuration
+- certificate-validation
+- rbac-patterns
+- just-in-time-access
+- anomaly-detection
+- incident-response
+- security-architecture-reviews
 - json-rpc-messaging
 - runtime-capability-discovery
 - n-m-integration-problem
