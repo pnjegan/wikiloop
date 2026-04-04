@@ -3,7 +3,8 @@ source: https://www.verdent.ai/guides/claude-code-1m-context-window
 ingested_at: 2026-04-04T14:23:32.681039+00:00
 file_type: url
 word_count: 2637
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T14:35:00.098698+00:00
 ---
 
 # Claude Code 1M Context: What It Unlocks for Large Codebases - Verdent Guides

@@ -31,7 +31,13 @@
 
 
 
+- [wiki/concepts/claude-code-1m-context.md](wiki/concepts/claude-code-1m-context.md) — Claude Code's 1M token context window enables full repository analysis and cross-file reasoning without manual context management | concepts: claude-code-1m-context, context-window-management, prompt-caching, token-budgeting | confidence: 0.95
+
 ## Edges
+- claude-code-1m-context → context-window-management [EXTENDS]
+- claude-code-1m-context → prompt-caching [REQUIRES]
+- claude-code-1m-context → token-budgeting [REQUIRES]
+- claude-code-1m-context → claude-code [EXTENDS]
 - cca-f-exam-structure → ccaf-certification [EXTENDS]
 - cca-f-exam-structure → anthropic-certification [EXTENDS]
 - cca-f-exam-structure → agentic-loop [REQUIRES]
@@ -126,6 +132,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- cross-file-reasoning
+- large-codebase-analysis
+- rag-replacement-patterns
+- context-degradation-analysis
 - anthropic-certification
 - exam-preparation-strategies
 - production-architecture-patterns

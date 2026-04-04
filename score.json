@@ -1,8 +1,8 @@
 {
-  "coverage": 0.7826,
+  "coverage": 0.8261,
   "consistency": 0.9286,
-  "gap": 0.35,
-  "total": 0.7255,
+  "gap": 0.375,
+  "total": 0.7492,
   "details": {
     "raw_files": 23,
     "canonical_concepts": 14,
@@ -20,7 +20,7 @@
       },
       {
         "query": "What is MCP and how does it differ from regular tool use?",
-        "confidence": 0.1,
+        "confidence": 0.2,
         "snippets_found": 3
       },
       {
@@ -30,17 +30,17 @@
       },
       {
         "query": "How does prompt caching reduce costs in production systems?",
-        "confidence": 0.8,
+        "confidence": 0.7,
         "snippets_found": 3
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.1,
+        "confidence": 0.2,
         "snippets_found": 3
       },
       {
         "query": "How do hooks work in Claude Code?",
-        "confidence": 0.7,
+        "confidence": 0.8,
         "snippets_found": 3
       },
       {
@@ -50,5 +50,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-04T14:34:27.017680+00:00"
+  "scored_at": "2026-04-04T14:35:11.712958+00:00"
 }
