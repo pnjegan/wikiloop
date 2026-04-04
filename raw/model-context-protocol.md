@@ -3,7 +3,8 @@ source: https://en.wikipedia.org/wiki/Model_Context_Protocol
 ingested_at: 2026-04-04T15:59:34.904785+00:00
 file_type: url
 word_count: 1156
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T16:12:59.228971+00:00
 ---
 
 # Model Context Protocol - Wikipedia

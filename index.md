@@ -40,7 +40,14 @@
 
 
 
+- [wiki/concepts/model-context-protocol.md](wiki/concepts/model-context-protocol.md) — Open standard framework by Anthropic for standardizing AI system integration with external tools and data sources, solving the N×M integration problem | concepts: model-context-protocol, tool-design, autonomous-systems, json-rpc-messaging, n-m-integration-problem, agentic-workflows | confidence: 0.95
+
 ## Edges
+- model-context-protocol → tool-design [EXTENDS]
+- model-context-protocol → autonomous-systems [REQUIRES]
+- model-context-protocol → json-rpc-messaging [REQUIRES]
+- model-context-protocol → n-m-integration-problem [CONTRASTS]
+- agentic-workflows → model-context-protocol [REQUIRES]
 - claude-code-hooks-production-patterns → claude-code [EXTENDS]
 - claude-code-hooks-production-patterns → event-driven-programming [EXTENDS]
 - claude-code-hooks-production-patterns → production-ai-reliability [REQUIRES]
@@ -196,6 +203,15 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- language-server-protocol
+- anthropic-claude
+- openai-function-calling
+- chatgpt-plugins
+- agentic-ai-foundation
+- linux-foundation
+- prompt-injection-vulnerabilities
+- security-frameworks
+- openapi-specification
 - hook-testing-patterns
 - hook-debugging-strategies
 - enterprise-hook-governance
