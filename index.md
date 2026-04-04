@@ -42,7 +42,15 @@
 
 - [wiki/concepts/model-context-protocol.md](wiki/concepts/model-context-protocol.md) — Open standard framework by Anthropic for standardizing AI system integration with external tools and data sources, solving the N×M integration problem | concepts: model-context-protocol, tool-design, autonomous-systems, json-rpc-messaging, n-m-integration-problem, agentic-workflows | confidence: 0.95
 
+- [wiki/concepts/claude-code-safety-patterns.md](wiki/concepts/claude-code-safety-patterns.md) — Comprehensive 4-layer security model for Claude Code AI tool execution with defense-in-depth, threat detection, and production safety patterns | concepts: claude-code-safety-patterns, defense-in-depth, threat-detection-patterns, production-ai-safety, hook-security-system | confidence: 0.95
+
 ## Edges
+- claude-code-safety-patterns → claude-hooks [REQUIRES]
+- claude-code-safety-patterns → production-ai-reliability [EXTENDS]
+- claude-code-safety-patterns → defense-in-depth [EXTENDS]
+- threat-detection-patterns → security-protocols [EXTENDS]
+- production-ai-safety → cost-optimization [REQUIRES]
+- hook-security-system → event-driven-programming [EXTENDS]
 - model-context-protocol → tool-design [EXTENDS]
 - model-context-protocol → autonomous-systems [REQUIRES]
 - model-context-protocol → json-rpc-messaging [REQUIRES]
@@ -203,6 +211,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- threat-intelligence-databases
+- os-level-sandboxing
+- ai-security-frameworks
+- production-deployment-patterns
 - language-server-protocol
 - anthropic-claude
 - openai-function-calling
