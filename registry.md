@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/agent-development-lifecycle.md](wiki/concepts/agent-development-lifecycle.md) — specialized methodology adapting SDLC principles for autonomous AI agents with five phases from ideation to continuous monitoring | concepts: agent-development-lifecycle, autonomous-systems, prompt-engineering, testing-validation, continuous-monitoring | confidence: 0.95
+- [wiki/concepts/building-effective-agents.md](wiki/concepts/building-effective-agents.md) — Comprehensive guide to building production AI agents from simple workflows to autonomous systems | concepts: building-effective-agents, agentic-systems, augmented-llm, prompt-chaining, routing-workflow, parallelization-workflow, orchestrator-workers, evaluator-optimizer, autonomous-agents, tool-design-principles, agent-computer-interface | confidence: 0.92

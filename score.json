@@ -1,8 +1,8 @@
 {
-  "coverage": 0.7907,
+  "coverage": 0.814,
   "consistency": 0.8421,
   "gap": 0.6583,
-  "total": 0.7756,
+  "total": 0.7849,
   "details": {
     "raw_files": 43,
     "canonical_concepts": 19,
@@ -20,7 +20,7 @@
       },
       {
         "query": "What is MCP and how does it differ from regular tool use?",
-        "confidence": 0.8,
+        "confidence": 0.7,
         "snippets_found": 5
       },
       {
@@ -65,10 +65,10 @@
       },
       {
         "query": "What are slash commands in Claude Code and how do you create them?",
-        "confidence": 0.0,
+        "confidence": 0.1,
         "snippets_found": 5
       }
     ]
   },
-  "scored_at": "2026-04-04T17:03:40.295009+00:00"
+  "scored_at": "2026-04-04T17:04:43.785328+00:00"
 }

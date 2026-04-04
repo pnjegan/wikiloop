@@ -3,7 +3,8 @@ source: https://www.anthropic.com/engineering/building-effective-agents
 ingested_at: 2026-04-04T16:57:19.231112+00:00
 file_type: url
 word_count: 2737
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T17:04:25.420742+00:00
 ---
 
 # Building Effective AI Agents \ Anthropic

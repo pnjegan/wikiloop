@@ -12,6 +12,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -54,7 +55,23 @@
 
 
 
+
 ## Edges
+- building-effective-agents → agentic-workflows [EXTENDS]
+- building-effective-agents → autonomous-systems [EXTENDS]
+- building-effective-agents → tool-design [REQUIRES]
+- agentic-systems → autonomous-systems [EXTENDS]
+- augmented-llm → model-context-protocol [REQUIRES]
+- augmented-llm → tool-design [REQUIRES]
+- prompt-chaining → prompt-engineering [EXTENDS]
+- routing-workflow → cost-optimization [EXTENDS]
+- parallelization-workflow → parallel-task-execution [EXTENDS]
+- orchestrator-workers → claude-code-subagents [EXTENDS]
+- evaluator-optimizer → evaluation-driven-development [EXTENDS]
+- autonomous-agents → agentic-loop [EXTENDS]
+- autonomous-agents → tool-design [REQUIRES]
+- tool-design-principles → model-context-protocol [EXTENDS]
+- agent-computer-interface → tool-design [EXTENDS]
 - agent-development-lifecycle → autonomous-systems [EXTENDS]
 - agent-development-lifecycle → prompt-engineering [REQUIRES]
 - agent-development-lifecycle → testing-validation [REQUIRES]
@@ -255,6 +272,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- workflow-orchestration
+- agent-evaluation-metrics
+- production-agent-monitoring
+- agent-error-recovery
 - human-agent-collaboration
 - non-deterministic-testing
 - agentic-goal-definition
