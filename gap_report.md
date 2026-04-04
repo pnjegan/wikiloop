@@ -1,5 +1,5 @@
 # Gap Report
-Generated: 2026-04-04T16:13:52.651227+00:00
+Generated: 2026-04-04T16:13:52.672070+00:00
 ## Unanswered or Weak Queries
 - **0.10** — What are the five domains of the CCAF exam? (3 snippets)
 - **0.20** — What is the difference between subagents and orchestrators? (3 snippets)

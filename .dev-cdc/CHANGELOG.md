@@ -150,3 +150,6 @@ File: /root/wikiloop/raw/ccaf-domain5-context-management.md
 - Remaining weak gaps: hooks (0.10), subagents (0.20), MCP (0.30), context management (0.30)
   Why deferred: Need more seed content in raw/
 - WikiScore: **0.7812** (coverage=1.00, consistency=0.79, gap=0.43)
+## 2026-04-04 16:14 - auto-stamp
+File: /root/wikiloop/CLAUDE.md
+---
