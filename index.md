@@ -17,6 +17,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -64,7 +65,13 @@
 
 
 
+
 ## Edges
+- token-limits-context-windows → context-management [EXTENDS]
+- token-limits-context-windows → tokenization [REQUIRES]
+- token-limits-context-windows → cost-optimization [EXTENDS]
+- rag → chunking-strategies [REQUIRES]
+- chunking-strategies → context-management [EXTENDS]
 - claude-code-settings → claude-code [EXTENDS]
 - claude-code-settings → enterprise-security-policies [REQUIRES]
 - claude-code-settings → authentication-configuration [EXTENDS]
@@ -302,6 +309,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- context-rot-analysis
+- transformer-scaling-architecture
+- vector-database-optimization
+- token-cost-modeling
 - settings-validation
 - configuration-schema
 - settings-migration

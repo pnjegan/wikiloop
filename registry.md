@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-code-settings.md](wiki/concepts/claude-code-settings.md) — comprehensive configuration system for Claude Code with hierarchical settings, security controls, and enterprise management features | concepts: claude-code-settings, hierarchical-configuration, enterprise-security-policies, managed-settings, authentication-configuration | confidence: 0.95
+- [wiki/concepts/token-limits-context-windows.md](wiki/concepts/token-limits-context-windows.md) — Technical constraints and management strategies for LLM context windows and token limits | concepts: token-limits-context-windows, tokenization, context-management, rag, chunking-strategies, cost-optimization | confidence: 0.95
