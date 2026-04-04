@@ -4,56 +4,41 @@
 <!-- Maintained by index.py — do not edit manually -->
 
 ## Entries
-- [wiki/concepts/agentic-loop.md](wiki/concepts/agentic-loop.md) — Core iterative decision-making cycle enabling autonomous tool use in AI agents through read-decide-execute-evaluate-continue steps | concepts: agentic-loop, tool-design, prompt-engineering | confidence: 0.95
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
-- [wiki/concepts/claude-agentic-loop.md](wiki/concepts/claude-agentic-loop.md) — Claude's specific iterative mechanism for autonomous tool use through read-decide-execute-evaluate-continue cycles | concepts: agentic-loop, tool-design, prompt-engineering, autonomous-systems, decision-theory | confidence: 0.93
 
-- [wiki/syntheses/how-does-prompt-caching-reduce-costs.md](wiki/syntheses/how-does-prompt-caching-reduce-costs.md) — Cost optimization technique storing frequently used prompt prefixes to reduce LLM computational overhead by up to 90% | concepts: prompt-engineering | confidence: 0.88
 
-- [wiki/syntheses/what-are-claude-hooks.md](wiki/syntheses/what-are-claude-hooks.md) — Event-driven shell commands automatically triggered by Claude Code events for development workflow automation | concepts: tool-design | confidence: 0.78
 
-- [wiki/concepts/ccaf-domain1-agentic-loop-lifecycle.md](wiki/concepts/ccaf-domain1-agentic-loop-lifecycle.md) — CCAF exam domain covering agentic loop lifecycle patterns, tool processing, hooks, and subagent architectures | concepts: agentic-loop, tool-design, autonomous-systems | confidence: 0.91
 
-- [wiki/concepts/ccaf-domain2-tool-design.md](wiki/concepts/ccaf-domain2-tool-design.md) — CCAF exam domain covering tool design principles and Model Context Protocol for reliable Claude-tool interactions | concepts: ccaf-domain2-tool-design, tool-design, mcp, json-schema | confidence: 0.94
 
-- [wiki/concepts/ccaf-domain5-context-management.md](wiki/concepts/ccaf-domain5-context-management.md) — CCAF exam domain covering context window resource management, prompt caching optimization, and strategic information disclosure patterns for efficient Claude usage at scale | concepts: ccaf-domain5-context-management, context-management, prompt-caching, progressive-disclosure, subagent-patterns | confidence: 0.94
 
-- [wiki/concepts/anthropic-docs-404.md](wiki/concepts/anthropic-docs-404.md) — 404 error from Anthropic's expected agents documentation URL indicating missing or moved content | concepts: anthropic-docs-404 | confidence: 0.85
 
-- [wiki/concepts/model-context-protocol.md](wiki/concepts/model-context-protocol.md) — Communication standard enabling AI models to securely access external data sources and tools through standardized protocol interfaces | concepts: model-context-protocol, tool-design, autonomous-systems | confidence: 0.92
 
-- [wiki/concepts/llm-gateway.md](wiki/concepts/llm-gateway.md) — Centralized proxy layer providing unified access control, monitoring, and routing for language model interactions | concepts: llm-gateway, authentication, cost-optimization, api-integration, security-protocols | confidence: 0.94
 
-- [wiki/concepts/model-context-protocol-definition.md](wiki/concepts/model-context-protocol-definition.md) — Standardized communication protocol enabling AI models to securely access external data sources and tools through unified interface patterns | concepts: model-context-protocol-definition, tool-design, autonomous-systems | confidence: 0.92
 
-- [wiki/concepts/prompt-engineering-overview.md](wiki/concepts/prompt-engineering-overview.md) — Systematic approach to designing and refining prompts with clear success criteria, empirical testing, and multiple optimization techniques | concepts: prompt-engineering, success-criteria, empirical-testing | confidence: 0.94
 
-- [wiki/concepts/prompt-caching.md](wiki/concepts/prompt-caching.md) — Cost optimization technique storing frequently used prompt prefixes to reduce LLM computational overhead and costs through automatic or explicit cache breakpoints | concepts: prompt-caching, cost-optimization, prompt-engineering, api-integration | confidence: 0.94
 
-- [wiki/concepts/mcp-repository.md](wiki/concepts/mcp-repository.md) — Official MCP repository containing specification, schema, and documentation with TypeScript-first schema approach | concepts: mcp-repository, model-context-protocol, json-schema, typescript-schema | confidence: 0.92
 
-- [wiki/concepts/sdk-mcp-integration.md](wiki/concepts/sdk-mcp-integration.md) — Claude SDK's native MCP integration enabling external tool connectivity through stdio, HTTP/SSE, and custom server patterns with permission-based security | concepts: sdk-mcp-integration, model-context-protocol, tool-design, authentication, permission-systems | confidence: 0.94
 
-- [wiki/concepts/claude-code-subagents.md](wiki/concepts/claude-code-subagents.md) — Specialized AI assistants within Claude Code that handle specific tasks in isolated contexts with custom prompts, tool restrictions, and independent permissions | concepts: claude-code-subagents, tool-design, context-management, autonomous-systems, permission-systems | confidence: 0.94
 
-- [wiki/concepts/tool-use.md](wiki/concepts/tool-use.md) — Claude's capability to call developer-defined or Anthropic-provided functions, enabling autonomous agent behaviors through client-side or server-side tool execution | concepts: tool-use, agentic-loop, autonomous-systems, model-context-protocol, claude-api | confidence: 0.94
 
-- [wiki/concepts/writing-tools-for-agents.md](wiki/concepts/writing-tools-for-agents.md) — Comprehensive guide to designing and optimizing tools for AI agents through evaluation-driven development and agent-specific design principles | concepts: writing-tools-for-agents, tool-design, model-context-protocol, agentic-loop, context-management, prompt-engineering, evaluation-driven-development | confidence: 0.94
 
-- [wiki/concepts/claude-hooks.md](wiki/concepts/claude-hooks.md) — User-defined event handlers that execute automatically at specific points in Claude Code's lifecycle for automation and customization through shell commands, HTTP endpoints, LLM prompts, or agentic verification | concepts: claude-hooks, event-driven-programming, development-automation, claude-code | confidence: 0.94
 
-- [wiki/concepts/context-window-management.md](wiki/concepts/context-window-management.md) — Strategic practice of handling token capacity and memory limitations in Claude's API interactions through compaction, context awareness, and specialized token management techniques | concepts: context-window-management, context-awareness, token-budgeting, context-rot, server-side-compaction, thinking-block-management | confidence: 0.94
 
-- [wiki/concepts/claude-code-subagents-task-delegation.md](wiki/concepts/claude-code-subagents-task-delegation.md) — Claude Code subagents enable autonomous task delegation through specialized AI assistants operating in isolated contexts with domain expertise | concepts: claude-code-subagents-task-delegation, autonomous-task-delegation, context-isolation, specialized-agents | confidence: 0.94
 
-- [wiki/concepts/smol-ai-news-newsletter-format.md](wiki/concepts/smol-ai-news-newsletter-format.md) — Comprehensive AI news aggregation format synthesizing technical discussions from Reddit, Discord, and Twitter | concepts: smol-ai-news-newsletter-format, ai-news-aggregation, information-synthesis, community-curation | confidence: 0.92
 
-- [wiki/papers/browsesafe-prompt-injection-prevention.md](wiki/papers/browsesafe-prompt-injection-prevention.md) — Comprehensive security framework addressing prompt injection vulnerabilities in AI browser agents through realistic benchmarking and multi-layered defense strategies | concepts: prompt-injection-defense, ai-browser-agents, security-benchmarking, defense-in-depth | confidence: 0.94
 
-- [wiki/syntheses/parental-ai-literacy-guide.md](wiki/syntheses/parental-ai-literacy-guide.md) — Comprehensive framework for parents navigating children's AI use during critical developmental windows when teenage brains learn fundamental relationship and thinking patterns | concepts: parental-ai-literacy, cognitive-offloading, validation-feedback-loops, human-ai-collaboration | confidence: 0.94
+
 
 ## Edges
+- cca-f-exam-structure → ccaf-certification [EXTENDS]
+- cca-f-exam-structure → anthropic-certification [EXTENDS]
+- cca-f-exam-structure → agentic-loop [REQUIRES]
+- cca-f-exam-structure → tool-design [REQUIRES]
+- cca-f-exam-structure → prompt-engineering [REQUIRES]
+- cca-f-exam-structure → context-management [REQUIRES]
+- cca-f-exam-structure → model-context-protocol [REQUIRES]
 - parental-ai-literacy → prompt-engineering [REQUIRES]
 - cognitive-offloading → context-management [CONTRASTS]
 - validation-feedback-loops → evaluation-driven-development [CONTRASTS]
@@ -141,6 +126,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- anthropic-certification
+- exam-preparation-strategies
+- production-architecture-patterns
+- enterprise-claude-deployment
 - teenage-brain-development
 - ai-pattern-matching
 - social-skill-atrophy

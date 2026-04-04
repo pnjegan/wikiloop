@@ -3,7 +3,8 @@ source: https://www.ai.cc/blogs/claude-certified-architect-foundations-cca-f-exa
 ingested_at: 2026-04-04T14:23:54.548771+00:00
 file_type: url
 word_count: 934
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T14:34:14.761834+00:00
 ---
 
 # Claude Certified Architect (CCA-F) 2026: Exam Guide & Prep Strategy - AICC - AI.cc

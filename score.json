@@ -1,8 +1,8 @@
 {
-  "coverage": 0.6957,
-  "consistency": 0.8571,
-  "gap": 0.3875,
-  "total": 0.6751,
+  "coverage": 0.7826,
+  "consistency": 0.9286,
+  "gap": 0.35,
+  "total": 0.7255,
   "details": {
     "raw_files": 23,
     "canonical_concepts": 14,
@@ -20,17 +20,17 @@
       },
       {
         "query": "What is MCP and how does it differ from regular tool use?",
-        "confidence": 0.2,
+        "confidence": 0.1,
         "snippets_found": 3
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 0.2,
+        "confidence": 0.0,
         "snippets_found": 3
       },
       {
         "query": "How does prompt caching reduce costs in production systems?",
-        "confidence": 0.7,
+        "confidence": 0.8,
         "snippets_found": 3
       },
       {
@@ -40,7 +40,7 @@
       },
       {
         "query": "How do hooks work in Claude Code?",
-        "confidence": 0.8,
+        "confidence": 0.7,
         "snippets_found": 3
       },
       {
@@ -50,5 +50,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-04T14:27:53.259876+00:00"
+  "scored_at": "2026-04-04T14:34:27.017680+00:00"
 }
