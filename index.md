@@ -19,7 +19,63 @@
 
 - [wiki/concepts/ccaf-domain5-context-management.md](wiki/concepts/ccaf-domain5-context-management.md) — CCAF exam domain covering context window resource management, prompt caching optimization, and strategic information disclosure patterns for efficient Claude usage at scale | concepts: ccaf-domain5-context-management, context-management, prompt-caching, progressive-disclosure, subagent-patterns | confidence: 0.94
 
+- [wiki/concepts/anthropic-docs-404.md](wiki/concepts/anthropic-docs-404.md) — 404 error from Anthropic's expected agents documentation URL indicating missing or moved content | concepts: anthropic-docs-404 | confidence: 0.85
+
+- [wiki/concepts/model-context-protocol.md](wiki/concepts/model-context-protocol.md) — Communication standard enabling AI models to securely access external data sources and tools through standardized protocol interfaces | concepts: model-context-protocol, tool-design, autonomous-systems | confidence: 0.92
+
+- [wiki/concepts/llm-gateway.md](wiki/concepts/llm-gateway.md) — Centralized proxy layer providing unified access control, monitoring, and routing for language model interactions | concepts: llm-gateway, authentication, cost-optimization, api-integration, security-protocols | confidence: 0.94
+
+- [wiki/concepts/model-context-protocol-definition.md](wiki/concepts/model-context-protocol-definition.md) — Standardized communication protocol enabling AI models to securely access external data sources and tools through unified interface patterns | concepts: model-context-protocol-definition, tool-design, autonomous-systems | confidence: 0.92
+
+- [wiki/concepts/prompt-engineering-overview.md](wiki/concepts/prompt-engineering-overview.md) — Systematic approach to designing and refining prompts with clear success criteria, empirical testing, and multiple optimization techniques | concepts: prompt-engineering, success-criteria, empirical-testing | confidence: 0.94
+
+- [wiki/concepts/prompt-caching.md](wiki/concepts/prompt-caching.md) — Cost optimization technique storing frequently used prompt prefixes to reduce LLM computational overhead and costs through automatic or explicit cache breakpoints | concepts: prompt-caching, cost-optimization, prompt-engineering, api-integration | confidence: 0.94
+
+- [wiki/concepts/mcp-repository.md](wiki/concepts/mcp-repository.md) — Official MCP repository containing specification, schema, and documentation with TypeScript-first schema approach | concepts: mcp-repository, model-context-protocol, json-schema, typescript-schema | confidence: 0.92
+
+- [wiki/concepts/sdk-mcp-integration.md](wiki/concepts/sdk-mcp-integration.md) — Claude SDK's native MCP integration enabling external tool connectivity through stdio, HTTP/SSE, and custom server patterns with permission-based security | concepts: sdk-mcp-integration, model-context-protocol, tool-design, authentication, permission-systems | confidence: 0.94
+
+- [wiki/concepts/claude-code-subagents.md](wiki/concepts/claude-code-subagents.md) — Specialized AI assistants within Claude Code that handle specific tasks in isolated contexts with custom prompts, tool restrictions, and independent permissions | concepts: claude-code-subagents, tool-design, context-management, autonomous-systems, permission-systems | confidence: 0.94
+
+- [wiki/concepts/tool-use.md](wiki/concepts/tool-use.md) — Claude's capability to call developer-defined or Anthropic-provided functions, enabling autonomous agent behaviors through client-side or server-side tool execution | concepts: tool-use, agentic-loop, autonomous-systems, model-context-protocol, claude-api | confidence: 0.94
+
+- [wiki/concepts/writing-tools-for-agents.md](wiki/concepts/writing-tools-for-agents.md) — Comprehensive guide to designing and optimizing tools for AI agents through evaluation-driven development and agent-specific design principles | concepts: writing-tools-for-agents, tool-design, model-context-protocol, agentic-loop, context-management, prompt-engineering, evaluation-driven-development | confidence: 0.94
+
 ## Edges
+- writing-tools-for-agents → tool-design [EXTENDS]
+- writing-tools-for-agents → model-context-protocol [REQUIRES]
+- writing-tools-for-agents → agentic-loop [REQUIRES]
+- writing-tools-for-agents → context-management [EXTENDS]
+- writing-tools-for-agents → prompt-engineering [REQUIRES]
+- writing-tools-for-agents → evaluation-driven-development [EXTENDS]
+- tool-use → agentic-loop [EXTENDS]
+- tool-use → autonomous-systems [EXTENDS]
+- tool-use → model-context-protocol [EXTENDS]
+- tool-use → claude-api [REQUIRES]
+- claude-code-subagents → tool-design [REQUIRES]
+- claude-code-subagents → context-management [EXTENDS]
+- claude-code-subagents → autonomous-systems [EXTENDS]
+- claude-code-subagents → permission-systems [REQUIRES]
+- sdk-mcp-integration → model-context-protocol [REQUIRES]
+- sdk-mcp-integration → tool-design [EXTENDS]
+- sdk-mcp-integration → authentication [REQUIRES]
+- sdk-mcp-integration → permission-systems [EXTENDS]
+- mcp-repository → model-context-protocol [EXTENDS]
+- mcp-repository → json-schema [REQUIRES]
+- mcp-repository → typescript-schema [REQUIRES]
+- prompt-caching → cost-optimization [EXTENDS]
+- prompt-caching → prompt-engineering [REQUIRES]
+- prompt-caching → api-integration [REQUIRES]
+- prompt-engineering → success-criteria [REQUIRES]
+- prompt-engineering → empirical-testing [REQUIRES]
+- model-context-protocol-definition → tool-design [EXTENDS]
+- model-context-protocol-definition → autonomous-systems [REQUIRES]
+- llm-gateway → cost-optimization [EXTENDS]
+- llm-gateway → api-integration [REQUIRES]
+- llm-gateway → authentication [EXTENDS]
+- llm-gateway → security-protocols [REQUIRES]
+- model-context-protocol → tool-design [EXTENDS]
+- model-context-protocol → autonomous-systems [REQUIRES]
 - ccaf-domain5-context-management → context-management [EXTENDS]
 - ccaf-domain5-context-management → prompt-caching [EXTENDS]
 - ccaf-domain5-context-management → progressive-disclosure [EXTENDS]
@@ -45,6 +101,66 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- swe-bench-verified
+- agent-affordances
+- token-efficiency-optimization
+- tool-consolidation-patterns
+- strict-tool-use
+- tool-schema-design
+- tool-execution-security
+- lab-bench
+- swe-bench
+- json-schema
+- bash-tools
+- text-editor-tools
+- web-search
+- code-execution
+- web-fetch
+- tool-search
+- background-tasks
+- subagent-delegation
+- git-worktree-isolation
+- agent-memory-persistence
+- hook-validation-patterns
+- claude-code
+- mcp-servers
+- haiku-model
+- sonnet-model
+- opus-model
+- stdio-transport
+- sse-transport
+- oauth-integration
+- context-window-optimization
+- mintlify
+- mit-license
+- open-source-protocols
+- cache-invalidation
+- token-budgeting
+- performance-monitoring
+- workspace-isolation
+- xml-structuring
+- role-prompting
+- thinking-techniques
+- prompt-chaining
+- claude-console
+- prompt-generator
+- latency-optimization
+- model-selection
+- protocol-specifications
+- mcp-implementation
+- security-patterns
+- vault-integration
+- jwt-authentication
+- compliance-logging
+- litellm
+- load-balancing
+- failover-mechanisms
+- api-integration
+- security-protocols
+- transport-mechanisms
+- agent-development
+- third-party-integrations
+- anthropic-documentation
 - cost-optimization
 - latency-management
 - token-budgeting

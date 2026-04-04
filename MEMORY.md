@@ -1,11 +1,11 @@
 # WikiLoop Memory
 
 ## CURRENT_STATE
-- WikiScore: 0.7188 (coverage=1.00, consistency=0.64, gap=0.38)
-- Articles: 4 (wiki/concepts/)
-- Raw docs: 4 (raw/)
-- Last loop: 2026-04-04 dry_run 3 articles compiled, 0.2750 → 0.7188
-- Known gaps: MCP (0.20), prompt caching (0.20), subagents (0.10)
+- WikiScore: 0.7812 (coverage=1.00, consistency=0.79, gap=0.43)
+- Articles: 10 (wiki/concepts/)
+- Raw docs: 10 (raw/)
+- Last loop: 2026-04-04 cleanup + re-score, deleted 5 garbage raw/wiki files, 0.7188 → 0.7812
+- Known gaps: hooks (0.10), subagents (0.20), MCP (0.30), context mgmt (0.30)
 
 ## ARCHITECTURE_DECISIONS
 - score.py never imports compile.py — Goodhart's Law
@@ -14,7 +14,7 @@
 - DuckDuckGo not Exa — zero external service dependencies
 - Flat files not database — files are the database, agent is query engine
 - MIT license — community moat beats product moat
-- dry_run: true by default — nothing autonomous until human flips it
+- dry_run: false — flipped 2026-04-04, loop commits are real now
 
 ## NEXT_ACTIONS
 1. Add real CCAF prep content to raw/ (at least 10 documents)

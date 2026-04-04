@@ -1,16 +1,16 @@
 {
   "coverage": 1.0,
-  "consistency": 0.6429,
-  "gap": 0.375,
-  "total": 0.7188,
+  "consistency": 0.7857,
+  "gap": 0.425,
+  "total": 0.7812,
   "details": {
-    "raw_files": 4,
+    "raw_files": 10,
     "canonical_concepts": 14,
     "test_queries": 8,
     "gap_details": [
       {
         "query": "What is the agentic loop and how does it work in Claude?",
-        "confidence": 0.8,
+        "confidence": 0.7,
         "snippets_found": 3
       },
       {
@@ -20,22 +20,22 @@
       },
       {
         "query": "What is MCP and how does it differ from regular tool use?",
-        "confidence": 0.2,
+        "confidence": 0.3,
         "snippets_found": 3
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 0.6,
+        "confidence": 0.4,
         "snippets_found": 3
       },
       {
         "query": "How does prompt caching reduce costs in production systems?",
-        "confidence": 0.2,
+        "confidence": 0.7,
         "snippets_found": 3
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.1,
+        "confidence": 0.2,
         "snippets_found": 3
       },
       {
@@ -50,5 +50,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-04T11:04:37.264501+00:00"
+  "scored_at": "2026-04-04T14:04:10.278657+00:00"
 }

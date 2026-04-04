@@ -62,7 +62,7 @@
     "index_max_tokens": 4000
   },
 
-  "dry_run": true,
+  "dry_run": false,
 
   "_build_order": [
     "1. llm.py       — LLM interface (one function, swappable)",
