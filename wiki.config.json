@@ -20,7 +20,12 @@
     "constitutional-ai",
     "RAG",
     "fine-tuning",
-    "evaluations"
+    "evaluations",
+    "model-spec",
+    "chain-of-thought",
+    "xml-prompting",
+    "slash-commands",
+    "claude-code-memory"
   ],
 
   "scorer_weights": {
@@ -45,7 +50,11 @@
     "How does prompt caching reduce costs in production systems?",
     "What is the difference between subagents and orchestrators?",
     "How do hooks work in Claude Code?",
-    "What is context management and why does it matter at scale?"
+    "What is context management and why does it matter at scale?",
+    "What is CLAUDE.md and how does it control Claude Code behaviour?",
+    "How does chain of thought prompting improve Claude reasoning?",
+    "What is Constitutional AI and how does it shape Claude values?",
+    "What are slash commands in Claude Code and how do you create them?"
   ],
 
   "schedules": {
