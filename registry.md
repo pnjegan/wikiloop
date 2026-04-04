@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/papers/constitutional-ai.md](wiki/papers/constitutional-ai.md) — AI training methodology using self-supervision and constitutional principles to improve harmlessness without human oversight | concepts: constitutional-ai, rlaif, ai-safety, self-supervision, preference-learning | confidence: 0.95
+- [wiki/concepts/rag-long-context-integration.md](wiki/concepts/rag-long-context-integration.md) — Hybrid approach combining RAG retrieval with long context models to optimize precision, cost, and performance in enterprise AI systems | concepts: rag, context-window-management, token-budgeting, cost-optimization, multi-document-reasoning | confidence: 0.93

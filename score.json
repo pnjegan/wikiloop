@@ -1,8 +1,8 @@
 {
-  "coverage": 0.9535,
+  "coverage": 0.9767,
   "consistency": 0.9474,
-  "gap": 0.6208,
-  "total": 0.8682,
+  "gap": 0.6625,
+  "total": 0.8879,
   "details": {
     "raw_files": 43,
     "canonical_concepts": 19,
@@ -15,12 +15,12 @@
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.8,
+        "confidence": 0.85,
         "snippets_found": 5
       },
       {
         "query": "What is MCP and how does it differ from regular tool use?",
-        "confidence": 0.3,
+        "confidence": 0.7,
         "snippets_found": 5
       },
       {
@@ -35,7 +35,7 @@
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.85,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -50,7 +50,7 @@
       },
       {
         "query": "What is CLAUDE.md and how does it control Claude Code behaviour?",
-        "confidence": 0.0,
+        "confidence": 0.1,
         "snippets_found": 5
       },
       {
@@ -65,10 +65,10 @@
       },
       {
         "query": "What are slash commands in Claude Code and how do you create them?",
-        "confidence": 0.1,
+        "confidence": 0.0,
         "snippets_found": 5
       }
     ]
   },
-  "scored_at": "2026-04-04T17:08:57.633607+00:00"
+  "scored_at": "2026-04-04T17:09:40.591781+00:00"
 }

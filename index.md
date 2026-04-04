@@ -19,6 +19,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -68,7 +69,13 @@
 
 
 
+
 ## Edges
+- rag-long-context-integration → rag [EXTENDS]
+- rag-long-context-integration → context-window-management [REQUIRES]
+- rag-long-context-integration → token-budgeting [REQUIRES]
+- rag-long-context-integration → cost-optimization [EXTENDS]
+- rag-long-context-integration → multi-document-reasoning [EXTENDS]
 - constitutional-ai → ai-safety [EXTENDS]
 - constitutional-ai → rlhf [CONTRASTS]
 - rlaif → preference-learning [REQUIRES]
@@ -316,6 +323,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- gemini-1.5-pro
+- llama-3.1-models
+- order-preserving-retrieval
+- context-degradation-analysis
+- adaptive-context-allocation
 - rlhf
 - ai-alignment
 - ai-governance

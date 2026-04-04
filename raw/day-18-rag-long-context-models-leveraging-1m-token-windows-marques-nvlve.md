@@ -3,7 +3,8 @@ source: https://www.linkedin.com/pulse/day-18-rag-long-context-models-leveraging
 ingested_at: 2026-04-04T17:00:00.165777+00:00
 file_type: url
 word_count: 884
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T17:09:24.468019+00:00
 ---
 
 # Day 18 - RAG with Long Context Models: Leveraging 1M+ Token Windows Effectively
