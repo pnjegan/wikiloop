@@ -1,8 +1,8 @@
 {
-  "coverage": 0.8065,
+  "coverage": 0.8387,
   "consistency": 0.9286,
-  "gap": 0.4,
-  "total": 0.7476,
+  "gap": 0.4125,
+  "total": 0.7636,
   "details": {
     "raw_files": 31,
     "canonical_concepts": 14,
@@ -15,7 +15,7 @@
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.7,
+        "confidence": 0.8,
         "snippets_found": 3
       },
       {
@@ -40,15 +40,15 @@
       },
       {
         "query": "How do hooks work in Claude Code?",
-        "confidence": 0.7,
+        "confidence": 0.8,
         "snippets_found": 3
       },
       {
         "query": "What is context management and why does it matter at scale?",
-        "confidence": 0.3,
+        "confidence": 0.2,
         "snippets_found": 3
       }
     ]
   },
-  "scored_at": "2026-04-04T16:11:38.742937+00:00"
+  "scored_at": "2026-04-04T16:12:29.255597+00:00"
 }

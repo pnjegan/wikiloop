@@ -5,6 +5,7 @@
 
 ## Entries
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -31,21 +32,23 @@
 
 
 
-- [wiki/concepts/claude-code-1m-context.md](wiki/concepts/claude-code-1m-context.md) — Claude Code's 1M token context window enables full repository analysis and cross-file reasoning without manual context management | concepts: claude-code-1m-context, context-window-management, prompt-caching, token-budgeting | confidence: 0.95
 
-- [wiki/concepts/claude-code-agentic-loop.md](wiki/concepts/claude-code-agentic-loop.md) — Claude Code operates as an agentic loop system with transparent tool execution, configuration-driven behavior, and support for subagents, Skills, and process control hooks | concepts: claude-code-agentic-loop, agentic-loop, tool-design, claude-code, autonomous-systems, model-context-protocol, context-management | confidence: 0.92
 
-- [wiki/concepts/claude-certified-architect.md](wiki/concepts/claude-certified-architect.md) — Claude Certified Architect (CCA) is Anthropic's first official technical certification for production-scale Claude AI system architects | concepts: claude-certified-architect, anthropic-certification, ai-architecture-certification, claude-partner-network, production-ai-systems | confidence: 0.95
 
-- [wiki/concepts/model-context-protocol.md](wiki/concepts/model-context-protocol.md) — The Model Context Protocol (MCP) is an open standard that solves the N×M integration problem by enabling AI applications to connect seamlessly with external data sources through a standardized client-server architecture with runtime capability discovery | concepts: model-context-protocol, n-m-integration-problem, client-server-architecture, runtime-capability-discovery, json-rpc-messaging, bidirectional-communication, tool-discovery, agentic-workflows | confidence: 0.95
 
-- [wiki/concepts/mcp-security-considerations.md](wiki/concepts/mcp-security-considerations.md) — Security threats and mitigations for Model Context Protocol implementations including confused deputy, token passthrough, session hijacking, prompt injection, and tool poisoning attacks | concepts: mcp-security-considerations, confused-deputy-problem, token-passthrough-vulnerability, session-hijacking, prompt-injection, tool-poisoning, supply-chain-attacks, defense-in-depth | confidence: 0.92
 
-- [wiki/concepts/claude-code-multi-agent-orchestration.md](wiki/concepts/claude-code-multi-agent-orchestration.md) — Claude Code's multi-agent orchestration enables parallel specialized Claude instances through subagents with isolated contexts, supporting complex development workflows | concepts: claude-code-multi-agent-orchestration, subagent-orchestration, parallel-task-execution, context-isolation, agent-coordination-protocols | confidence: 0.92
 
-- [wiki/concepts/cost-optimization-in-claude-code.md](wiki/concepts/cost-optimization-in-claude-code.md) — Cost optimization strategies for Claude Code including token management, context optimization, model selection, and team usage patterns with specific TPM/RPM recommendations by team size | concepts: cost-optimization, token-budgeting, context-management, prompt-caching, claude-code, agent-teams, mcp-server-optimization | confidence: 0.93
+
 
 ## Edges
+- claude-code-hooks-production-patterns → claude-code [EXTENDS]
+- claude-code-hooks-production-patterns → event-driven-programming [EXTENDS]
+- claude-code-hooks-production-patterns → production-ai-reliability [REQUIRES]
+- hook-lifecycle-events → event-driven-programming [EXTENDS]
+- deterministic-ai-control → agentic-loop [CONTRASTS]
+- production-ai-reliability → cost-optimization [REQUIRES]
+- async-hook-execution → parallel-task-execution [EXTENDS]
+- skill-scoped-governance → claude-code-subagents [EXTENDS]
 - cost-optimization → token-budgeting [REQUIRES]
 - cost-optimization → context-management [REQUIRES]
 - cost-optimization → prompt-caching [EXTENDS]
@@ -193,6 +196,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- hook-testing-patterns
+- hook-debugging-strategies
+- enterprise-hook-governance
+- hook-performance-optimization
 - litellm
 - team-usage-analytics
 - workspace-spend-limits

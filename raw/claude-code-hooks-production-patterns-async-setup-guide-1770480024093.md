@@ -3,7 +3,8 @@ source: https://www.marc0.dev/en/blog/ai-agents/claude-code-hooks-production-pat
 ingested_at: 2026-04-04T16:00:30.971467+00:00
 file_type: url
 word_count: 1704
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T16:12:16.019509+00:00
 ---
 
 # Claude Code Hooks: Production Patterns Nobody Talks About
