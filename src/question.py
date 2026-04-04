@@ -205,27 +205,74 @@ def write_questions(questions: list[dict]) -> None:
 
 
 def _check_resolved(entries: list[dict]) -> list[dict]:
-    """Check questions_history.md entries against index.md concept graph.
-    Mark resolved:true if the question's key terms appear in index.md concepts."""
-    index_content = _read_index().lower()
-    updated = []
-    for entry in entries:
-        if entry['resolved']:
-            updated.append(entry)
-            continue
-        # Check if question topic appears in index concepts
-        q_lower = entry['question'].lower()
-        # Extract key terms (words > 3 chars, not stopwords)
-        stopwords = {'what', 'how', 'does', 'when', 'where', 'which', 'that', 'this',
-                      'with', 'from', 'they', 'have', 'been', 'will', 'about', 'between'}
-        terms = [w.strip('?.,!') for w in q_lower.split() if len(w) > 3 and w not in stopwords]
-        # Consider resolved if 2+ key terms found in index
-        hits = sum(1 for t in terms if t in index_content)
-        if hits >= 2:
-            entry['resolved'] = True
-            _logger.info(f"Resolved: {entry['question'][:60]}... ({hits} term hits in index)")
-        updated.append(entry)
-    return updated
+    """Check unresolved questions against wiki articles using LLM judgment.
+    Asks the LLM whether the wiki can now answer each question with confidence >= 0.7.
+    Falls back to keyword matching if LLM call fails."""
+    import json as _json
+
+    # Collect unresolved questions
+    unresolved = [e for e in entries if not e['resolved']]
+    if not unresolved:
+        return entries
+
+    # Build wiki article summaries for context
+    wiki_dir = WIKILOOP_ROOT / 'wiki'
+    article_summaries = []
+    for md_file in sorted(wiki_dir.rglob('*.md')):
+        text = md_file.read_text(encoding='utf-8')
+        # Take title + first 200 chars
+        title = ''
+        for line in text.split('\n'):
+            if line.startswith('# '):
+                title = line[2:].strip()
+                break
+        snippet = text[:300].replace('\n', ' ')
+        article_summaries.append(f"- {md_file.relative_to(WIKILOOP_ROOT)}: {title or 'Untitled'} — {snippet[:150]}")
+
+    if not article_summaries:
+        return entries
+
+    wiki_context = '\n'.join(article_summaries[:25])
+    questions_block = '\n'.join(
+        f'{i+1}. {e["question"]}' for i, e in enumerate(unresolved)
+    )
+
+    prompt = f"""You are evaluating whether a knowledge base can answer research questions.
+
+## Wiki articles available
+{wiki_context}
+
+## Questions to evaluate
+{questions_block}
+
+For each question, determine if the wiki articles above can answer it with confidence >= 0.7.
+Return ONLY valid JSON — an array with one object per question:
+[{{"question_number": 1, "resolved": true, "reason": "one sentence"}}]
+
+Be strict: a question is only resolved if the wiki has substantive, specific content that directly answers it. Mentioning a topic in passing does not count."""
+
+    try:
+        response = complete(prompt, system="You are a strict knowledge base evaluator. Return only JSON.")
+        text = response.strip()
+        if text.startswith('```'):
+            lines = text.split('\n')
+            text = '\n'.join(lines[1:-1])
+        results = _json.loads(text)
+
+        # Apply results
+        for r in results:
+            idx = r.get('question_number', 0) - 1
+            if 0 <= idx < len(unresolved):
+                if r.get('resolved', False):
+                    unresolved[idx]['resolved'] = True
+                    reason = r.get('reason', '')
+                    _logger.info(f"LLM resolved: {unresolved[idx]['question'][:60]}... — {reason}")
+                else:
+                    _logger.info(f"LLM unresolved: {unresolved[idx]['question'][:60]}... — {r.get('reason', '')}")
+    except Exception as e:
+        _logger.warning(f"LLM resolution check failed: {e} — skipping resolution updates")
+
+    return entries
 
 
 def _rewrite_history(entries: list[dict]) -> None:

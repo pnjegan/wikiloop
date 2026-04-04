@@ -1,18 +1,18 @@
 # Research Questions
-Generated: 2026-04-04T10:44:25.895250+00:00
+Generated: 2026-04-04T15:58:48.572999+00:00
 
-1. What are the five domains of the CCAF (Certified Claude AI Foundation) exam and what topics does each domain cover?
-   *Addresses the weakest gap (0.00 score) and would establish foundational certification knowledge that connects to broader AI agent competencies.*
+1. What are the five domains of the Claude Certified Architect Foundation (CCAF) exam and what specific competencies does each domain assess?
+   *This directly addresses the lowest-scoring query (0.10) and would connect the isolated claude-certified-architect concept to missing domains like ccaf-domain3 and ccaf-domain4, filling critical gaps in certification coverage.*
 
-2. What is MCP (Model Context Protocol) and how does it enable more sophisticated tool integration compared to basic function calling?
-   *Fills the critical 0.10 gap while bridging tool-design concepts with context-management and establishing protocols for AI agent architectures.*
+2. How does the Model Context Protocol (MCP) differ from traditional tool use patterns, and what specific advantages does its client-server architecture provide for agentic workflows?
+   *This targets the second-lowest scoring query (0.20) while connecting the well-documented model-context-protocol concept to missing transport mechanisms, runtime capability discovery, and JSON-RPC messaging patterns.*
 
-3. How does context management work at scale in production AI systems and what are the key strategies for maintaining coherent conversations?
-   *Targets a weak area (0.10) while connecting autonomous-systems, computational-efficiency, and human-computer-interaction concepts that are currently isolated.*
+3. What is the architectural difference between Claude Code subagents and orchestrators, and how do they handle context isolation and task delegation differently?
+   *This addresses the 0.20 scoring gap while bridging the existing claude-code-subagents concept to missing orchestration patterns, subagent-security-model, and agent-performance-monitoring concepts.*
 
-4. What is the architectural difference between subagents and orchestrators in multi-agent systems and when should each pattern be used?
-   *Addresses the 0.10 gap and would create crucial connections between ai-agent-architectures, autonomous-systems, and decision-theory concepts.*
+4. How does context management scale in production Claude systems, and what are the key strategies for handling context degradation, token budgeting, and multi-session workflows?
+   *This targets the 0.30 scoring weakness while connecting existing context-management concepts to critical missing gaps like context-degradation-analysis, token-counting-api, and multi-session-workflows.*
 
-5. How do you design effective tools for Claude that follow best practices for reliability, error handling, and user experience?
-   *Strengthens the 0.30 tool-design area while connecting prompt-engineering, human-computer-interaction, and development-automation concepts into a cohesive framework.*
+5. What are the security implications and implementation patterns for Claude hooks in production environments, including validation patterns and permission systems?
+   *This would strengthen the moderately-covered claude-hooks concept by connecting it to missing security-patterns, hook-validation-patterns, and permission-systems, creating a more complete security architecture framework.*
 
