@@ -41,7 +41,18 @@
 
 - [wiki/concepts/mcp-security-considerations.md](wiki/concepts/mcp-security-considerations.md) — Security threats and mitigations for Model Context Protocol implementations including confused deputy, token passthrough, session hijacking, prompt injection, and tool poisoning attacks | concepts: mcp-security-considerations, confused-deputy-problem, token-passthrough-vulnerability, session-hijacking, prompt-injection, tool-poisoning, supply-chain-attacks, defense-in-depth | confidence: 0.92
 
+- [wiki/concepts/claude-code-multi-agent-orchestration.md](wiki/concepts/claude-code-multi-agent-orchestration.md) — Claude Code's multi-agent orchestration enables parallel specialized Claude instances through subagents with isolated contexts, supporting complex development workflows | concepts: claude-code-multi-agent-orchestration, subagent-orchestration, parallel-task-execution, context-isolation, agent-coordination-protocols | confidence: 0.92
+
 ## Edges
+- claude-code-multi-agent-orchestration → claude-code-subagents [EXTENDS]
+- claude-code-multi-agent-orchestration → autonomous-task-delegation [EXTENDS]
+- claude-code-multi-agent-orchestration → context-isolation [REQUIRES]
+- subagent-orchestration → specialized-agents [EXTENDS]
+- subagent-orchestration → parallel-task-execution [REQUIRES]
+- parallel-task-execution → context-window-management [EXTENDS]
+- parallel-task-execution → task-delegation [REQUIRES]
+- agent-coordination-protocols → lock-based-coordination [EXTENDS]
+- agent-coordination-protocols → distributed-systems [REQUIRES]
 - mcp-security-considerations → model-context-protocol [EXTENDS]
 - confused-deputy-problem → authentication [REQUIRES]
 - token-passthrough-vulnerability → authentication [REQUIRES]
@@ -174,6 +185,21 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- task-delegation
+- lock-based-coordination
+- distributed-systems
+- agent-communication-protocols
+- multi-agent-cost-optimization
+- agent-performance-monitoring
+- workflow-checkpointing
+- agent-learning-systems
+- resource-contention-management
+- file-conflict-resolution
+- maestro-desktop-app
+- agent-flywheel
+- swarm-tools
+- oh-my-opencode
+- work-registries
 - oauth-security
 - transport-security
 - supply-chain-attacks

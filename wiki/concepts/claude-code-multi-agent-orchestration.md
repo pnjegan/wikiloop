@@ -1,71 +1,66 @@
 # Claude Code Multi-Agent Orchestration
 
-Claude Code's multi-agent orchestration enables spawning multiple specialized Claude instances working in parallel, each with isolated context windows, to handle different aspects of complex development tasks simultaneously.
+Claude Code's multi-agent orchestration enables spawning multiple specialized Claude instances working in parallel through subagents. Instead of sequential processing, complex development tasks can be parallelized across multiple isolated Claude instances, each handling different aspects simultaneously.
 
-## Core Concepts
+## Core Architecture
 
-### Subagents
-A subagent is a lightweight, independent Claude Code instance with its own isolated context window. When spawned, it operates independently until completion and returns distilled results to the parent, not full conversation history.
+### Subagent Characteristics
 
-**Key Characteristics:**
-- **Isolated Context**: Each subagent maintains separate context from main conversation
-- **Parallel Execution**: Multiple subagents run simultaneously
-- **Distilled Results**: Returns only relevant summaries, not complete transcripts
-- **Automatic Delegation**: Claude recognizes optimal subagent opportunities
+**Isolated Context Windows**: Each subagent operates with its own separate context window, preventing pollution of the main conversation thread with research artifacts or intermediate reasoning.
+
+**Parallel Execution**: Multiple subagents can run simultaneously, enabling true parallel development workflows rather than sequential task processing.
+
+**Distilled Results**: Subagents return only relevant summaries to the parent, not their entire conversation history, keeping the main thread focused.
+
+**Task Tool Interface**: The Task tool serves as the mechanism for spawning subagents, visible as `Task(Performing task X)` output.
 
 ### Built-in Subagent Types
 
-**Explore Agent**: Read-only, optimized for rapid codebase exploration and file discovery
+- **Explore Agent**: Read-only agent optimized for rapid codebase exploration and code analysis
+- **Plan Agent**: Research and information gathering during planning phases
+- **General Purpose Agent**: Handles complex, multi-step tasks that don't fit specialized categories
 
-**Plan Agent**: Research-focused, gathers information during planning phases while keeping main context clean
+## Orchestration Patterns
 
-**General Purpose Agent**: Handles complex, multi-step tasks not fitting other categories
+### Parallel Research
 
-## The Task Tool
-
-The mechanism for spawning subagents. When you see `Task(Performing task X)`, that indicates a subagent at work.
+Distribute codebase exploration across multiple agents:
 
 ```
-Main Claude → Task Tool → Subagent Instance
-                              ↓
-                         Independent Context
-                              ↓
-                         Task Completion
-                              ↓
-Main Claude ← Distilled Results
+Agent 1: Analyze src/api/
+Agent 2: Analyze src/services/
+Agent 3: Analyze src/models/
+Agent 4: Analyze src/utils/
 ```
 
-## Parallel Execution Patterns
+### The 7-Parallel-Task Method
 
-### 7-Parallel-Task Method
-For feature implementation:
+For feature implementation, spawn specialized agents:
+
 1. **Component Agent**: Main component files
 2. **Styles Agent**: CSS/styling
 3. **Tests Agent**: Test cases
 4. **Types Agent**: TypeScript types/interfaces
 5. **Hooks Agent**: Custom hooks
 6. **Integration Agent**: API integration
-7. **Cleanup Agent**: Polish and remaining tasks
+7. **Cleanup Agent**: Final polish and remaining tasks
 
 ### Multi-Version Development
-Create multiple implementations to compare approaches:
-- Version A: JWT with refresh tokens
-- Version B: Session-based authentication
-- Version C: OAuth2 with PKCE
 
-### Basic Parallel Research
+Create parallel implementations for comparison:
+
 ```
-"Explore the codebase using 4 tasks in parallel:
-- Agent 1: Analyze src/api/
-- Agent 2: Analyze src/services/
-- Agent 3: Analyze src/models/
-- Agent 4: Analyze src/utils/"
+Version A: JWT with refresh tokens
+Version B: Session-based authentication
+Version C: OAuth2 with PKCE
 ```
 
 ## Custom Subagent Configuration
 
-### Location
-Place definitions in `.claude/agents/` directory:
+### Location and Structure
+
+Place subagent definitions in `.claude/agents/`:
+
 ```
 .claude/
 └── agents/
@@ -74,134 +69,141 @@ Place definitions in `.claude/agents/` directory:
     └── documentation-generator.md
 ```
 
-### Definition Structure
+### Definition Template
+
 ```markdown
-# Security Reviewer Agent
+# Agent Name
 
 ## Description
-Analyzes code for security vulnerabilities, focusing on OWASP Top 10
-issues, authentication flaws, and injection vulnerabilities.
+Purpose and capabilities
 
 ## When to Use
-Automatically engage when:
-- New authentication or authorization code is written
-- User input handling is modified
-- Database queries are added or changed
+Auto-delegation triggers
 
 ## Capabilities
-- Read source files
-- Analyze code patterns
-- Reference security best practices
-- Generate vulnerability reports
+Available tools and permissions
 
 ## Instructions
-[Detailed agent instructions]
+Step-by-step task execution
 ```
 
 ## Best Practices
 
 ### Explicit Delegation
-Be specific about what should be delegated:
+
+Claude uses subagents conservatively by default. Specify exact delegation requirements:
+
 ```
-"Implement user profile feature using parallel tasks:
-
-Task 1 (Frontend): Create ProfileCard, ProfileEdit, AvatarUpload
-Task 2 (API): Create profile API routes with GET, PUT, PATCH
-Task 3 (Database): Add schema changes and migration
-Task 4 (Tests): Unit tests for components, integration tests for API
-
+"Implement feature using parallel tasks:
+Task 1 (Frontend): Create components
+Task 2 (API): Create endpoints
+Task 3 (Database): Schema changes
 Run all tasks in parallel."
 ```
 
-### Efficient Task Grouping
-Group related tasks rather than spawning agents for every small operation.
+### Task Grouping
+
+Group related operations rather than spawning agents for every small task:
+
+```
+# Efficient
+Task 1: Read and analyze all authentication files
+
+# Less efficient
+Task 1: Read user.ts
+Task 2: Read auth.ts
+Task 3: Read session.ts
+```
 
 ### Dependency Management
-Structure orchestration around dependencies:
+
+Structure orchestration around task dependencies:
+
 ```
-Phase 1 (parallel): Database models + SDK configuration
-Phase 2 (after Phase 1): Processing service + API endpoints
-Phase 3 (after Phase 2): Tests + Frontend forms
+Phase 1 (parallel): Database models + SDK setup
+Phase 2 (after Phase 1): Services + API endpoints
+Phase 3 (after Phase 2): Tests + Frontend
 ```
 
-### Context Window Economics
-Subagents excel when tasks would overflow single context window:
-- Large codebase exploration
-- Research-heavy tasks
-- Complex implementations with specialized focus
+## Context Window Economics
+
+Subagents excel when tasks would overflow single context windows:
+
+- **Large codebases**: Distribute exploration across agents
+- **Research-heavy tasks**: Keep artifacts isolated from main thread
+- **Complex implementations**: Specialist focus per agent
 
 ## Current Limitations
 
 ### Black Box Execution
-No visibility into subagent activities until completion - no progress monitoring or mid-task intervention.
+
+No visibility into subagent activities during execution. Agents operate independently until completion.
 
 ### No Inter-Agent Communication
-Subagents cannot communicate with parent or siblings during execution.
 
-### Resource Contention
-Multiple agents on same files can create conflicts. Requires file locking or careful task partitioning.
+Subagents cannot communicate with parents or siblings during execution. Each operates in complete isolation.
 
-### Cost Multiplication
-Each subagent consumes API tokens independently. 10 parallel agents = 10x token usage.
+### Resource Management
 
-## Meta-Agent Architecture
+- **File Conflicts**: Multiple agents on same files can create conflicts
+- **Cost Multiplication**: Each subagent consumes independent API tokens
+- **Resource Contention**: Requires careful task partitioning
 
-For extremely complex projects:
+## Advanced Architectures
+
+### Meta-Agent Pattern
+
 ```
 Meta-Agent (Orchestrator)
 ├── Analyzes requirements
 ├── Creates execution plan
-├── Spawns specialized worker agents
+├── Spawns specialized workers
 └── Synthesizes results
 
 Worker Agents (Specialists)
 ├── Frontend Agent
 ├── Backend Agent
 ├── Database Agent
-├── Testing Agent
-└── Documentation Agent
+└── Testing Agent
+```
+
+### Real-World Example
+
+Class-to-functional component refactoring:
+
+```
+Agent 1: src/components/auth/*
+Agent 2: src/components/dashboard/*
+Agent 3: src/components/settings/*
+Agent 4: src/components/shared/*
+
+Results: 12,000+ lines changed in 2 hours vs 2 days manual
 ```
 
 ## Community Tools
 
-### Maestro
-Cross-platform desktop application for autonomous AI coding agents with unlimited parallel instances, group chat, and remote access.
+### Desktop Management
 
-### Claude Code Agent Farm
-Orchestration framework running 20-50 parallel Claude Code sessions with distributed coordination protocol and lock-based conflict prevention.
+- **Maestro**: Cross-platform desktop app for unlimited parallel instances
+- **Agent Flywheel**: Cloud server setup in 30 minutes
 
-### Swarm-Tools
-Monorepo providing advanced multi-agent coordination with task decomposition, parallel worker management, resilience through checkpointing, and learning systems.
+### Large-Scale Orchestration
 
-## Real-World Example
+- **Claude Code Agent Farm**: 20-50 parallel sessions with lock coordination
+- **Swarm-Tools**: Resilient workflows with checkpointing and learning
 
-Refactoring codebase from class components to functional components:
+### Multi-Model Integration
 
-```
-"Refactor React codebase using parallel agents:
+- **Oh My OpenCode**: TypeScript plugin for multi-model orchestration
+- **Agent coordination protocols**: JSON-based work registries and queues
 
-Agent 1: Refactor src/components/auth/*
-Agent 2: Refactor src/components/dashboard/*
-Agent 3: Refactor src/components/settings/*
-Agent 4: Refactor src/components/shared/*
+## Implementation Strategy
 
-Each agent should:
-1. Convert class components to functional components
-2. Replace lifecycle methods with useEffect hooks
-3. Convert class state to useState
-4. Maintain all existing functionality
-5. Run relevant tests after changes"
-```
+1. **Start Small**: Single subagent for codebase exploration
+2. **Be Explicit**: Detailed delegation instructions
+3. **Create Custom Agents**: Define workflows in `.claude/agents/`
+4. **Monitor Costs**: Track token usage with parallel agents
+5. **Iterate Patterns**: Document and refine orchestration approaches
+6. **Explore Community**: Leverage existing tools and frameworks
 
-**Results**: 2 hours vs. 2 days manual work, 12,000+ lines changed, 100% test pass rate.
-
-## Getting Started
-
-1. Start with single subagent for codebase exploration
-2. Write explicit delegation instructions
-3. Create custom agents for common workflows
-4. Monitor token costs with parallel agents
-5. Iterate and document successful patterns
-6. Explore community tools for advanced orchestration
-
-Multi-agent orchestration transforms Claude Code from single-threaded assistant into parallel development team, enabling projects that exceed any single agent's capabilities.
+Multi-agent orchestration transforms Claude Code from single-threaded assistance into parallel development teams, enabling projects that exceed single-agent capabilities through explicit parallel task coordination.

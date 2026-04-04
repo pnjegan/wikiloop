@@ -3,7 +3,8 @@ source: https://turion.ai/blog/claude-code-multi-agents-subagents-guide/
 ingested_at: 2026-04-04T14:23:14.651950+00:00
 file_type: url
 word_count: 2338
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T16:10:31.214447+00:00
 ---
 
 # Claude Code Multi-Agents and Subagents: Complete Orchestration Guide | TURION.AI

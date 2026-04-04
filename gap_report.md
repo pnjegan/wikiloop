@@ -1,5 +1,5 @@
 # Gap Report
-Generated: 2026-04-04T16:09:49.323583+00:00
+Generated: 2026-04-04T16:10:46.517943+00:00
 ## Unanswered or Weak Queries
 - **0.10** — What are the five domains of the CCAF exam? (3 snippets)
 - **0.20** — What is MCP and how does it differ from regular tool use? (3 snippets)
@@ -9,7 +9,7 @@ Generated: 2026-04-04T16:09:49.323583+00:00
 
 ## All Queries
 - ✓ 0.70 — What is the agentic loop and how does it work in Claude?
-- ✓ 0.80 — How do you design tools for Claude to use effectively?
+- ✓ 0.70 — How do you design tools for Claude to use effectively?
 - ✗ 0.20 — What is MCP and how does it differ from regular tool use?
 - ✗ 0.10 — What are the five domains of the CCAF exam?
 - ✗ 0.30 — How does prompt caching reduce costs in production systems?
