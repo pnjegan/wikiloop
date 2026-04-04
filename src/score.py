@@ -52,6 +52,7 @@ BUILD NOTES FOR CLAUDE CODE:
 
 import json
 import re
+import hashlib
 import logging
 from pathlib import Path
 from dataclasses import dataclass, asdict
@@ -79,6 +80,8 @@ with open(WIKILOOP_ROOT / 'wiki.config.json') as f:
 _WEIGHTS = _config.get('scorer_weights', {'coverage': 0.40, 'consistency': 0.35, 'gap': 0.25})
 _CANONICAL = set(_config.get('canonical_concepts', []))
 _TEST_QUERIES = _config.get('test_queries', [])
+_SCORE_CACHE_PATH = WIKILOOP_ROOT / 'score_cache.json'
+_CACHE_TTL_HOURS = 24
 
 
 @dataclass
@@ -154,15 +157,60 @@ def _search_wiki(query: str, top_k: int = 3) -> list[str]:
     return [snippet for _, snippet in results[:top_k]]
 
 
+def _load_score_cache() -> dict:
+    """Load score_cache.json. Returns empty dict if missing."""
+    if _SCORE_CACHE_PATH.exists():
+        try:
+            return json.loads(_SCORE_CACHE_PATH.read_text(encoding='utf-8'))
+        except (json.JSONDecodeError, OSError):
+            return {}
+    return {}
+
+
+def _save_score_cache(cache: dict) -> None:
+    """Write score_cache.json."""
+    _SCORE_CACHE_PATH.write_text(json.dumps(cache, indent=2), encoding='utf-8')
+
+
+def _wiki_content_hash() -> str:
+    """MD5 hash of all wiki article contents — changes when any article changes."""
+    h = hashlib.md5()
+    for md_file in sorted(WIKI_DIR.rglob('*.md')):
+        h.update(md_file.read_bytes())
+    return h.hexdigest()
+
+
 def score_gap() -> tuple[float, list]:
-    """Test queries against wiki via search + llm.rate_confidence. Returns (score, details)."""
+    """Test queries against wiki via search + llm.rate_confidence. Returns (score, details).
+    Uses score_cache.json to skip LLM calls when wiki content hasn't changed."""
     if not _TEST_QUERIES:
         return 1.0, []
+
+    cache = _load_score_cache()
+    content_hash = _wiki_content_hash()
+    now = datetime.now(timezone.utc)
+    cache_hit = 0
 
     details = []
     total_confidence = 0.0
 
     for query in _TEST_QUERIES:
+        # Check cache: same content hash and < 24 hours old
+        cache_key = query
+        cached = cache.get(cache_key)
+        if cached and cached.get('content_hash') == content_hash:
+            cached_time = datetime.fromisoformat(cached['scored_at'])
+            age_hours = (now - cached_time).total_seconds() / 3600
+            if age_hours < _CACHE_TTL_HOURS:
+                confidence = cached['confidence']
+                snippets_found = cached['snippets_found']
+                cache_hit += 1
+                _logger.info('gap | CACHED | query=%s | confidence=%.2f', query, confidence)
+                details.append({'query': query, 'confidence': confidence, 'snippets_found': snippets_found})
+                total_confidence += confidence
+                continue
+
+        # Cache miss — call LLM
         snippets = _search_wiki(query, top_k=3)
         if snippets:
             confidence = rate_confidence(query, snippets)
@@ -171,6 +219,17 @@ def score_gap() -> tuple[float, list]:
         details.append({'query': query, 'confidence': confidence, 'snippets_found': len(snippets)})
         total_confidence += confidence
         _logger.info('gap | query=%s | confidence=%.2f | snippets=%d', query, confidence, len(snippets))
+
+        # Update cache
+        cache[cache_key] = {
+            'confidence': confidence,
+            'snippets_found': len(snippets),
+            'content_hash': content_hash,
+            'scored_at': now.isoformat(),
+        }
+
+    _save_score_cache(cache)
+    _logger.info('gap scoring | cache_hits=%d/%d', cache_hit, len(_TEST_QUERIES))
 
     avg = total_confidence / len(_TEST_QUERIES)
     return avg, details

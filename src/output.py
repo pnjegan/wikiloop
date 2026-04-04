@@ -44,6 +44,7 @@ BUILD NOTES FOR CLAUDE CODE:
 import re
 import logging
 from pathlib import Path
+from datetime import datetime, timezone
 
 from llm import complete
 from compile import CompileResult
@@ -51,6 +52,8 @@ from index import update_index
 from score import score as run_score
 
 WIKILOOP_ROOT = Path(__file__).resolve().parent.parent
+PENDING_DIR = WIKILOOP_ROOT / 'wiki' / 'pending_review'
+PENDING_DIR.mkdir(parents=True, exist_ok=True)
 SYNTHESES_DIR = WIKILOOP_ROOT / 'wiki' / 'syntheses'
 SYNTHESES_DIR.mkdir(parents=True, exist_ok=True)
 _LOG_DIR = WIKILOOP_ROOT / 'logs'
@@ -106,32 +109,59 @@ def render_and_file(query: str, answer: str, format: str = 'md') -> Path:
     else:
         raise ValueError(f"Unsupported format: {format}. v0 supports 'md' only.")
 
-    # Save to wiki/syntheses/
+    # Save to wiki/pending_review/ (not directly to syntheses)
     slug = slugify(query)
-    out_path = SYNTHESES_DIR / f'{slug}.md'
+    out_path = PENDING_DIR / f'{slug}.md'
     out_path.write_text(content, encoding='utf-8')
     rel_path = str(out_path.relative_to(WIKILOOP_ROOT))
-    print(f"Filed: {rel_path}")
-    _logger.info('filed | %s', rel_path)
-
-    # Close the compounding loop: index + score
-    # Build a CompileResult-compatible object for index.update()
-    cr = CompileResult(
-        file=rel_path,
-        action='create',
-        content=content,
-        index_delta={
-            'summary': f'Synthesis: {query[:80]}',
-            'concepts': [],
-            'edges': [],
-            'gaps': [],
-        },
-    )
-    update_index(out_path, cr)
-    _logger.info('indexed | %s', rel_path)
-
-    ws = run_score()
-    _logger.info('scored | total=%.4f after filing %s', ws.total, rel_path)
-    print(f"WikiScore after filing: {ws.total:.4f}")
+    print(f"Filed to pending review: {rel_path}")
+    _logger.info('filed pending | %s', rel_path)
 
     return out_path
+
+
+def promote_pending(dry_run: bool = True) -> list[Path]:
+    """Check wiki/pending_review/ for files older than 24 hours.
+    If dry_run=False: move to wiki/syntheses/, call index.update() and score().
+    If dry_run=True: log pending files, do not promote.
+    Returns list of promoted paths."""
+    now = datetime.now(timezone.utc).timestamp()
+    promoted = []
+
+    for f in PENDING_DIR.glob('*.md'):
+        age_hours = (now - f.stat().st_mtime) / 3600
+        if age_hours < 24:
+            _logger.info('pending | %s | %.1f hours old — not yet mature', f.name, age_hours)
+            continue
+
+        if dry_run:
+            _logger.info('pending | DRY RUN | would promote %s (%.1f hours old)', f.name, age_hours)
+            print(f"  [PENDING] {f.name} ({age_hours:.0f}h old) — would promote if dry_run=false")
+            continue
+
+        # Promote: move to syntheses
+        dest = SYNTHESES_DIR / f.name
+        content = f.read_text(encoding='utf-8')
+        dest.write_text(content, encoding='utf-8')
+        f.unlink()
+        rel_path = str(dest.relative_to(WIKILOOP_ROOT))
+
+        # Index and score
+        cr = CompileResult(
+            file=rel_path,
+            action='create',
+            content=content,
+            index_delta={
+                'summary': f'Synthesis: {dest.stem}',
+                'concepts': [],
+                'edges': [],
+                'gaps': [],
+            },
+        )
+        update_index(dest, cr)
+        ws = run_score()
+        _logger.info('promoted | %s | score=%.4f', rel_path, ws.total)
+        print(f"Promoted: {rel_path} (WikiScore: {ws.total:.4f})")
+        promoted.append(dest)
+
+    return promoted

@@ -32,7 +32,7 @@ Build ONE module per session. Verify it works before moving to the next.
 - heal.py MUST read raw/ source — always, no exceptions
 - compile.py NEVER writes to raw/
 - index.py runs AFTER compile.py — never inside it
-- output.py ALWAYS files back to wiki/syntheses/
+- output.py files to wiki/pending_review/ first, promoted to wiki/syntheses/ after 24h
 - curate.py runs BEFORE ingest.py
 
 ## Every module has this structure

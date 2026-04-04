@@ -1,6 +1,7 @@
 # WikiLoop .gitignore
-results.tsv          # loop run history — untracked by design (autoresearch pattern)
-.env                 # API keys
+results.tsv
+score_cache.json
+.env
 __pycache__/
 *.pyc
 logs/*.log

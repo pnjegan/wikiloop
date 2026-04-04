@@ -64,6 +64,7 @@ import git
 from compile import compile as compile_doc, CompileError
 from index import update_index
 from score import score as run_score, WikiScore
+from output import promote_pending
 
 WIKILOOP_ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = WIKILOOP_ROOT / 'raw'
@@ -167,6 +168,11 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
         return results
 
     _logger.info('loop started | trigger=%s | docs=%d | dry_run=%s', trigger, len(uncompiled), _DRY_RUN)
+
+    # Check pending review files before starting
+    promoted = promote_pending(dry_run=_DRY_RUN)
+    if promoted:
+        _logger.info('promoted %d pending files before loop', len(promoted))
 
     # Create branch
     date_str = now.strftime('%Y%m%d')
