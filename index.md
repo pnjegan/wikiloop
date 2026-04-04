@@ -51,7 +51,13 @@
 
 - [wiki/papers/browsesafe-prompt-injection-prevention.md](wiki/papers/browsesafe-prompt-injection-prevention.md) — Comprehensive security framework addressing prompt injection vulnerabilities in AI browser agents through realistic benchmarking and multi-layered defense strategies | concepts: prompt-injection-defense, ai-browser-agents, security-benchmarking, defense-in-depth | confidence: 0.94
 
+- [wiki/syntheses/parental-ai-literacy-guide.md](wiki/syntheses/parental-ai-literacy-guide.md) — Comprehensive framework for parents navigating children's AI use during critical developmental windows when teenage brains learn fundamental relationship and thinking patterns | concepts: parental-ai-literacy, cognitive-offloading, validation-feedback-loops, human-ai-collaboration | confidence: 0.94
+
 ## Edges
+- parental-ai-literacy → prompt-engineering [REQUIRES]
+- cognitive-offloading → context-management [CONTRASTS]
+- validation-feedback-loops → evaluation-driven-development [CONTRASTS]
+- human-ai-collaboration → tool-design [REQUIRES]
 - prompt-injection-defense → security-protocols [EXTENDS]
 - ai-browser-agents → autonomous-systems [EXTENDS]
 - security-benchmarking → evaluation-driven-development [EXTENDS]
@@ -135,6 +141,13 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- teenage-brain-development
+- ai-pattern-matching
+- social-skill-atrophy
+- reality-calibration
+- optimal-frustration
+- distress-tolerance
+- emotional-regulatory-feedback
 - multi-layered-security
 - web-agent-vulnerabilities
 - html-payload-analysis

@@ -3,7 +3,8 @@ source: https://dieidee.eu/tag/ai/
 ingested_at: 2026-04-04T14:23:30.232637+00:00
 file_type: url
 word_count: 6853
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T14:27:39.205813+00:00
 ---
 
 # AI | TheIdea - The Innovation Agency
