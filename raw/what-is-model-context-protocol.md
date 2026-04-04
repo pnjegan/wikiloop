@@ -3,7 +3,8 @@ source: https://www.databricks.com/blog/what-is-model-context-protocol
 ingested_at: 2026-04-04T14:23:47.062154+00:00
 file_type: url
 word_count: 3262
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T14:38:17.173510+00:00
 ---
 
 # What is the Model Context Protocol (MCP)? | Databricks

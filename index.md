@@ -37,7 +37,19 @@
 
 - [wiki/concepts/claude-certified-architect.md](wiki/concepts/claude-certified-architect.md) — Claude Certified Architect (CCA) is Anthropic's first official technical certification for production-scale Claude AI system architects | concepts: claude-certified-architect, anthropic-certification, ai-architecture-certification, claude-partner-network, production-ai-systems | confidence: 0.95
 
+- [wiki/concepts/model-context-protocol.md](wiki/concepts/model-context-protocol.md) — The Model Context Protocol (MCP) is an open standard that solves the N×M integration problem by enabling AI applications to connect seamlessly with external data sources through a standardized client-server architecture with runtime capability discovery | concepts: model-context-protocol, n-m-integration-problem, client-server-architecture, runtime-capability-discovery, json-rpc-messaging, bidirectional-communication, tool-discovery, agentic-workflows | confidence: 0.95
+
 ## Edges
+- model-context-protocol → tool-design [EXTENDS]
+- model-context-protocol → autonomous-systems [REQUIRES]
+- model-context-protocol → json-rpc-messaging [REQUIRES]
+- model-context-protocol → runtime-capability-discovery [REQUIRES]
+- model-context-protocol → client-server-architecture [REQUIRES]
+- model-context-protocol → bidirectional-communication [REQUIRES]
+- n-m-integration-problem → model-context-protocol [REQUIRES]
+- runtime-capability-discovery → tool-discovery [EXTENDS]
+- agentic-workflows → model-context-protocol [REQUIRES]
+- agentic-workflows → autonomous-systems [EXTENDS]
 - claude-certified-architect → anthropic-certification [EXTENDS]
 - claude-certified-architect → ai-architecture-certification [EXTENDS]
 - claude-certified-architect → claude-partner-network [REQUIRES]
@@ -151,6 +163,16 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- json-rpc-messaging
+- runtime-capability-discovery
+- n-m-integration-problem
+- client-server-architecture
+- bidirectional-communication
+- transport-layer-security
+- schema-validation
+- streaming-semantics
+- capability-surface
+- provenance-metadata
 - ai-architecture-certification
 - claude-partner-network
 - production-ai-systems
