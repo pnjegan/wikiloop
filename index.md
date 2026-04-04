@@ -41,7 +41,12 @@
 
 - [wiki/concepts/writing-tools-for-agents.md](wiki/concepts/writing-tools-for-agents.md) — Comprehensive guide to designing and optimizing tools for AI agents through evaluation-driven development and agent-specific design principles | concepts: writing-tools-for-agents, tool-design, model-context-protocol, agentic-loop, context-management, prompt-engineering, evaluation-driven-development | confidence: 0.94
 
+- [wiki/concepts/claude-hooks.md](wiki/concepts/claude-hooks.md) — User-defined event handlers that execute automatically at specific points in Claude Code's lifecycle for automation and customization through shell commands, HTTP endpoints, LLM prompts, or agentic verification | concepts: claude-hooks, event-driven-programming, development-automation, claude-code | confidence: 0.94
+
 ## Edges
+- claude-hooks → claude-code [REQUIRES]
+- claude-hooks → event-driven-programming [EXTENDS]
+- claude-hooks → development-automation [EXTENDS]
 - writing-tools-for-agents → tool-design [EXTENDS]
 - writing-tools-for-agents → model-context-protocol [REQUIRES]
 - writing-tools-for-agents → agentic-loop [REQUIRES]
@@ -101,6 +106,12 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- shell-scripting
+- permission-systems
+- json-schema
+- http-webhooks
+- llm-evaluation
+- session-management
 - swe-bench-verified
 - agent-affordances
 - token-efficiency-optimization

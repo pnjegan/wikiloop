@@ -4,13 +4,13 @@
   "gap": 0.425,
   "total": 0.7812,
   "details": {
-    "raw_files": 10,
+    "raw_files": 11,
     "canonical_concepts": 14,
     "test_queries": 8,
     "gap_details": [
       {
         "query": "What is the agentic loop and how does it work in Claude?",
-        "confidence": 0.7,
+        "confidence": 0.3,
         "snippets_found": 3
       },
       {
@@ -35,20 +35,20 @@
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.2,
-        "snippets_found": 3
-      },
-      {
-        "query": "How do hooks work in Claude Code?",
         "confidence": 0.1,
         "snippets_found": 3
       },
       {
+        "query": "How do hooks work in Claude Code?",
+        "confidence": 0.7,
+        "snippets_found": 3
+      },
+      {
         "query": "What is context management and why does it matter at scale?",
-        "confidence": 0.3,
+        "confidence": 0.2,
         "snippets_found": 3
       }
     ]
   },
-  "scored_at": "2026-04-04T14:04:10.278657+00:00"
+  "scored_at": "2026-04-04T14:19:13.395417+00:00"
 }
