@@ -3,7 +3,8 @@ source: https://docs.anthropic.com/en/docs/claude-code/memory
 ingested_at: 2026-04-04T16:57:58.673340+00:00
 file_type: url
 word_count: 3190
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T17:06:11.289180+00:00
 ---
 
 # How Claude remembers your project - Claude Code Docs

@@ -14,6 +14,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -58,7 +59,11 @@
 
 
 
+
 ## Edges
+- claude-code-memory → claude-code [EXTENDS]
+- claude-code-memory → context-management [EXTENDS]
+- claude-code-memory → session-management [REQUIRES]
 - mcp-authorization-patterns → model-context-protocol [EXTENDS]
 - mcp-authorization-patterns → enterprise-security-frameworks [REQUIRES]
 - mcp-authorization-patterns → token-delegation [REQUIRES]
@@ -281,6 +286,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- settings-management
+- project-documentation
+- context-persistence
+- memory-management
+- file-organization
 - spiffe
 - oauth-federation
 - privilege-scoping
