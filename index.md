@@ -49,7 +49,14 @@
 
 - [wiki/concepts/smol-ai-news-newsletter-format.md](wiki/concepts/smol-ai-news-newsletter-format.md) — Comprehensive AI news aggregation format synthesizing technical discussions from Reddit, Discord, and Twitter | concepts: smol-ai-news-newsletter-format, ai-news-aggregation, information-synthesis, community-curation | confidence: 0.92
 
+- [wiki/papers/browsesafe-prompt-injection-prevention.md](wiki/papers/browsesafe-prompt-injection-prevention.md) — Comprehensive security framework addressing prompt injection vulnerabilities in AI browser agents through realistic benchmarking and multi-layered defense strategies | concepts: prompt-injection-defense, ai-browser-agents, security-benchmarking, defense-in-depth | confidence: 0.94
+
 ## Edges
+- prompt-injection-defense → security-protocols [EXTENDS]
+- ai-browser-agents → autonomous-systems [EXTENDS]
+- security-benchmarking → evaluation-driven-development [EXTENDS]
+- defense-in-depth → security-protocols [EXTENDS]
+- prompt-injection-defense → prompt-engineering [CONTRASTS]
 - smol-ai-news-newsletter-format → ai-news-aggregation [EXTENDS]
 - smol-ai-news-newsletter-format → information-synthesis [REQUIRES]
 - ai-news-aggregation → community-curation [REQUIRES]
@@ -128,6 +135,12 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- multi-layered-security
+- web-agent-vulnerabilities
+- html-payload-analysis
+- browser-security-architecture
+- contextual-threat-detection
+- browsesafe
 - technical-community-monitoring
 - social-media-intelligence
 - ai-discourse-analysis

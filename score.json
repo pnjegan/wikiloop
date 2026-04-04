@@ -1,8 +1,8 @@
 {
-  "coverage": 0.6087,
+  "coverage": 0.6522,
   "consistency": 0.8571,
-  "gap": 0.3875,
-  "total": 0.6404,
+  "gap": 0.3375,
+  "total": 0.6452,
   "details": {
     "raw_files": 23,
     "canonical_concepts": 14,
@@ -25,12 +25,12 @@
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 0.1,
+        "confidence": 0.2,
         "snippets_found": 3
       },
       {
         "query": "How does prompt caching reduce costs in production systems?",
-        "confidence": 0.8,
+        "confidence": 0.7,
         "snippets_found": 3
       },
       {
@@ -40,7 +40,7 @@
       },
       {
         "query": "How do hooks work in Claude Code?",
-        "confidence": 0.7,
+        "confidence": 0.3,
         "snippets_found": 3
       },
       {
@@ -50,5 +50,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-04T14:26:18.522786+00:00"
+  "scored_at": "2026-04-04T14:26:58.976935+00:00"
 }
