@@ -1,8 +1,8 @@
 {
-  "coverage": 0.9032,
+  "coverage": 0.9355,
   "consistency": 0.9286,
-  "gap": 0.475,
-  "total": 0.805,
+  "gap": 0.4,
+  "total": 0.7992,
   "details": {
     "raw_files": 31,
     "canonical_concepts": 14,
@@ -20,12 +20,12 @@
       },
       {
         "query": "What is MCP and how does it differ from regular tool use?",
-        "confidence": 0.7,
+        "confidence": 0.2,
         "snippets_found": 3
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 0.1,
+        "confidence": 0.0,
         "snippets_found": 3
       },
       {
@@ -35,12 +35,12 @@
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.2,
+        "confidence": 0.3,
         "snippets_found": 3
       },
       {
         "query": "How do hooks work in Claude Code?",
-        "confidence": 0.8,
+        "confidence": 0.7,
         "snippets_found": 3
       },
       {
@@ -50,5 +50,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-04T16:13:52.671650+00:00"
+  "scored_at": "2026-04-04T16:42:16.176919+00:00"
 }
