@@ -3,7 +3,8 @@ source: https://dev.to/mcrolly/inside-anthropics-claude-certified-architect-prog
 ingested_at: 2026-04-04T15:59:28.292362+00:00
 file_type: url
 word_count: 1265
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T16:42:48.528013+00:00
 ---
 
 # Inside Anthropic's Claude Certified Architect Program - What It Tests and Who Should Pursue It - DEV Community

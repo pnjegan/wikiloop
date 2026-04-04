@@ -3,7 +3,8 @@ source: https://addyosmani.com/blog/code-agent-orchestra/
 ingested_at: 2026-04-04T15:59:54.923499+00:00
 file_type: url
 word_count: 4591
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T16:41:59.892631+00:00
 ---
 
 # AddyOsmani.com - The Code Agent Orchestra - what makes multi-agent coding work

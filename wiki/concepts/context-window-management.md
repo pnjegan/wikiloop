@@ -1,83 +1,91 @@
 # Context Window Management
 
-Context window management is the strategic practice of handling token capacity and memory limitations in Claude's API interactions. The context window represents the "working memory" that Claude can reference when generating responses, including all conversation history and the response itself.
+Context window management is the practice of optimizing how AI models handle their working memory during extended conversations or coding sessions. This becomes critical for maintaining consistent performance as conversations grow longer.
 
-## Core Concepts
+## What Is the Context Window
 
-### Context Window Definition
-The context window is all text a language model can reference during response generation, functioning as working memory rather than training data. While larger context windows enable more complex prompts, increased token count leads to accuracy degradation known as *context rot*.
+The context window represents everything an AI model can see at any given moment - all previous messages, responses, file contents, and tool outputs. It functions as working memory rather than long-term storage.
 
-### Token Accumulation Patterns
-- **Progressive accumulation**: Each conversation turn adds to the total token count
-- **Linear growth**: Token usage grows linearly with conversation length
-- **Complete preservation**: Previous turns are preserved entirely in standard operation
+### Token-Based Measurement
 
-## Context Window Sizes by Model
-- Claude Opus 4.6 and Sonnet 4.6: 1M tokens
-- Other Claude models (including Sonnet 4.5, Sonnet 4, Haiku 4.5): 200k tokens
-- Single request limits: 600 images/PDF pages (100 for 200k-token models)
+Context windows are measured in tokens (roughly 4 characters in English). Claude 3.5 Sonnet, 3.7 Sonnet, and Opus 4 support 200,000-token windows (approximately 150,000 words or 500 pages of text).
 
-## Extended Thinking Integration
+## Context Degradation Patterns
 
-When using extended thinking, token management follows specialized rules:
-- Thinking tokens count toward context window during generation
-- Previous thinking blocks are automatically stripped from subsequent turns
-- Extended thinking tokens are billed only once as output tokens
-- Effective context calculation: `context_window = (input_tokens - previous_thinking_tokens) + current_turn_tokens`
+Performance degrades gradually before hitting hard limits:
 
-### Tool Use with Extended Thinking
-Combining extended thinking with tool use requires careful token management:
-- Complete thinking blocks must be preserved during tool use cycles
-- Cryptographic signatures verify thinking block authenticity
-- Modified thinking blocks cause API errors
-- Claude 4 models support interleaved thinking between tool calls
+### Early Warning Signs
+- Model contradicts previous decisions
+- Re-asks for information provided earlier
+- Responses become longer but less precise
+- Wrong names or paths referenced
+- Slower response times
 
-## Context Awareness
+### Auto-Compaction
 
-Claude Sonnet 4.6, 4.5, and Haiku 4.5 feature context awareness—the ability to track remaining token budget throughout conversations.
+When approaching limits, systems may automatically summarize conversation history. This preserves continuity but loses specific details like variable names, design decisions, and edge cases.
 
-### Implementation
+## Context Management Techniques
+
+### Strategic Clearing
+
+Use `/clear` commands when switching tasks rather than maintaining long continuous sessions. Key principle: if the next task doesn't depend on the last 20 messages, clear the context.
+
+### Targeted Compaction
+
+Use `/compact` with custom instructions to preserve important information while trimming noise:
 ```
-<budget:token_budget>1000000</budget:token_budget>
+/compact "Keep API design decisions and database schema, summarize debugging session"
 ```
 
-After tool calls, Claude receives capacity updates:
-```
-<system_warning>Token usage: 35000/1000000; 965000 remaining</system_warning>
-```
+### Session Segmentation
 
-### Benefits
-- Long-running agent sessions with sustained focus
-- Multi-context-window workflow management
-- Precise token allocation for complex tasks
-- Task persistence until context exhaustion
+Break long projects into focused sessions:
+1. **Session 1:** Database schema design
+2. **Session 2:** API endpoints (fresh start, reference schema)
+3. **Session 3:** Frontend integration (fresh start, summarize API)
 
-## Management Strategies
+### Selective File Reading
 
-### Server-side Compaction
-The primary strategy for long-running conversations, providing automatic summarization of earlier conversation parts. Available in beta for Claude Opus 4.6 and Sonnet 4.6.
+Only load files directly relevant to current tasks. Each file read consumes tokens throughout the session.
 
-### Context Editing
-Specialized strategies for specific use cases:
-- **Tool result clearing**: Remove old tool results in agentic workflows
-- **Thinking block clearing**: Manage thinking blocks with extended thinking
+### Front-Loading Critical Information
 
-### Token Counting
-Use the token counting API to estimate usage before sending messages, enabling proactive context window planning.
+Place essential constraints, decisions, and context at conversation start for maximum retention throughout the session.
 
-## Error Handling
+## Claude Code Specific Considerations
 
-Newer Claude models (starting with Sonnet 3.7) return validation errors when prompt and output tokens exceed context limits, rather than silently truncating. This provides predictable behavior but requires careful token management.
+### CLAUDE.md Management
 
-## Best Practices
+The `CLAUDE.md` file consumes tokens at every session start. Keep it:
+- Under 500 lines
+- Bullet-pointed rather than prose
+- Focused on always-applicable rules
+- Regularly pruned of outdated content
 
-### Multi-Session Workflows
-- Design state artifacts for fast context recovery
-- Implement memory tool multi-session patterns
-- Create effective harnesses for long-running agents
+### Token Sources in Coding Sessions
 
-### Context Optimization
-- Curate context content strategically
-- Prioritize relevant information over quantity
-- Monitor token usage throughout conversations
-- Plan for context transitions in multi-window workflows
+1. **User messages** - Prompts and requests
+2. **Model responses** - All replies and explanations  
+3. **File contents** - Source code, configs, documentation
+4. **Tool outputs** - Test results, shell commands, error traces
+5. **System prompts** - Including CLAUDE.md content
+
+### Proactive Monitoring
+
+Monitor token usage actively. Take action at 60-70% capacity rather than waiting for auto-compaction.
+
+## Production Workflow Patterns
+
+For production AI workflows, consider structured approaches where each step receives minimal, targeted context rather than accumulating everything in one long conversation. This prevents context management from becoming a bottleneck in automated systems.
+
+## Best Practices Summary
+
+- Clear context when switching tasks
+- Compact strategically to preserve key decisions
+- Keep persistent context (CLAUDE.md) lean
+- Segment long projects into focused sessions
+- Load only necessary files
+- Front-load critical information
+- Monitor token usage proactively
+- Use structured workflows for production systems

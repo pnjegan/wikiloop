@@ -3,7 +3,8 @@ source: https://www.mindstudio.ai/blog/context-window-claude-code-manage-consist
 ingested_at: 2026-04-04T16:00:06.626668+00:00
 file_type: url
 word_count: 2586
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T16:43:25.074475+00:00
 ---
 
 # What Is the Context Window in Claude Code? How to Manage It for Consistent Results | MindStudio

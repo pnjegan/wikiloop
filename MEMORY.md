@@ -1,12 +1,12 @@
 # WikiLoop Memory
 
 ## CURRENT_STATE
-- WikiScore: 0.8050 (coverage=0.90, consistency=0.93, gap=0.47)
-- Articles: 29 (wiki/)
+- WikiScore: 0.8406 (coverage=1.00, consistency=0.93, gap=0.46)
+- Articles: 30 (wiki/)
 - Raw docs: 31 (raw/)
-- Last loop: 2026-04-04 16:13 UTC — 6 compiled, 0 errored, 3 discarded, 0.7245 → 0.8050
+- Last loop: 2026-04-04 16:43 UTC — 3 compiled, 0 errored, 0 discarded, 0.7988 → 0.8406
 - Cron: installed (loop daily 2am, heal Sun 3am, forget Sun 4am)
-- Known gaps: What are the five domains of t (0.1), What is the difference between (0.2), What is context management and (0.2)
+- Known gaps: What are the five domains of t (0.0), What is MCP and how does it di (0.2), How does prompt caching reduce (0.3)
 
 ## ARCHITECTURE_DECISIONS
 - score.py never imports compile.py — Goodhart's Law
@@ -18,9 +18,9 @@
 - dry_run: false — flipped 2026-04-04, loop commits are real now
 
 ## NEXT_ACTIONS
-1. Fill gap: What are the five domains of the CCAF exam? (score 0.1)
-2. Fill gap: What is the difference between subagents and orchestrators? (score 0.2)
-3. Fill gap: What is context management and why does it matter at scale? (score 0.2)
+1. Fill gap: What are the five domains of the CCAF exam? (score 0.0)
+2. Fill gap: What is MCP and how does it differ from regular tool use? (score 0.2)
+3. Fill gap: How does prompt caching reduce costs in production systems? (score 0.3)
 4. Monitor WikiScore overnight after cron runs
 
 This file is read by Claude Code at start of every session.

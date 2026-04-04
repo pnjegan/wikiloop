@@ -6,6 +6,9 @@
 ## Entries
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -40,11 +43,37 @@
 
 
 
-- [wiki/concepts/model-context-protocol.md](wiki/concepts/model-context-protocol.md) — Open standard framework by Anthropic for standardizing AI system integration with external tools and data sources, solving the N×M integration problem | concepts: model-context-protocol, tool-design, autonomous-systems, json-rpc-messaging, n-m-integration-problem, agentic-workflows | confidence: 0.95
 
-- [wiki/concepts/claude-code-safety-patterns.md](wiki/concepts/claude-code-safety-patterns.md) — Comprehensive 4-layer security model for Claude Code AI tool execution with defense-in-depth, threat detection, and production safety patterns | concepts: claude-code-safety-patterns, defense-in-depth, threat-detection-patterns, production-ai-safety, hook-security-system | confidence: 0.95
+
+
+
 
 ## Edges
+- context-window-management → token-budgeting [REQUIRES]
+- context-window-management → claude-code [EXTENDS]
+- context-window-management → session-management [EXTENDS]
+- context-window-management → cost-optimization [EXTENDS]
+- claude-certified-architect → anthropic-certification [EXTENDS]
+- claude-certified-architect → ai-architecture-certification [EXTENDS]
+- claude-certified-architect → claude-partner-network [REQUIRES]
+- claude-certified-architect → production-ai-systems [REQUIRES]
+- claude-certified-architect → agentic-loop [REQUIRES]
+- claude-certified-architect → tool-design [REQUIRES]
+- claude-certified-architect → prompt-engineering [REQUIRES]
+- claude-certified-architect → context-management [REQUIRES]
+- claude-certified-architect → model-context-protocol [REQUIRES]
+- code-agent-orchestration → agentic-workflows [EXTENDS]
+- subagent-patterns → claude-code-subagents [EXTENDS]
+- agent-teams → parallel-task-execution [REQUIRES]
+- quality-gates → claude-code-safety-patterns [EXTENDS]
+- ralph-loop → agentic-loop [EXTENDS]
+- multi-model-routing → cost-optimization [EXTENDS]
+- hierarchical-subagents → specialized-agents [EXTENDS]
+- factory-model → production-ai-systems [EXTENDS]
+- verification-bottleneck → evaluation-driven-development [CONTRASTS]
+- specification-leverage → prompt-engineering [EXTENDS]
+- compound-learning → claude-hooks [EXTENDS]
+- git-worktree-isolation → context-isolation [EXTENDS]
 - claude-code-safety-patterns → claude-hooks [REQUIRES]
 - claude-code-safety-patterns → production-ai-reliability [EXTENDS]
 - claude-code-safety-patterns → defense-in-depth [EXTENDS]
@@ -211,6 +240,26 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- auto-compaction
+- context-degradation-analysis
+- session-segmentation
+- proactive-monitoring
+- anthropic-skilljar
+- enterprise-claude-adoption
+- claude-md-best-practices
+- skills-development
+- conductor-melty-labs
+- vibe-kanban
+- gastown-beads
+- openclaw-antfarm
+- claude-squad
+- jules-google
+- tmux-orchestration
+- quality-gate-hooks
+- reflection-prompting
+- wip-limits
+- kill-criteria
+- claude-code-experimental
 - threat-intelligence-databases
 - os-level-sandboxing
 - ai-security-frameworks
