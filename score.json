@@ -1,8 +1,8 @@
 {
-  "coverage": 0.7742,
+  "coverage": 0.8065,
   "consistency": 0.9286,
   "gap": 0.4,
-  "total": 0.7347,
+  "total": 0.7476,
   "details": {
     "raw_files": 31,
     "canonical_concepts": 14,
@@ -50,5 +50,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-04T16:10:46.517680+00:00"
+  "scored_at": "2026-04-04T16:11:38.742937+00:00"
 }

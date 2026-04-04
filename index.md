@@ -43,7 +43,15 @@
 
 - [wiki/concepts/claude-code-multi-agent-orchestration.md](wiki/concepts/claude-code-multi-agent-orchestration.md) — Claude Code's multi-agent orchestration enables parallel specialized Claude instances through subagents with isolated contexts, supporting complex development workflows | concepts: claude-code-multi-agent-orchestration, subagent-orchestration, parallel-task-execution, context-isolation, agent-coordination-protocols | confidence: 0.92
 
+- [wiki/concepts/cost-optimization-in-claude-code.md](wiki/concepts/cost-optimization-in-claude-code.md) — Cost optimization strategies for Claude Code including token management, context optimization, model selection, and team usage patterns with specific TPM/RPM recommendations by team size | concepts: cost-optimization, token-budgeting, context-management, prompt-caching, claude-code, agent-teams, mcp-server-optimization | confidence: 0.93
+
 ## Edges
+- cost-optimization → token-budgeting [REQUIRES]
+- cost-optimization → context-management [REQUIRES]
+- cost-optimization → prompt-caching [EXTENDS]
+- cost-optimization → claude-code [EXTENDS]
+- agent-teams → cost-optimization [REQUIRES]
+- mcp-server-optimization → cost-optimization [EXTENDS]
 - claude-code-multi-agent-orchestration → claude-code-subagents [EXTENDS]
 - claude-code-multi-agent-orchestration → autonomous-task-delegation [EXTENDS]
 - claude-code-multi-agent-orchestration → context-isolation [REQUIRES]
@@ -185,6 +193,16 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- litellm
+- team-usage-analytics
+- workspace-spend-limits
+- background-token-monitoring
+- sonnet-4-6
+- claude-max-subscription
+- claude-pro-subscription
+- vertex-ai
+- bedrock
+- foundry
 - task-delegation
 - lock-based-coordination
 - distributed-systems

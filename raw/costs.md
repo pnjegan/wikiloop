@@ -3,7 +3,8 @@ source: https://code.claude.com/docs/en/costs
 ingested_at: 2026-04-04T16:00:01.140207+00:00
 file_type: url
 word_count: 1757
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T16:11:24.983056+00:00
 ---
 
 # Manage costs effectively - Claude Code Docs
