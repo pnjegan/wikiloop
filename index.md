@@ -7,6 +7,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -44,7 +45,17 @@
 
 
 
+
 ## Edges
+- claude-certified-architect → anthropic-certification [EXTENDS]
+- claude-certified-architect → ai-architecture-certification [EXTENDS]
+- claude-certified-architect → claude-partner-network [REQUIRES]
+- claude-certified-architect → production-ai-systems [REQUIRES]
+- claude-certified-architect → agentic-loop [REQUIRES]
+- claude-certified-architect → tool-design [REQUIRES]
+- claude-certified-architect → prompt-engineering [REQUIRES]
+- claude-certified-architect → context-management [REQUIRES]
+- claude-certified-architect → model-context-protocol [REQUIRES]
 - code-agent-orchestration → agentic-workflows [EXTENDS]
 - subagent-patterns → claude-code-subagents [EXTENDS]
 - agent-teams → parallel-task-execution [REQUIRES]
@@ -223,6 +234,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- anthropic-skilljar
+- enterprise-claude-adoption
+- claude-md-best-practices
+- skills-development
 - conductor-melty-labs
 - vibe-kanban
 - gastown-beads
