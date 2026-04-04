@@ -18,6 +18,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -66,7 +67,13 @@
 
 
 
+
 ## Edges
+- constitutional-ai → ai-safety [EXTENDS]
+- constitutional-ai → rlhf [CONTRASTS]
+- rlaif → preference-learning [REQUIRES]
+- constitutional-ai → chain-of-thought [REQUIRES]
+- constitutional-ai → self-supervision [EXTENDS]
 - token-limits-context-windows → context-management [EXTENDS]
 - token-limits-context-windows → tokenization [REQUIRES]
 - token-limits-context-windows → cost-optimization [EXTENDS]
@@ -309,6 +316,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- rlhf
+- ai-alignment
+- ai-governance
 - context-rot-analysis
 - transformer-scaling-architecture
 - vector-database-optimization

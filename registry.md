@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/token-limits-context-windows.md](wiki/concepts/token-limits-context-windows.md) — Technical constraints and management strategies for LLM context windows and token limits | concepts: token-limits-context-windows, tokenization, context-management, rag, chunking-strategies, cost-optimization | confidence: 0.95
+- [wiki/papers/constitutional-ai.md](wiki/papers/constitutional-ai.md) — AI training methodology using self-supervision and constitutional principles to improve harmlessness without human oversight | concepts: constitutional-ai, rlaif, ai-safety, self-supervision, preference-learning | confidence: 0.95

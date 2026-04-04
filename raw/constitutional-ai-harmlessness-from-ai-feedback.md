@@ -3,7 +3,8 @@ source: https://www.anthropic.com/research/constitutional-ai-harmlessness-from-a
 ingested_at: 2026-04-04T16:57:17.930778+00:00
 file_type: url
 word_count: 232
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T17:08:41.618858+00:00
 ---
 
 # Constitutional AI: Harmlessness from AI Feedback \ Anthropic
