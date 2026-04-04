@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/context-window-management.md](wiki/concepts/context-window-management.md) — Core techniques for managing AI model working memory to maintain consistent performance during extended conversations and coding sessions | concepts: context-window-management, token-budgeting, claude-code, session-management | confidence: 0.95
+- [wiki/concepts/rag-long-context-integration.md](wiki/concepts/rag-long-context-integration.md) — Hybrid approach combining RAG retrieval with long context models to optimize precision, cost, and performance in enterprise AI systems | concepts: rag, context-window-management, token-budgeting, cost-optimization, multi-document-reasoning | confidence: 0.93

@@ -9,6 +9,17 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -48,7 +59,79 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
 ## Edges
+- rag-long-context-integration → rag [EXTENDS]
+- rag-long-context-integration → context-window-management [REQUIRES]
+- rag-long-context-integration → token-budgeting [REQUIRES]
+- rag-long-context-integration → cost-optimization [EXTENDS]
+- rag-long-context-integration → multi-document-reasoning [EXTENDS]
+- constitutional-ai → ai-safety [EXTENDS]
+- constitutional-ai → rlhf [CONTRASTS]
+- rlaif → preference-learning [REQUIRES]
+- constitutional-ai → chain-of-thought [REQUIRES]
+- constitutional-ai → self-supervision [EXTENDS]
+- token-limits-context-windows → context-management [EXTENDS]
+- token-limits-context-windows → tokenization [REQUIRES]
+- token-limits-context-windows → cost-optimization [EXTENDS]
+- rag → chunking-strategies [REQUIRES]
+- chunking-strategies → context-management [EXTENDS]
+- claude-code-settings → claude-code [EXTENDS]
+- claude-code-settings → enterprise-security-policies [REQUIRES]
+- claude-code-settings → authentication-configuration [EXTENDS]
+- hierarchical-configuration → permission-systems [EXTENDS]
+- managed-settings → enterprise-security-policies [EXTENDS]
+- claude-code → tool-design [EXTENDS]
+- claude-code → context-management [EXTENDS]
+- claude-code → autonomous-systems [EXTENDS]
+- claude-code → model-context-protocol [REQUIRES]
+- agentic-search → claude-code [EXTENDS]
+- multi-file-coordination → claude-code [EXTENDS]
+- defensive-security → claude-code [EXTENDS]
+- claude-code-memory → claude-code [EXTENDS]
+- claude-code-memory → context-management [EXTENDS]
+- claude-code-memory → session-management [REQUIRES]
+- mcp-authorization-patterns → model-context-protocol [EXTENDS]
+- mcp-authorization-patterns → enterprise-security-frameworks [REQUIRES]
+- mcp-authorization-patterns → token-delegation [REQUIRES]
+- mcp-authorization-patterns → authentication [REQUIRES]
+- token-delegation → authentication [EXTENDS]
+- workload-identity → authentication [EXTENDS]
+- credential-translation → security-protocols [EXTENDS]
+- building-effective-agents → agentic-workflows [EXTENDS]
+- building-effective-agents → autonomous-systems [EXTENDS]
+- building-effective-agents → tool-design [REQUIRES]
+- agentic-systems → autonomous-systems [EXTENDS]
+- augmented-llm → model-context-protocol [REQUIRES]
+- augmented-llm → tool-design [REQUIRES]
+- prompt-chaining → prompt-engineering [EXTENDS]
+- routing-workflow → cost-optimization [EXTENDS]
+- parallelization-workflow → parallel-task-execution [EXTENDS]
+- orchestrator-workers → claude-code-subagents [EXTENDS]
+- evaluator-optimizer → evaluation-driven-development [EXTENDS]
+- autonomous-agents → agentic-loop [EXTENDS]
+- autonomous-agents → tool-design [REQUIRES]
+- tool-design-principles → model-context-protocol [EXTENDS]
+- agent-computer-interface → tool-design [EXTENDS]
+- agent-development-lifecycle → autonomous-systems [EXTENDS]
+- agent-development-lifecycle → prompt-engineering [REQUIRES]
+- agent-development-lifecycle → testing-validation [REQUIRES]
+- agent-development-lifecycle → continuous-monitoring [EXTENDS]
+- xml-tags → prompt-engineering [EXTENDS]
+- chain-of-thought → prompt-engineering [EXTENDS]
+- adaptive-thinking → chain-of-thought [EXTENDS]
+- extended-thinking → chain-of-thought [EXTENDS]
+- chain-of-thought → agentic-workflows [EXTENDS]
 - context-window-management → token-budgeting [REQUIRES]
 - context-window-management → claude-code [EXTENDS]
 - context-window-management → session-management [EXTENDS]
@@ -240,6 +323,60 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- gemini-1.5-pro
+- llama-3.1-models
+- order-preserving-retrieval
+- context-degradation-analysis
+- adaptive-context-allocation
+- rlhf
+- ai-alignment
+- ai-governance
+- context-rot-analysis
+- transformer-scaling-architecture
+- vector-database-optimization
+- token-cost-modeling
+- settings-validation
+- configuration-schema
+- settings-migration
+- policy-enforcement
+- terminal-workflow-optimization
+- claude-opus-4-1
+- codebase-pattern-learning
+- todo-system-implementation
+- settings-management
+- project-documentation
+- context-persistence
+- memory-management
+- file-organization
+- spiffe
+- oauth-federation
+- privilege-scoping
+- audit-trails
+- microsoft-obo-pattern
+- aws-federation
+- saas-api-integration
+- cryptographic-verifiable-identity
+- workflow-orchestration
+- agent-evaluation-metrics
+- production-agent-monitoring
+- agent-error-recovery
+- human-agent-collaboration
+- non-deterministic-testing
+- agentic-goal-definition
+- conversational-memory
+- behavioral-analytics
+- structured-prompting
+- few-shot-prompting
+- multi-document-processing
+- chain-of-thought
+- tool-use
+- reasoning
+- step-by-step-analysis
+- multi-step-problems
+- claude-opus-4-6
+- thinking-block-management
+- self-verification
+- model-reasoning-capabilities
 - auto-compaction
 - context-degradation-analysis
 - session-segmentation

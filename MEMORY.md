@@ -1,12 +1,12 @@
 # WikiLoop Memory
 
 ## CURRENT_STATE
-- WikiScore: 0.8406 (coverage=1.00, consistency=0.93, gap=0.46)
-- Articles: 30 (wiki/)
-- Raw docs: 31 (raw/)
-- Last loop: 2026-04-04 16:43 UTC — 3 compiled, 0 errored, 0 discarded, 0.7988 → 0.8406
+- WikiScore: 0.8879 (coverage=0.98, consistency=0.95, gap=0.66)
+- Articles: 46 (wiki/)
+- Raw docs: 43 (raw/)
+- Last loop: 2026-04-04 17:09 UTC — 11 compiled, 0 errored, 1 discarded, 0.7352 → 0.8879
 - Cron: installed (loop daily 2am, heal Sun 3am, forget Sun 4am)
-- Known gaps: What are the five domains of t (0.0), What is MCP and how does it di (0.2), How does prompt caching reduce (0.3)
+- Known gaps: What is Constitutional AI and  (0.0), What are slash commands in Cla (0.0), What is CLAUDE.md and how does (0.1)
 
 ## ARCHITECTURE_DECISIONS
 - score.py never imports compile.py — Goodhart's Law
@@ -18,9 +18,9 @@
 - dry_run: false — flipped 2026-04-04, loop commits are real now
 
 ## NEXT_ACTIONS
-1. Fill gap: What are the five domains of the CCAF exam? (score 0.0)
-2. Fill gap: What is MCP and how does it differ from regular tool use? (score 0.2)
-3. Fill gap: How does prompt caching reduce costs in production systems? (score 0.3)
+1. Fill gap: What is Constitutional AI and how does it shape Claude values? (score 0.0)
+2. Fill gap: What are slash commands in Claude Code and how do you create them? (score 0.0)
+3. Fill gap: What is CLAUDE.md and how does it control Claude Code behaviour? (score 0.1)
 4. Monitor WikiScore overnight after cron runs
 
 This file is read by Claude Code at start of every session.
