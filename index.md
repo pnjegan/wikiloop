@@ -8,6 +8,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -46,7 +47,12 @@
 
 
 
+
 ## Edges
+- context-window-management → token-budgeting [REQUIRES]
+- context-window-management → claude-code [EXTENDS]
+- context-window-management → session-management [EXTENDS]
+- context-window-management → cost-optimization [EXTENDS]
 - claude-certified-architect → anthropic-certification [EXTENDS]
 - claude-certified-architect → ai-architecture-certification [EXTENDS]
 - claude-certified-architect → claude-partner-network [REQUIRES]
@@ -234,6 +240,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- auto-compaction
+- context-degradation-analysis
+- session-segmentation
+- proactive-monitoring
 - anthropic-skilljar
 - enterprise-claude-adoption
 - claude-md-best-practices

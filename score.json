@@ -1,8 +1,8 @@
 {
-  "coverage": 0.9677,
+  "coverage": 1.0,
   "consistency": 0.9286,
-  "gap": 0.4125,
-  "total": 0.8152,
+  "gap": 0.4625,
+  "total": 0.8406,
   "details": {
     "raw_files": 31,
     "canonical_concepts": 14,
@@ -25,7 +25,7 @@
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 0.2,
+        "confidence": 0.0,
         "snippets_found": 3
       },
       {
@@ -45,10 +45,10 @@
       },
       {
         "query": "What is context management and why does it matter at scale?",
-        "confidence": 0.1,
+        "confidence": 0.7,
         "snippets_found": 3
       }
     ]
   },
-  "scored_at": "2026-04-04T16:43:00.970228+00:00"
+  "scored_at": "2026-04-04T16:43:36.286842+00:00"
 }
