@@ -52,6 +52,7 @@ from index import update_index
 from score import score as run_score
 
 WIKILOOP_ROOT = Path(__file__).resolve().parent.parent
+RAW_DIR = WIKILOOP_ROOT / 'raw'
 PENDING_DIR = WIKILOOP_ROOT / 'wiki' / 'pending_review'
 PENDING_DIR.mkdir(parents=True, exist_ok=True)
 SYNTHESES_DIR = WIKILOOP_ROOT / 'wiki' / 'syntheses'
@@ -162,6 +163,15 @@ def promote_pending(dry_run: bool = True) -> list[Path]:
         ws = run_score()
         _logger.info('promoted | %s | score=%.4f', rel_path, ws.total)
         print(f"Promoted: {rel_path} (WikiScore: {ws.total:.4f})")
+
+        # Also file to raw/ as new source material for next compile cycle
+        raw_path = RAW_DIR / f'synthesis-{dest.stem}.md'
+        now_iso = datetime.now(timezone.utc).isoformat()
+        raw_content = f"---\nsource: {rel_path}\ningested_at: {now_iso}\ncompiled: false\n---\n\n{content}"
+        raw_path.write_text(raw_content, encoding='utf-8')
+        _logger.info('Also filed to raw/ for next compile cycle: %s', raw_path.name)
+        print(f"Also filed to raw/ for next compile cycle: {raw_path.name}")
+
         promoted.append(dest)
 
     return promoted

@@ -3,7 +3,8 @@ source: https://www.marktechpost.com/2026/03/29/chroma-releases-context-1-a-20b-
 ingested_at: 2026-04-04T14:23:40.110838+00:00
 file_type: url
 word_count: 1024
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T14:28:21.396847+00:00
 ---
 
 # Chroma Releases Context-1: A 20B Agentic Search Model for Multi-Hop Retrieval, Context Management, and Scalable Synthetic Task Generation - MarkTechPost
