@@ -45,7 +45,16 @@
 
 - [wiki/concepts/context-window-management.md](wiki/concepts/context-window-management.md) — Strategic practice of handling token capacity and memory limitations in Claude's API interactions through compaction, context awareness, and specialized token management techniques | concepts: context-window-management, context-awareness, token-budgeting, context-rot, server-side-compaction, thinking-block-management | confidence: 0.94
 
+- [wiki/concepts/claude-code-subagents-task-delegation.md](wiki/concepts/claude-code-subagents-task-delegation.md) — Claude Code subagents enable autonomous task delegation through specialized AI assistants operating in isolated contexts with domain expertise | concepts: claude-code-subagents-task-delegation, autonomous-task-delegation, context-isolation, specialized-agents | confidence: 0.94
+
 ## Edges
+- claude-code-subagents-task-delegation → claude-code-subagents [EXTENDS]
+- claude-code-subagents-task-delegation → autonomous-task-delegation [EXTENDS]
+- claude-code-subagents-task-delegation → context-isolation [REQUIRES]
+- claude-code-subagents-task-delegation → specialized-agents [EXTENDS]
+- autonomous-task-delegation → context-management [REQUIRES]
+- context-isolation → token-budgeting [EXTENDS]
+- specialized-agents → tool-design [REQUIRES]
 - context-window-management → token-budgeting [REQUIRES]
 - context-window-management → context-awareness [EXTENDS]
 - context-window-management → server-side-compaction [REQUIRES]
@@ -114,6 +123,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- agent-chaining-patterns
+- custom-agent-creation
+- subagent-security-model
+- agent-performance-monitoring
 - context-editing
 - multi-session-workflows
 - context-recovery-patterns
