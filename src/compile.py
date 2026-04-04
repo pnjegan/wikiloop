@@ -48,10 +48,26 @@ BUILD NOTES FOR CLAUDE CODE:
 ═══════════════════════════════════════════════════════════════════════════════
 """
 
+import json
+import logging
 from pathlib import Path
 from dataclasses import dataclass
+from datetime import datetime, timezone
 
-WIKILOOP_ROOT = Path(__file__).parent.parent
+from llm import complete
+
+WIKILOOP_ROOT = Path(__file__).resolve().parent.parent
+_PROMPTS_DIR = WIKILOOP_ROOT / 'src' / 'prompts'
+_LOG_DIR = WIKILOOP_ROOT / 'logs'
+_LOG_DIR.mkdir(exist_ok=True)
+
+_logger = logging.getLogger('wikiloop.compile')
+_logger.setLevel(logging.DEBUG)
+if not _logger.handlers:
+    _fh = logging.FileHandler(_LOG_DIR / 'compile.log')
+    _fh.setFormatter(logging.Formatter('%(asctime)s | %(message)s'))
+    _logger.addHandler(_fh)
+
 
 @dataclass
 class CompileResult:
@@ -62,20 +78,92 @@ class CompileResult:
     new_directory_proposed: bool = False
     tokens_used: int = 0
 
+
 class CompileError(Exception):
     pass
+
+
+def validate_write_target(file_path: str) -> None:
+    """Raise CompileError if file_path is outside wiki/."""
+    resolved = (WIKILOOP_ROOT / file_path).resolve()
+    wiki_dir = (WIKILOOP_ROOT / 'wiki').resolve()
+    if not str(resolved).startswith(str(wiki_dir)):
+        raise CompileError(f"Write target outside wiki/: {file_path}")
+
+
+def mark_compiled(raw_doc_path: Path) -> None:
+    """Update frontmatter in raw doc: compiled: true, compiled_at: timestamp."""
+    text = raw_doc_path.read_text(encoding='utf-8')
+    if text.startswith('---'):
+        parts = text.split('---', 2)
+        if len(parts) >= 3:
+            fm = parts[1]
+            fm = fm.replace('compiled: false', 'compiled: true')
+            timestamp = datetime.now(timezone.utc).isoformat()
+            fm += f"compiled_at: {timestamp}\n"
+            text = f"---{fm}---{parts[2]}"
+            raw_doc_path.write_text(text, encoding='utf-8')
+
 
 def compile(raw_doc_path: Path) -> CompileResult:
     """
     Read raw doc, write wiki article, return CompileResult.
     Does NOT update index — loop.py calls index.py after this returns.
     """
-    raise NotImplementedError("Claude Code builds this")
+    raw_doc_path = Path(raw_doc_path)
+    if not raw_doc_path.exists():
+        raise CompileError(f"Raw doc not found: {raw_doc_path}")
 
-def validate_write_target(file_path: str) -> None:
-    """Raise CompileError if file_path is outside wiki/."""
-    raise NotImplementedError("Claude Code builds this")
+    # Read inputs
+    raw_content = raw_doc_path.read_text(encoding='utf-8')
+    system_prompt = (_PROMPTS_DIR / 'AGENT.md').read_text(encoding='utf-8')
+    index_path = WIKILOOP_ROOT / 'index.md'
+    index_content = index_path.read_text(encoding='utf-8') if index_path.exists() else ''
 
-def mark_compiled(raw_doc_path: Path) -> None:
-    """Update frontmatter in raw doc: compiled: true, compiled_at: timestamp."""
-    raise NotImplementedError("Claude Code builds this")
+    # Build the user prompt
+    user_prompt = (
+        f"## Current Index\n{index_content}\n\n"
+        f"## Raw Source Document\nPath: {raw_doc_path.name}\n\n{raw_content}"
+    )
+
+    # Call LLM
+    _logger.info('compiling | raw=%s', raw_doc_path.name)
+    response_text = complete(user_prompt, system=system_prompt)
+
+    # Parse JSON — strip markdown fences if present
+    text = response_text.strip()
+    if text.startswith('```'):
+        lines = text.split('\n')
+        text = '\n'.join(lines[1:-1])
+    try:
+        data = json.loads(text)
+    except json.JSONDecodeError as e:
+        raise CompileError(f"LLM returned invalid JSON: {e}\nRaw output:\n{text}")
+
+    # Validate required fields
+    for field in ('file', 'action', 'content', 'index_delta'):
+        if field not in data:
+            raise CompileError(f"Missing required field '{field}' in LLM output")
+
+    # Validate write target
+    validate_write_target(data['file'])
+
+    # Write the wiki article
+    wiki_path = WIKILOOP_ROOT / data['file']
+    wiki_path.parent.mkdir(parents=True, exist_ok=True)
+    wiki_path.write_text(data['content'], encoding='utf-8')
+
+    # Mark raw doc as compiled
+    mark_compiled(raw_doc_path)
+
+    result = CompileResult(
+        file=data['file'],
+        action=data['action'],
+        content=data['content'],
+        index_delta=data['index_delta'],
+        new_directory_proposed=data.get('new_directory_proposed', False),
+    )
+
+    _logger.info('compiled | raw=%s | wiki=%s | action=%s',
+                 raw_doc_path.name, result.file, result.action)
+    return result
