@@ -143,7 +143,7 @@ def score_consistency() -> float:
 
 
 def _search_wiki(query: str, top_k: int = 3) -> list[str]:
-    """Grep-based wiki search. Returns snippet strings. Bridges until cli.py is built."""
+    """Search wiki articles. Returns best 1000-char snippet per article."""
     terms = [t.lower() for t in query.split() if len(t) > 2]
     results = []
     for md_file in WIKI_DIR.rglob('*.md'):
@@ -151,8 +151,8 @@ def _search_wiki(query: str, top_k: int = 3) -> list[str]:
         text_lower = text.lower()
         hits = sum(1 for t in terms if t in text_lower)
         if hits > 0:
-            # Extract a relevant snippet (first 500 chars)
-            results.append((hits, text[:500]))
+            # Return first 1000 chars — captures title + first sections
+            results.append((hits, text[:1000]))
     results.sort(key=lambda x: x[0], reverse=True)
     return [snippet for _, snippet in results[:top_k]]
 
@@ -211,7 +211,7 @@ def score_gap() -> tuple[float, list]:
                 continue
 
         # Cache miss — call LLM
-        snippets = _search_wiki(query, top_k=3)
+        snippets = _search_wiki(query, top_k=5)
         if snippets:
             confidence = rate_confidence(query, snippets)
         else:
