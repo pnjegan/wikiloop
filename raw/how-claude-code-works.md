@@ -3,7 +3,8 @@ source: https://www.mindtastic.se/articles/how-claude-code-works
 ingested_at: 2026-04-04T14:24:44.469617+00:00
 file_type: url
 word_count: 1058
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T14:36:31.922870+00:00
 ---
 
 # How Claude Code actually works: the agentic loop, CLAUDE.md, and what engineers need to understand - Mindtastic

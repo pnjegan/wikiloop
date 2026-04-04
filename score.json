@@ -1,8 +1,8 @@
 {
-  "coverage": 0.8261,
+  "coverage": 0.8696,
   "consistency": 0.9286,
-  "gap": 0.375,
-  "total": 0.7492,
+  "gap": 0.4,
+  "total": 0.7728,
   "details": {
     "raw_files": 23,
     "canonical_concepts": 14,
@@ -10,12 +10,12 @@
     "gap_details": [
       {
         "query": "What is the agentic loop and how does it work in Claude?",
-        "confidence": 0.1,
+        "confidence": 0.7,
         "snippets_found": 3
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.7,
+        "confidence": 0.8,
         "snippets_found": 3
       },
       {
@@ -30,12 +30,12 @@
       },
       {
         "query": "How does prompt caching reduce costs in production systems?",
-        "confidence": 0.7,
+        "confidence": 0.3,
         "snippets_found": 3
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.2,
+        "confidence": 0.1,
         "snippets_found": 3
       },
       {
@@ -50,5 +50,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-04T14:35:11.712958+00:00"
+  "scored_at": "2026-04-04T14:36:43.295815+00:00"
 }

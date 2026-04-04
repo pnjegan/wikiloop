@@ -33,7 +33,15 @@
 
 - [wiki/concepts/claude-code-1m-context.md](wiki/concepts/claude-code-1m-context.md) — Claude Code's 1M token context window enables full repository analysis and cross-file reasoning without manual context management | concepts: claude-code-1m-context, context-window-management, prompt-caching, token-budgeting | confidence: 0.95
 
+- [wiki/concepts/claude-code-agentic-loop.md](wiki/concepts/claude-code-agentic-loop.md) — Claude Code operates as an agentic loop system with transparent tool execution, configuration-driven behavior, and support for subagents, Skills, and process control hooks | concepts: claude-code-agentic-loop, agentic-loop, tool-design, claude-code, autonomous-systems, model-context-protocol, context-management | confidence: 0.92
+
 ## Edges
+- claude-code-agentic-loop → agentic-loop [EXTENDS]
+- claude-code-agentic-loop → tool-design [REQUIRES]
+- claude-code-agentic-loop → claude-code [EXTENDS]
+- claude-code-agentic-loop → autonomous-systems [EXTENDS]
+- claude-code-agentic-loop → model-context-protocol [REQUIRES]
+- claude-code-agentic-loop → context-management [REQUIRES]
 - claude-code-1m-context → context-window-management [EXTENDS]
 - claude-code-1m-context → prompt-caching [REQUIRES]
 - claude-code-1m-context → token-budgeting [REQUIRES]
@@ -132,6 +140,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- claude-md-best-practices
+- skills-development
+- hook-implementation-patterns
+- subagent-orchestration
 - cross-file-reasoning
 - large-codebase-analysis
 - rag-replacement-patterns
