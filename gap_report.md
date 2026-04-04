@@ -1,9 +1,9 @@
 # Gap Report
-Generated: 2026-04-04T17:02:45.045567+00:00
+Generated: 2026-04-04T17:03:40.295471+00:00
 ## Unanswered or Weak Queries
 - **0.00** — What is Constitutional AI and how does it shape Claude values? (5 snippets)
+- **0.00** — What are slash commands in Claude Code and how do you create them? (5 snippets)
 - **0.10** — What is CLAUDE.md and how does it control Claude Code behaviour? (5 snippets)
-- **0.10** — What are slash commands in Claude Code and how do you create them? (5 snippets)
 
 ## All Queries
 - ✓ 0.80 — What is the agentic loop and how does it work in Claude?
@@ -15,6 +15,6 @@ Generated: 2026-04-04T17:02:45.045567+00:00
 - ✓ 0.90 — How do hooks work in Claude Code?
 - ✓ 0.90 — What is context management and why does it matter at scale?
 - ✗ 0.10 — What is CLAUDE.md and how does it control Claude Code behaviour?
-- ✓ 0.70 — How does chain of thought prompting improve Claude reasoning?
+- ✓ 0.80 — How does chain of thought prompting improve Claude reasoning?
 - ✗ 0.00 — What is Constitutional AI and how does it shape Claude values?
-- ✗ 0.10 — What are slash commands in Claude Code and how do you create them?
+- ✗ 0.00 — What are slash commands in Claude Code and how do you create them?

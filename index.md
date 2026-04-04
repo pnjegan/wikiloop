@@ -11,6 +11,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -52,7 +53,12 @@
 
 
 
+
 ## Edges
+- agent-development-lifecycle → autonomous-systems [EXTENDS]
+- agent-development-lifecycle → prompt-engineering [REQUIRES]
+- agent-development-lifecycle → testing-validation [REQUIRES]
+- agent-development-lifecycle → continuous-monitoring [EXTENDS]
 - xml-tags → prompt-engineering [EXTENDS]
 - chain-of-thought → prompt-engineering [EXTENDS]
 - adaptive-thinking → chain-of-thought [EXTENDS]
@@ -249,6 +255,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- human-agent-collaboration
+- non-deterministic-testing
+- agentic-goal-definition
+- conversational-memory
+- behavioral-analytics
 - structured-prompting
 - few-shot-prompting
 - multi-document-processing

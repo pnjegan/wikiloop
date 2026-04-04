@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/xml-tags.md](wiki/concepts/xml-tags.md) — XML tags for structuring complex prompts to reduce ambiguity and improve Claude's parsing | concepts: xml-tags, prompt-engineering | confidence: 0.95
+- [wiki/concepts/agent-development-lifecycle.md](wiki/concepts/agent-development-lifecycle.md) — specialized methodology adapting SDLC principles for autonomous AI agents with five phases from ideation to continuous monitoring | concepts: agent-development-lifecycle, autonomous-systems, prompt-engineering, testing-validation, continuous-monitoring | confidence: 0.95

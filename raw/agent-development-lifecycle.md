@@ -3,7 +3,8 @@ source: https://architect.salesforce.com/docs/architect/fundamentals/guide/agent
 ingested_at: 2026-04-04T16:59:42.812226+00:00
 file_type: url
 word_count: 7660
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T17:03:24.847725+00:00
 ---
 
 # The Agent Development Lifecycle: From Conception to Production | Agentforce | Fundamentals | Salesforce Developers
