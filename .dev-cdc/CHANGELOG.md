@@ -113,3 +113,40 @@ File: /root/wikiloop/raw/ccaf-domain5-context-management.md
   Why deferred: Expected behavior — dry_run doesn't commit
 - Remaining weak gaps: MCP (0.20), prompt caching (0.20), hooks (0.10), subagents (0.10) — need more seed docs
   Why deferred: Next session work per MEMORY.md NEXT_ACTIONS
+
+## [2026-04-04] Session 2
+
+### Fixed
+- `.gitignore` patterns for `results.tsv` and `.env` were silently broken (inline comments not supported by git) -> already fixed in Session 1 but deletions of garbage files happened this session
+  Files: `.gitignore` (committed Session 1)
+
+### Added
+- 6 good raw docs + 6 wiki articles tracked in git (previously untracked from curate/compile runs)
+  Why: These were compiled content that existed on disk but were never committed
+  Files: `raw/{llm-gateway,prompt-caching,sdk-mcp,sub-agents,tool-use,writing-tools-for-agents}.md`, `wiki/concepts/{claude-code-subagents,llm-gateway,prompt-caching,sdk-mcp-integration,tool-use,writing-tools-for-agents}.md`
+- First real compile commit: `wiki/concepts/claude-hooks.md` (+0.036 WikiScore)
+  Why: `dry_run: false` enabled real loop — hooks article compiled from `raw/hooks.md`
+  Files: `raw/hooks.md`, `wiki/concepts/claude-hooks.md`
+
+### Removed
+- 5 garbage raw files (404 pages, <100 words): `agents.md`, `introduction.md`, `mcp.md`, `overview.md`, `readme.md`
+  Why: Contained no usable content (HTTP 404 scrapes, thin stubs)
+  Files: `raw/{agents,introduction,mcp,overview,readme}.md`
+- 5 wiki articles compiled from garbage sources: `anthropic-docs-404.md`, `model-context-protocol-definition.md`, `model-context-protocol.md`, `prompt-engineering-overview.md`, `mcp-repository.md`
+  Why: Derived from garbage — removing them raised consistency from 0.64 to 0.79
+  Files: `wiki/concepts/{anthropic-docs-404,model-context-protocol-definition,model-context-protocol,prompt-engineering-overview,mcp-repository}.md`
+
+### Architecture Decisions
+- **dry_run flipped to false**: Loop now creates real git commits on successful compiles
+  Why: System is stable enough for autonomous operation
+  Impact: Every loop.py run that improves WikiScore produces a real commit
+- **Garbage-in-garbage-out confirmed**: Removing 5 bad raw files raised WikiScore by +0.0624 without adding any new content
+  Why: Validates the design — quality of raw/ directly determines wiki quality
+  Impact: Reinforces curate.py as critical gate
+
+### Known Issues / Not Done
+- Loop found 0 uncompiled docs on first run (all had `compiled: true` already) — no compile commits from this session's explicit loop run
+  Why: The compile commit `9e2926a` came from a separate loop run between session actions
+- Remaining weak gaps: hooks (0.10), subagents (0.20), MCP (0.30), context management (0.30)
+  Why deferred: Need more seed content in raw/
+- WikiScore: **0.7812** (coverage=1.00, consistency=0.79, gap=0.43)

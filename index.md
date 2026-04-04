@@ -43,7 +43,15 @@
 
 - [wiki/concepts/claude-hooks.md](wiki/concepts/claude-hooks.md) — User-defined event handlers that execute automatically at specific points in Claude Code's lifecycle for automation and customization through shell commands, HTTP endpoints, LLM prompts, or agentic verification | concepts: claude-hooks, event-driven-programming, development-automation, claude-code | confidence: 0.94
 
+- [wiki/concepts/context-window-management.md](wiki/concepts/context-window-management.md) — Strategic practice of handling token capacity and memory limitations in Claude's API interactions through compaction, context awareness, and specialized token management techniques | concepts: context-window-management, context-awareness, token-budgeting, context-rot, server-side-compaction, thinking-block-management | confidence: 0.94
+
 ## Edges
+- context-window-management → token-budgeting [REQUIRES]
+- context-window-management → context-awareness [EXTENDS]
+- context-window-management → server-side-compaction [REQUIRES]
+- context-window-management → thinking-block-management [REQUIRES]
+- context-awareness → token-budgeting [EXTENDS]
+- server-side-compaction → context-management [EXTENDS]
 - claude-hooks → claude-code [REQUIRES]
 - claude-hooks → event-driven-programming [EXTENDS]
 - claude-hooks → development-automation [EXTENDS]
@@ -106,6 +114,15 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- context-editing
+- multi-session-workflows
+- context-recovery-patterns
+- tool-result-clearing
+- token-counting-api
+- claude-opus-models
+- claude-sonnet-models
+- extended-thinking
+- cryptographic-signatures
 - shell-scripting
 - permission-systems
 - json-schema

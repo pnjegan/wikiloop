@@ -1,5 +1,5 @@
 # Gap Report
-Generated: 2026-04-04T14:19:13.395687+00:00
+Generated: 2026-04-04T14:22:36.177057+00:00
 ## Unanswered or Weak Queries
 - **0.10** — What is the difference between subagents and orchestrators? (3 snippets)
 - **0.20** — What is context management and why does it matter at scale? (3 snippets)
