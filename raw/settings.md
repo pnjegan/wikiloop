@@ -3,7 +3,8 @@ source: https://docs.anthropic.com/en/docs/claude-code/settings
 ingested_at: 2026-04-04T16:57:59.304710+00:00
 file_type: url
 word_count: 2001
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T17:07:27.787596+00:00
 ---
 
 # Claude Code settings - Claude Code Docs

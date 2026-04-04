@@ -1,8 +1,8 @@
 {
-  "coverage": 0.8837,
+  "coverage": 0.907,
   "consistency": 0.8947,
-  "gap": 0.65,
-  "total": 0.8291,
+  "gap": 0.6417,
+  "total": 0.8364,
   "details": {
     "raw_files": 43,
     "canonical_concepts": 19,
@@ -10,7 +10,7 @@
     "gap_details": [
       {
         "query": "What is the agentic loop and how does it work in Claude?",
-        "confidence": 0.8,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -25,7 +25,7 @@
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 1.0,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -50,7 +50,7 @@
       },
       {
         "query": "What is CLAUDE.md and how does it control Claude Code behaviour?",
-        "confidence": 0.1,
+        "confidence": 0.0,
         "snippets_found": 5
       },
       {
@@ -70,5 +70,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-04T17:06:57.876580+00:00"
+  "scored_at": "2026-04-04T17:07:42.638588+00:00"
 }

@@ -16,6 +16,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -62,7 +63,13 @@
 
 
 
+
 ## Edges
+- claude-code-settings → claude-code [EXTENDS]
+- claude-code-settings → enterprise-security-policies [REQUIRES]
+- claude-code-settings → authentication-configuration [EXTENDS]
+- hierarchical-configuration → permission-systems [EXTENDS]
+- managed-settings → enterprise-security-policies [EXTENDS]
 - claude-code → tool-design [EXTENDS]
 - claude-code → context-management [EXTENDS]
 - claude-code → autonomous-systems [EXTENDS]
@@ -295,6 +302,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- settings-validation
+- configuration-schema
+- settings-migration
+- policy-enforcement
 - terminal-workflow-optimization
 - claude-opus-4-1
 - codebase-pattern-learning
