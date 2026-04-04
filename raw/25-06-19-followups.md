@@ -3,7 +3,8 @@ source: https://news.smol.ai/issues/25-06-19-followups
 ingested_at: 2026-04-04T14:23:28.252161+00:00
 file_type: url
 word_count: 23351
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T14:26:07.186977+00:00
 ---
 
 # minor ai followups: MultiAgents, Meta-SSI-Scale, Karpathy, AI Engineer | AINews

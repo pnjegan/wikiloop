@@ -47,7 +47,12 @@
 
 - [wiki/concepts/claude-code-subagents-task-delegation.md](wiki/concepts/claude-code-subagents-task-delegation.md) — Claude Code subagents enable autonomous task delegation through specialized AI assistants operating in isolated contexts with domain expertise | concepts: claude-code-subagents-task-delegation, autonomous-task-delegation, context-isolation, specialized-agents | confidence: 0.94
 
+- [wiki/concepts/smol-ai-news-newsletter-format.md](wiki/concepts/smol-ai-news-newsletter-format.md) — Comprehensive AI news aggregation format synthesizing technical discussions from Reddit, Discord, and Twitter | concepts: smol-ai-news-newsletter-format, ai-news-aggregation, information-synthesis, community-curation | confidence: 0.92
+
 ## Edges
+- smol-ai-news-newsletter-format → ai-news-aggregation [EXTENDS]
+- smol-ai-news-newsletter-format → information-synthesis [REQUIRES]
+- ai-news-aggregation → community-curation [REQUIRES]
 - claude-code-subagents-task-delegation → claude-code-subagents [EXTENDS]
 - claude-code-subagents-task-delegation → autonomous-task-delegation [EXTENDS]
 - claude-code-subagents-task-delegation → context-isolation [REQUIRES]
@@ -123,6 +128,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- technical-community-monitoring
+- social-media-intelligence
+- ai-discourse-analysis
 - agent-chaining-patterns
 - custom-agent-creation
 - subagent-security-model

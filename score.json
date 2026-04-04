@@ -1,8 +1,8 @@
 {
-  "coverage": 0.5652,
-  "consistency": 0.7857,
-  "gap": 0.4125,
-  "total": 0.6042,
+  "coverage": 0.6087,
+  "consistency": 0.8571,
+  "gap": 0.3875,
+  "total": 0.6404,
   "details": {
     "raw_files": 23,
     "canonical_concepts": 14,
@@ -15,22 +15,22 @@
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.8,
+        "confidence": 0.7,
         "snippets_found": 3
       },
       {
         "query": "What is MCP and how does it differ from regular tool use?",
-        "confidence": 0.2,
+        "confidence": 0.1,
         "snippets_found": 3
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 0.2,
+        "confidence": 0.1,
         "snippets_found": 3
       },
       {
         "query": "How does prompt caching reduce costs in production systems?",
-        "confidence": 0.7,
+        "confidence": 0.8,
         "snippets_found": 3
       },
       {
@@ -50,5 +50,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-04T14:25:48.929641+00:00"
+  "scored_at": "2026-04-04T14:26:18.522786+00:00"
 }
