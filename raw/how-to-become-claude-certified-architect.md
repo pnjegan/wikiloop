@@ -3,7 +3,8 @@ source: https://www.lowcode.agency/blog/how-to-become-claude-certified-architect
 ingested_at: 2026-04-04T14:23:58.490536+00:00
 file_type: url
 word_count: 3403
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T14:37:16.672225+00:00
 ---
 
 # How to Become a Claude Certified Architect (Step-by-Step Guide)

@@ -1,8 +1,8 @@
 {
-  "coverage": 0.8696,
+  "coverage": 0.913,
   "consistency": 0.9286,
-  "gap": 0.4,
-  "total": 0.7728,
+  "gap": 0.4625,
+  "total": 0.8058,
   "details": {
     "raw_files": 23,
     "canonical_concepts": 14,
@@ -30,12 +30,12 @@
       },
       {
         "query": "How does prompt caching reduce costs in production systems?",
-        "confidence": 0.3,
+        "confidence": 0.7,
         "snippets_found": 3
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.1,
+        "confidence": 0.2,
         "snippets_found": 3
       },
       {
@@ -50,5 +50,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-04T14:36:43.295815+00:00"
+  "scored_at": "2026-04-04T14:37:28.729535+00:00"
 }

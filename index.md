@@ -35,7 +35,18 @@
 
 - [wiki/concepts/claude-code-agentic-loop.md](wiki/concepts/claude-code-agentic-loop.md) — Claude Code operates as an agentic loop system with transparent tool execution, configuration-driven behavior, and support for subagents, Skills, and process control hooks | concepts: claude-code-agentic-loop, agentic-loop, tool-design, claude-code, autonomous-systems, model-context-protocol, context-management | confidence: 0.92
 
+- [wiki/concepts/claude-certified-architect.md](wiki/concepts/claude-certified-architect.md) — Claude Certified Architect (CCA) is Anthropic's first official technical certification for production-scale Claude AI system architects | concepts: claude-certified-architect, anthropic-certification, ai-architecture-certification, claude-partner-network, production-ai-systems | confidence: 0.95
+
 ## Edges
+- claude-certified-architect → anthropic-certification [EXTENDS]
+- claude-certified-architect → ai-architecture-certification [EXTENDS]
+- claude-certified-architect → claude-partner-network [REQUIRES]
+- claude-certified-architect → production-ai-systems [REQUIRES]
+- claude-certified-architect → agentic-loop [REQUIRES]
+- claude-certified-architect → tool-design [REQUIRES]
+- claude-certified-architect → prompt-engineering [REQUIRES]
+- claude-certified-architect → context-management [REQUIRES]
+- claude-certified-architect → model-context-protocol [REQUIRES]
 - claude-code-agentic-loop → agentic-loop [EXTENDS]
 - claude-code-agentic-loop → tool-design [REQUIRES]
 - claude-code-agentic-loop → claude-code [EXTENDS]
@@ -140,6 +151,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- ai-architecture-certification
+- claude-partner-network
+- production-ai-systems
+- anthropic-skilljar
+- enterprise-claude-adoption
 - claude-md-best-practices
 - skills-development
 - hook-implementation-patterns
