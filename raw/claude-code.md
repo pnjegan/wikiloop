@@ -3,7 +3,8 @@ source: https://aicodingtools.blog/en/claude-code/
 ingested_at: 2026-04-04T16:59:35.690540+00:00
 file_type: url
 word_count: 614
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T17:06:41.687314+00:00
 ---
 
 # Claude Code | AI Coding Tools Docs

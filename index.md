@@ -15,6 +15,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -60,7 +61,15 @@
 
 
 
+
 ## Edges
+- claude-code → tool-design [EXTENDS]
+- claude-code → context-management [EXTENDS]
+- claude-code → autonomous-systems [EXTENDS]
+- claude-code → model-context-protocol [REQUIRES]
+- agentic-search → claude-code [EXTENDS]
+- multi-file-coordination → claude-code [EXTENDS]
+- defensive-security → claude-code [EXTENDS]
 - claude-code-memory → claude-code [EXTENDS]
 - claude-code-memory → context-management [EXTENDS]
 - claude-code-memory → session-management [REQUIRES]
@@ -286,6 +295,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- terminal-workflow-optimization
+- claude-opus-4-1
+- codebase-pattern-learning
+- todo-system-implementation
 - settings-management
 - project-documentation
 - context-persistence
