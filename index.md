@@ -13,6 +13,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -56,7 +57,15 @@
 
 
 
+
 ## Edges
+- mcp-authorization-patterns → model-context-protocol [EXTENDS]
+- mcp-authorization-patterns → enterprise-security-frameworks [REQUIRES]
+- mcp-authorization-patterns → token-delegation [REQUIRES]
+- mcp-authorization-patterns → authentication [REQUIRES]
+- token-delegation → authentication [EXTENDS]
+- workload-identity → authentication [EXTENDS]
+- credential-translation → security-protocols [EXTENDS]
 - building-effective-agents → agentic-workflows [EXTENDS]
 - building-effective-agents → autonomous-systems [EXTENDS]
 - building-effective-agents → tool-design [REQUIRES]
@@ -272,6 +281,14 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- spiffe
+- oauth-federation
+- privilege-scoping
+- audit-trails
+- microsoft-obo-pattern
+- aws-federation
+- saas-api-integration
+- cryptographic-verifiable-identity
 - workflow-orchestration
 - agent-evaluation-metrics
 - production-agent-monitoring

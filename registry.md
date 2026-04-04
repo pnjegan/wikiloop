@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/building-effective-agents.md](wiki/concepts/building-effective-agents.md) — Comprehensive guide to building production AI agents from simple workflows to autonomous systems | concepts: building-effective-agents, agentic-systems, augmented-llm, prompt-chaining, routing-workflow, parallelization-workflow, orchestrator-workers, evaluator-optimizer, autonomous-agents, tool-design-principles, agent-computer-interface | confidence: 0.92
+- [wiki/concepts/mcp-authorization-patterns.md](wiki/concepts/mcp-authorization-patterns.md) — Enterprise MCP server authorization patterns for secure downstream access with proper attribution and privilege scoping | concepts: mcp-authorization-patterns, token-delegation, workload-identity, credential-translation, enterprise-security-frameworks | confidence: 0.95

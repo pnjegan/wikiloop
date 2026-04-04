@@ -3,7 +3,8 @@ source: https://stacklok.com/blog/mcp-server-authorization-for-downstream-access
 ingested_at: 2026-04-04T17:00:13.857235+00:00
 file_type: url
 word_count: 1854
-compiled: false
+compiled: true
+compiled_at: 2026-04-04T17:05:14.035344+00:00
 ---
 
 # MCP server authorization for downstream access
