@@ -51,6 +51,7 @@ BUILD NOTES FOR CLAUDE CODE:
 ═══════════════════════════════════════════════════════════════════════════════
 """
 
+import re
 import sys
 import csv
 import json
@@ -68,7 +69,13 @@ from output import promote_pending
 
 WIKILOOP_ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = WIKILOOP_ROOT / 'raw'
+WIKI_DIR = WIKILOOP_ROOT / 'wiki'
 RESULTS_TSV = WIKILOOP_ROOT / 'results.tsv'
+MEMORY_PATH = WIKILOOP_ROOT / 'MEMORY.md'
+GAP_REPORT_PATH = WIKILOOP_ROOT / 'gap_report.md'
+SAFE_STAGE_PATHS = ['wiki', 'raw', 'index.md', 'registry.md', 'score.json',
+                    'gap_report.md', 'heal_report.md', 'forget_report.md',
+                    'questions.md', 'questions_history.md', 'MEMORY.md']
 _LOG_DIR = WIKILOOP_ROOT / 'logs'
 _LOG_DIR.mkdir(exist_ok=True)
 
@@ -106,6 +113,82 @@ def get_uncompiled() -> list[Path]:
             if len(parts) >= 3 and 'compiled: false' in parts[1]:
                 uncompiled.append(f)
     return uncompiled
+
+
+def _parse_gap_scores() -> list[tuple[str, float]]:
+    """Parse gap_report.md into list of (query, score) tuples."""
+    if not GAP_REPORT_PATH.exists():
+        return []
+    gaps = []
+    for line in GAP_REPORT_PATH.read_text(encoding='utf-8').splitlines():
+        m = re.match(r'^- \*\*([0-9.]+)\*\* — (.+?)(?:\s*\(\d+ snippets?\))?$', line.strip())
+        if m:
+            gaps.append((m.group(2).strip(), float(m.group(1))))
+    return gaps
+
+
+def rank_by_expected_impact(docs: list[Path]) -> list[Path]:
+    """KAIROS: rank uncompiled docs by expected WikiScore impact."""
+    gaps = _parse_gap_scores()
+    if not gaps:
+        return docs
+    scored = []
+    for doc in docs:
+        text = doc.read_text(encoding='utf-8').lower()
+        impact = 0.0
+        matched = []
+        for query, gap_score in gaps:
+            terms = [w.strip('?.,!') for w in query.lower().split()
+                     if len(w) > 3 and w not in {'what','how','does','this','that','with','from','they','have','been','will','about'}]
+            hits = sum(1 for t in terms if t in text)
+            if hits >= 2:
+                impact += (1.0 / max(0.05, gap_score)) * (hits / len(terms))
+                matched.append(f'{query[:40]}({gap_score})')
+        scored.append((doc, impact, matched))
+    scored.sort(key=lambda x: x[1], reverse=True)
+    print("\nKAIROS priority order:")
+    for i, (doc, imp, m) in enumerate(scored, 1):
+        print(f"  {i}. {doc.name} (impact={imp:.2f}, gaps={len(m)})")
+        _logger.info('kairos | %.2f | %s', imp, doc.name)
+    return [d for d, _, _ in scored]
+
+
+def safe_stage(repo: git.Repo) -> None:
+    """Stage only SAFE_STAGE_PATHS. Never stages .claude/, .dev-cdc/, .env, logs/."""
+    for p in SAFE_STAGE_PATHS:
+        if (WIKILOOP_ROOT / p).exists():
+            repo.git.add(p)
+
+
+def update_memory(final_score: WikiScore, baseline_total: float, results: list[LoopResult]) -> None:
+    """Auto-update MEMORY.md CURRENT_STATE and NEXT_ACTIONS after each loop run."""
+    if not MEMORY_PATH.exists():
+        return
+    now = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
+    article_count = len(list(WIKI_DIR.rglob('*.md')))
+    raw_count = len(list(RAW_DIR.glob('*.md')))
+    compiled = sum(1 for r in results if r.action in ('keep', 'dry_run'))
+    errored = sum(1 for r in results if r.action == 'error')
+    discarded = sum(1 for r in results if r.action == 'discard')
+    gaps = _parse_gap_scores()
+    gap_lines = ', '.join(f'{q[:30]} ({s})' for q, s in gaps[:3]) if gaps else 'none'
+    new_state = f"""## CURRENT_STATE
+- WikiScore: {final_score.total:.4f} (coverage={final_score.coverage:.2f}, consistency={final_score.consistency:.2f}, gap={final_score.gap:.2f})
+- Articles: {article_count} (wiki/)
+- Raw docs: {raw_count} (raw/)
+- Last loop: {now} — {compiled} compiled, {errored} errored, {discarded} discarded, {baseline_total:.4f} → {final_score.total:.4f}
+- Cron: installed (loop daily 2am, heal Sun 3am, forget Sun 4am)
+- Known gaps: {gap_lines}"""
+    next_lines = []
+    for i, (q, s) in enumerate(gaps[:3], 1):
+        next_lines.append(f"{i}. Fill gap: {q} (score {s})")
+    next_lines.append(f"{len(next_lines)+1}. Monitor WikiScore overnight after cron runs")
+    new_actions = "## NEXT_ACTIONS\n" + '\n'.join(next_lines)
+    text = MEMORY_PATH.read_text(encoding='utf-8')
+    text = re.sub(r'## CURRENT_STATE\n.*?(?=\n## |\Z)', new_state + '\n', text, flags=re.DOTALL)
+    text = re.sub(r'## NEXT_ACTIONS\n.*?(?=\n## |\nThis file|\Z)', new_actions + '\n', text, flags=re.DOTALL)
+    MEMORY_PATH.write_text(text, encoding='utf-8')
+    print(f"MEMORY.md auto-updated (WikiScore: {final_score.total:.4f})")
 
 
 def detect_plateau(results_tsv: Path = None, days: int = None) -> bool:
@@ -169,10 +252,12 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
 
     _logger.info('loop started | trigger=%s | docs=%d | dry_run=%s', trigger, len(uncompiled), _DRY_RUN)
 
-    # Check pending review files before starting
     promoted = promote_pending(dry_run=_DRY_RUN)
     if promoted:
         _logger.info('promoted %d pending files before loop', len(promoted))
+
+    # KAIROS: rank by expected impact
+    uncompiled = rank_by_expected_impact(uncompiled)
 
     # Create branch
     date_str = now.strftime('%Y%m%d')
@@ -202,24 +287,32 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
         print(f"\n--- Compiling: {raw_path.name} ---")
         _logger.info('iteration | doc=%s', raw_path.name)
 
+        # Atomic compile + index (M1 fix)
+        article_path = None
+        cr = None
         try:
-            # Step 1: compile
             cr = compile_doc(raw_path)
             print(f"  Compiled → {cr.file} ({cr.action})")
-
-            # Step 2: index
-            wiki_path = WIKILOOP_ROOT / cr.file
-            delta = update_index(wiki_path, cr)
+            article_path = WIKILOOP_ROOT / cr.file
+            delta = update_index(article_path, cr)
             print(f"  Indexed: {len(delta.new_edges)} edges, {len(delta.new_gaps)} gaps")
+        except Exception as e:
+            if article_path and article_path.exists() and cr and cr.action == 'create':
+                article_path.unlink()
+                _logger.warning('rolled back article: %s', article_path)
+            repo.git.checkout('--', '.')
+            _logger.error('atomic op failed | doc=%s | %s', raw_path.name, e)
+            print(f"  ERROR (atomic rollback): {e}")
+            results.append(LoopResult(ts, 'error', raw_path.name, current_best, current_best))
+            continue
 
-            # Step 3: score
+        try:
             new_score = run_score()
             print(f"  Score: {new_score.total:.4f} (was {current_best:.4f}, delta={new_score.total - current_best:+.4f})")
 
-            # Step 4: commit or reset
             if new_score.total >= current_best:
                 if not _DRY_RUN:
-                    repo.git.add(A=True)
+                    safe_stage(repo)
                     repo.index.commit(f"compile: {cr.file} (+{new_score.total - current_best:.3f})")
                     _logger.info('keep | %s | score=%.4f (+%.4f)', cr.file, new_score.total, new_score.total - current_best)
                     action = 'keep'
@@ -238,18 +331,12 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
                     action = 'dry_run'
                     print(f"  [DRY RUN] Would discard: {cr.file} (score dropped)")
 
-            results.append(LoopResult(
-                timestamp=ts, action=action, file=cr.file,
-                score_before=baseline.total, score_after=new_score.total,
-            ))
+            results.append(LoopResult(ts, action, cr.file, baseline.total, new_score.total))
 
-        except (CompileError, Exception) as e:
+        except Exception as e:
             _logger.error('error | doc=%s | %s', raw_path.name, e)
             print(f"  ERROR: {e}")
-            results.append(LoopResult(
-                timestamp=ts, action='error', file=raw_path.name,
-                score_before=current_best, score_after=current_best,
-            ))
+            results.append(LoopResult(ts, 'error', raw_path.name, current_best, current_best))
 
     # Write results.tsv
     append_results(results)
@@ -258,10 +345,43 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
     if detect_plateau():
         print("\n⚠ Plateau detected — consider running forget.py")
 
+    # Auto-update MEMORY.md
+    final_score = run_score()
+    update_memory(final_score, baseline.total, results)
+
+    # Merge back to main (C2 fix)
+    if not _DRY_RUN:
+        any_kept = any(r.action == 'keep' for r in results)
+        if any_kept and current_best > baseline.total:
+            safe_stage(repo)
+            try:
+                repo.index.commit("loop: post-loop state update")
+            except Exception:
+                pass
+            repo.git.checkout('main')
+            repo.git.merge(branch_name, '--no-ff',
+                           '-m', f'loop: merge {branch_name} WikiScore {baseline.total:.4f}→{current_best:.4f}')
+            repo.git.branch('-d', branch_name)
+            _logger.info('merged %s to main', branch_name)
+            print(f"Merged {branch_name} to main")
+        else:
+            try:
+                repo.git.stash()
+            except Exception:
+                pass
+            repo.git.checkout('main')
+            repo.git.branch('-D', branch_name)
+            try:
+                repo.git.stash('pop')
+            except Exception:
+                pass
+            _logger.info('deleted %s (no improvement)', branch_name)
+            print(f"Deleted {branch_name} (no improvement)")
+
     # Summary
     print(f"\nLoop complete: {len(results)} iterations")
-    print(f"Final WikiScore: {current_best:.4f} (started at {baseline.total:.4f})")
-    _logger.info('loop complete | iterations=%d | final=%.4f | baseline=%.4f', len(results), current_best, baseline.total)
+    print(f"Final WikiScore: {final_score.total:.4f} (started at {baseline.total:.4f})")
+    _logger.info('loop complete | iterations=%d | final=%.4f | baseline=%.4f', len(results), final_score.total, baseline.total)
 
     return results
 
