@@ -143,7 +143,8 @@ def score_consistency() -> float:
 
 
 def _search_wiki(query: str, top_k: int = 3) -> list[str]:
-    """Search wiki articles. Returns best 1000-char snippet per article."""
+    """Search wiki articles. Returns best 1000-char snippet per article.
+    Boosts articles whose filename or H1 title matches query terms."""
     terms = [t.lower() for t in query.split() if len(t) > 2]
     results = []
     for md_file in WIKI_DIR.rglob('*.md'):
@@ -151,8 +152,12 @@ def _search_wiki(query: str, top_k: int = 3) -> list[str]:
         text_lower = text.lower()
         hits = sum(1 for t in terms if t in text_lower)
         if hits > 0:
-            # Return first 1000 chars — captures title + first sections
-            results.append((hits, text[:1000]))
+            # Title/filename boost: articles ABOUT the topic rank higher
+            fname = md_file.stem.replace('-', ' ').lower()
+            title_line = text.split('\n', 1)[0].lower().lstrip('# ')
+            title_hits = sum(2 for t in terms if t in fname or t in title_line)
+            score = hits + title_hits
+            results.append((score, text[:1000]))
     results.sort(key=lambda x: x[0], reverse=True)
     return [snippet for _, snippet in results[:top_k]]
 

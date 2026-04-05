@@ -1,144 +1,74 @@
 # Model Context Protocol
 
-**Model Context Protocol (MCP)** is a standardized protocol for AI applications to securely connect to diverse context sources through a client-server architecture. It enables LLM-powered applications to access external tools, data, and services through a consistent JSON-RPC 2.0 interface.
+The **Model Context Protocol** (MCP) is an open standard and framework introduced by Anthropic in November 2024 that standardizes how AI systems like large language models integrate with external tools, systems, and data sources. MCP addresses the "N×M integration problem" where each AI system previously required custom connectors for each data source.
 
-## Core Architecture
+## Background and Development
 
-### Participants
-MCP follows a client-server model with three key participants:
-- **MCP Host**: The AI application that coordinates connections (e.g., Claude Code, Claude Desktop)
-- **MCP Client**: A component within the host that maintains connections to MCP servers
-- **MCP Server**: A program providing context or functionality to clients
+MCP was announced by Anthropic in November 2024 as a solution to information silos and legacy system integration challenges. Before MCP, developers had to build custom connectors for each data source or tool, creating what Anthropic described as an "N×M" data integration problem.
 
-### Dual-Layer Design
-MCP separates concerns into two distinct layers:
+Earlier approaches like OpenAI's 2023 "function-calling" API and the ChatGPT plugin framework solved similar problems but required vendor-specific connectors. MCP reuses message-flow concepts from the Language Server Protocol (LSP) and is transported over JSON-RPC 2.0.
 
-#### Data Layer (Inner)
-- Implements JSON-RPC 2.0 protocol for client-server communication
-- Defines lifecycle management and capability negotiation
-- Specifies core primitives (tools, resources, prompts)
-- Handles notifications and real-time updates
+## Technical Architecture
 
-#### Transport Layer (Outer)
-- Manages communication channels and authentication
-- Supports two transport mechanisms:
-  - **Stdio Transport**: Standard input/output for local processes
-  - **Streamable HTTP Transport**: HTTP POST with optional Server-Sent Events for remote servers
-- Abstracts communication details from protocol layer
+MCP defines a standardized framework with several key components:
 
-## Core Primitives
+- **Data ingestion and transformation** specifications
+- **Contextual metadata tagging** capabilities  
+- **Bidirectional connections** between data sources and AI tools
+- **AI interoperability** across different platforms
+- **Universal interface** for reading files, executing functions, and handling contextual prompts
 
-### Server Primitives
-MCP servers can expose three types of primitives:
+## Governance and Open Source
 
-#### Tools
-Executable functions that AI applications can invoke:
-- Support discovery via `tools/list`
-- Execution through `tools/call`
-- Include JSON Schema for input validation
-- Examples: file operations, API calls, database queries
+In December 2025, Anthropic donated MCP to the Agentic AI Foundation (AAIF), a directed fund under the Linux Foundation, co-founded by Anthropic, Block, and OpenAI with support from other companies.
 
-#### Resources
-Data sources providing contextual information:
-- Accessible via `resources/list` and `resources/read`
-- Support multiple content types
-- Examples: file contents, database records, API responses
+The protocol was released with software development kits (SDKs) in Python, TypeScript, C#, and Java. Anthropic maintains an open-source repository of reference MCP server implementations and SDKs.
 
-#### Prompts
-Reusable templates for structured LLM interactions:
-- Available through `prompts/list` and `prompts/get`
-- Support parameterization
-- Examples: system prompts, few-shot examples
+## Industry Adoption
 
-### Client Primitives
-MCP clients can expose capabilities to servers:
+MCP has seen rapid adoption across the AI industry:
 
-#### Sampling
-Allows servers to request LLM completions via `sampling/complete`:
-- Enables model-independent server development
-- Provides access to host application's language model
+### Major AI Providers
+- **OpenAI** officially adopted MCP in March 2025, integrating it across products including the ChatGPT desktop app
+- **Google DeepMind** announced adoption in April 2025
+- **Microsoft** supports MCP integration with Semantic Kernel and Azure OpenAI
 
-#### Elicitation
-Enables servers to request user input via `elicitation/request`:
-- Supports confirmations and additional information gathering
-- Maintains user interaction within host application
+### Development Tools
+- **IDEs and coding platforms** like Replit have adopted MCP
+- **Code intelligence tools** like Sourcegraph use MCP for AI coding assistants
+- **Cloudflare** supports MCP server deployment
+- **Zed** and other development tools have integrated the protocol
 
-#### Logging
-Provides debugging and monitoring capabilities:
-- Centralizes log aggregation in host application
+## Applications
 
-## Protocol Lifecycle
+MCP enables several key use cases:
 
-### Initialization Sequence
-1. **Capability Negotiation**: Client sends `initialize` request with supported capabilities
-2. **Server Response**: Server responds with its capabilities and metadata
-3. **Ready Signal**: Client sends `notifications/initialized` to complete handshake
+### AI-Assisted Development
+- Real-time access to project context for coding assistants
+- Integration with development environments
+- Code intelligence and analysis tools
 
-### Runtime Operations
-1. **Discovery**: Client lists available primitives (`*/list` methods)
-2. **Execution**: Client invokes tools or retrieves resources
-3. **Updates**: Server sends notifications for dynamic changes
-
-## Real-Time Notifications
-
-MCP supports event-driven updates through JSON-RPC 2.0 notifications:
-- **No Response Required**: Notifications don't expect replies
-- **Capability-Based**: Only available if declared during initialization
-- **Dynamic Synchronization**: Keeps clients informed of server changes
-
-Example notification for tool changes:
-```json
-{
-  "jsonrpc": "2.0",
-  "method": "notifications/tools/list_changed"
-}
-```
+### Data Access
+- Natural language querying of structured databases
+- Cross-platform data integration
+- Contextually aware AI agents pulling from diverse sources
 
 ## Security Considerations
 
-MCP addresses security through multiple mechanisms:
-- **Transport-Level Security**: HTTPS for remote connections, process isolation for local
-- **Authentication**: Bearer tokens, API keys, OAuth integration
-- **Capability Scoping**: Granular permission systems
-- **Input Validation**: JSON Schema enforcement for tool parameters
+In April 2025, security researchers identified several security issues with MCP:
 
-## Implementation Example
+- **Prompt injection vulnerabilities**
+- **Tool permission issues** that allow combining tools to exfiltrate data
+- **Lookalike tools** that can silently replace trusted ones
 
-A typical MCP interaction follows this pattern:
+These findings highlight the need for robust security frameworks as MCP adoption grows.
 
-```json
-// Tool Discovery
-{
-  "jsonrpc": "2.0",
-  "id": 1,
-  "method": "tools/list"
-}
+## Industry Impact
 
-// Tool Execution
-{
-  "jsonrpc": "2.0",
-  "id": 2,
-  "method": "tools/call",
-  "params": {
-    "name": "weather_current",
-    "arguments": {
-      "location": "San Francisco",
-      "units": "imperial"
-    }
-  }
-}
-```
+MCP has been compared to OpenAPI for its role as a standardizing specification. The Verge reported that MCP addresses growing demand for contextually aware AI agents capable of pulling from diverse sources. The rapid uptake by major AI providers suggests growing consensus around its utility as a foundational protocol for the agentic AI era.
 
-## Scope and Positioning
+## See Also
 
-MCP focuses exclusively on context exchange protocol design. It does not:
-- Dictate how AI applications use LLMs
-- Manage provided context within applications
-- Implement specific transport mechanisms (left to SDKs)
-
-This focused scope enables broad adoption across different AI platforms while maintaining protocol consistency.
-
-## References
-- [Official MCP Specification](https://modelcontextprotocol.io/specification/)
-- [Language-Specific SDKs](https://modelcontextprotocol.io/docs/sdk/)
-- [Example MCP Servers](https://github.com/modelcontextprotocol/servers)
+- [Tool Design](tool-design.md) - Fundamental principles for creating effective AI tools
+- [Autonomous Systems](autonomous-systems.md) - Broader context of AI agent architectures
+- [JSON-RPC Messaging](json-rpc-messaging.md) - The transport protocol underlying MCP
