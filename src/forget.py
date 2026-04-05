@@ -361,3 +361,9 @@ def trigger_full_recompilation() -> bool:
         _logger.info('recompile loses | new=%.4f <= old=%.4f', new_score.total, current_score.total)
 
     return new_wins
+
+
+if __name__ == "__main__":
+    import sys
+    dry_run = "--dry-run" in sys.argv or "--apply" not in sys.argv
+    forget(dry_run=dry_run)

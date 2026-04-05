@@ -75,7 +75,8 @@ MEMORY_PATH = WIKILOOP_ROOT / 'MEMORY.md'
 GAP_REPORT_PATH = WIKILOOP_ROOT / 'gap_report.md'
 SAFE_STAGE_PATHS = ['wiki', 'raw', 'index.md', 'registry.md', 'score.json',
                     'gap_report.md', 'heal_report.md', 'forget_report.md',
-                    'questions.md', 'questions_history.md', 'MEMORY.md']
+                    'questions.md', 'questions_history.md', 'MEMORY.md',
+                    'src', 'wiki.config.json', 'requirements.txt', '.gitignore']
 _LOG_DIR = WIKILOOP_ROOT / 'logs'
 _LOG_DIR.mkdir(exist_ok=True)
 
@@ -283,7 +284,11 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
 
     # Baseline score
     print("Recording baseline score...")
-    baseline = run_score()
+    try:
+        baseline = run_score()
+    except Exception as e:
+        _logger.warning('baseline score failed (%s), using score_fast', e)
+        baseline = run_score_fast()
     current_best = baseline.total
     print(f"Baseline WikiScore: {baseline.total:.4f} (cov={baseline.coverage:.2f} con={baseline.consistency:.2f} gap={baseline.gap:.2f})")
     _logger.info('baseline | total=%.4f', baseline.total)
@@ -363,7 +368,11 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
         print("\n⚠ Plateau detected — consider running forget.py")
 
     # Auto-update MEMORY.md
-    final_score = run_score()
+    try:
+        final_score = run_score()
+    except Exception as e:
+        _logger.warning('final score failed (%s), using score_fast', e)
+        final_score = run_score_fast()
     update_memory(final_score, baseline.total, results)
 
     # Merge back to main (C2 fix)

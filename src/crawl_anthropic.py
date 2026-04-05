@@ -14,7 +14,7 @@ from urllib.parse import urlparse
 
 import requests
 
-from ingest import ingest, slugify, RAW_DIR, WIKILOOP_ROOT
+from ingest import ingest, to_markdown, add_frontmatter, RAW_DIR, WIKILOOP_ROOT
 
 _LOG_DIR = WIKILOOP_ROOT / 'logs'
 _LOG_DIR.mkdir(exist_ok=True)
@@ -27,6 +27,27 @@ if not _logger.handlers:
     _logger.addHandler(_fh)
 
 LLMS_TXT_URL = 'https://platform.claude.com/llms.txt'
+
+
+def anthropic_slug(url: str) -> str:
+    """Derive unique slug from Anthropic docs URL using last 2 path segments.
+    e.g. '.../agent-sdk/overview.md' → 'agent-sdk--overview'
+         '.../tool-use/overview.md'  → 'tool-use--overview'
+    Prevents collision where 5 different 'overview.md' pages overwrite each other."""
+    parsed = urlparse(url)
+    segments = [s for s in parsed.path.rstrip('/').split('/') if s]
+    # Take last 2 segments, strip .md from the final one
+    if len(segments) >= 2:
+        parent = segments[-2]
+        leaf = segments[-1].replace('.md', '')
+        slug = f"{parent}--{leaf}"
+    elif segments:
+        slug = segments[-1].replace('.md', '')
+    else:
+        slug = 'untitled'
+    # Clean: lowercase, non-alphanum to hyphens
+    slug = re.sub(r'[^a-z0-9-]+', '-', slug.lower()).strip('-')
+    return slug
 
 # CCAF-relevant path prefixes (English only)
 RELEVANT_PREFIXES = (
@@ -65,7 +86,7 @@ def check_already_ingested(urls: list[str]) -> tuple[list[str], list[str]]:
     already = []
     new = []
     for url in urls:
-        slug = slugify(url)
+        slug = anthropic_slug(url)
         if slug in existing:
             already.append(url)
         else:
@@ -89,10 +110,18 @@ def crawl(sleep_between: float = 0.5) -> dict:
     for i, url in enumerate(new, 1):
         print(f"\n  [{i}/{len(new)}] {url}")
         try:
-            path = ingest(url)
+            # Use anthropic_slug for filename (avoids collision),
+            # but fetch content via ingest's to_markdown + add_frontmatter
+            content = to_markdown(url)
+            word_count = len(content.split())
+            slug = anthropic_slug(url)
+            out_path = RAW_DIR / f"{slug}.md"
+            full = add_frontmatter(content, url, word_count)
+            out_path.write_text(full, encoding='utf-8')
+            print(f"Ingested: {out_path.relative_to(WIKILOOP_ROOT)} ({word_count} words)")
             results['ingested'] += 1
-            results['details'].append({'url': url, 'status': 'ingested', 'path': str(path.relative_to(WIKILOOP_ROOT))})
-            _logger.info('ingested | %s', url)
+            results['details'].append({'url': url, 'status': 'ingested', 'path': str(out_path.relative_to(WIKILOOP_ROOT))})
+            _logger.info('ingested | %s → %s', url, slug)
         except Exception as e:
             results['failed'] += 1
             results['details'].append({'url': url, 'status': 'failed', 'error': str(e)})

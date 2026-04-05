@@ -264,3 +264,9 @@ def apply_corrections(findings: list[HealFinding]) -> None:
         _logger.info('apply_corrections | %s (severity=%s) — manual review needed', f.article, f.severity)
         # v0: log only. v1: LLM rewrite + commit.
         print(f"  [APPLY] {f.article} — {f.severity} severity, {len(f.contradictions)} contradictions")
+
+
+if __name__ == "__main__":
+    import sys
+    dry_run = "--dry-run" in sys.argv
+    heal(dry_run=dry_run)
