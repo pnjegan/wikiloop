@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/papers/claude-code-architecture-analysis.md](wiki/papers/claude-code-architecture-analysis.md) — Technical analysis of Claude Code's five-layer architecture including agent loop, context management, execution surface, governance, and extensibility layers | concepts: claude-code-architecture, agentic-systems, ai-safety, model-context-protocol, execution-environments, permission-systems, context-management, hooks, sandboxing, subagents | confidence: 0.95
+- [wiki/concepts/agentic-loop.md](wiki/concepts/agentic-loop.md) — Core iterative execution architecture transforming LLMs from text generators to autonomous action-taking agents | concepts: agentic-loop, tool-design, autonomous-systems, prompt-engineering, cost-optimization | confidence: 0.95

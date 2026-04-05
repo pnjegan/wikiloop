@@ -27,6 +27,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -84,7 +85,12 @@
 
 
 
+
 ## Edges
+- agentic-loop → tool-design [REQUIRES]
+- agentic-loop → autonomous-systems [EXTENDS]
+- agentic-loop → prompt-engineering [REQUIRES]
+- agentic-loop → cost-optimization [REQUIRES]
 - claude-code-architecture → agentic-systems [EXTENDS]
 - claude-code-architecture → execution-environments [REQUIRES]
 - claude-code-architecture → permission-systems [REQUIRES]
@@ -381,6 +387,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- react-framework
+- llmcompiler
+- multi-agent-patterns
+- stopping-conditions
+- agent-middleware
 - execution-environments
 - ai-governance
 - supply-chain-security

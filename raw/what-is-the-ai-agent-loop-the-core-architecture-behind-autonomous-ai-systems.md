@@ -3,7 +3,8 @@ source: https://blogs.oracle.com/developers/what-is-the-ai-agent-loop-the-core-a
 ingested_at: 2026-04-05T06:31:15.884886+00:00
 file_type: url
 word_count: 3754
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T06:33:36.318338+00:00
 ---
 
 # What Is the AI Agent Loop? The Core Architecture Behind Autonomous AI Systems | developers
