@@ -35,6 +35,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -100,7 +101,13 @@
 
 
 
+
 ## Edges
+- wikiloop → search-architecture [REQUIRES]
+- wikiloop → loop-safety [REQUIRES]
+- sag → knowledge-synthesis [EXTENDS]
+- source-quality → information-retrieval [EXTENDS]
+- production-metrics → evaluation-driven-development [CONTRASTS]
 - mcp-cncf-security-standards → model-context-protocol [EXTENDS]
 - mcp-cncf-security-standards → kubernetes-security [REQUIRES]
 - mcp-cncf-security-standards → cloud-native-security [EXTENDS]
@@ -444,6 +451,13 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- bm25
+- tf-idf
+- filename-structure
+- collision-detection
+- gap-saturation
+- metric-gaming
+- cli-validation
 - cncf-toc
 - tag-security
 - spiffe-spire

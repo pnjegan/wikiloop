@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/mcp-cncf-security-standards.md](wiki/concepts/mcp-cncf-security-standards.md) — CNCF initiative to standardize MCP server authentication and authorization in cloud-native environments | concepts: mcp-cncf-security-standards, cncf-ai-initiatives, mcp-kubernetes-security, ai-infrastructure-security | confidence: 0.95
+- [wiki/syntheses/wikiloop-session-learnings.md](wiki/syntheses/wikiloop-session-learnings.md) — Production insights from WikiLoop development including search architecture, loop safety, source quality correlation, and SAG vs RAG distinctions | concepts: wikiloop, sag, search-architecture, loop-safety, source-quality, production-metrics | confidence: 0.95
