@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-api-skill.md](wiki/concepts/claude-api-skill.md) — Open-source Agent Skill providing up-to-date Claude API documentation and SDK guidance across 8 programming languages | concepts: claude-api-skill, agent-skills, progressive-disclosure, sdk-documentation, multi-language-support | confidence: 0.93
+- [wiki/concepts/claude-code-features.md](wiki/concepts/claude-code-features.md) — Guide to enabling Claude Code's filesystem-based features in Agent SDK | concepts: claude-code-features, setting-sources, project-instructions, skills-integration, hooks-system, filesystem-hooks, programmatic-hooks | confidence: 0.95

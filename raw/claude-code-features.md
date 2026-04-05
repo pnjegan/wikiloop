@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/agent-sdk/claude-code-features.md
 ingested_at: 2026-04-05T11:00:13.501569+00:00
 file_type: url
 word_count: 1902
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T11:17:13.631101+00:00
 ---
 
 # [no-title]

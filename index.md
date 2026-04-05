@@ -44,6 +44,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -118,7 +119,18 @@
 
 
 
+
 ## Edges
+- claude-code-features → agent-sdk [REQUIRES]
+- claude-code-features → claude-code [EXTENDS]
+- claude-code-features → context-management [REQUIRES]
+- setting-sources → project-instructions [ENABLES]
+- setting-sources → skills-integration [ENABLES]
+- setting-sources → filesystem-hooks [ENABLES]
+- skills-integration → tool-design [REQUIRES]
+- hooks-system → execution-control [EXTENDS]
+- programmatic-hooks → filesystem-hooks [CONTRASTS]
+- claude-code-features → context-window-management [REQUIRES]
 - claude-api-skill → agent-skills [EXTENDS]
 - claude-api-skill → progressive-disclosure [REQUIRES]
 - claude-api-skill → claude-code [REQUIRES]
@@ -506,6 +518,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- execution-control
+- agent-sdk
+- setting-inheritance-patterns
+- claude-code-cli-parity
 - auto-activation-patterns
 - skill-bundling
 - anthropic-skills-repository
