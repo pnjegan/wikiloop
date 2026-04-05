@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/agentic-loop.md](wiki/concepts/agentic-loop.md) — Core iterative execution architecture transforming LLMs from text generators to autonomous action-taking agents | concepts: agentic-loop, tool-design, autonomous-systems, prompt-engineering, cost-optimization | confidence: 0.95
+- [wiki/concepts/model-context-protocol.md](wiki/concepts/model-context-protocol.md) — Standardized protocol for AI applications to securely connect to diverse context sources through JSON-RPC 2.0 client-server architecture | concepts: model-context-protocol, json-rpc-messaging, client-server-architecture, tool-design, runtime-capability-discovery, authentication, security-protocols | confidence: 0.95

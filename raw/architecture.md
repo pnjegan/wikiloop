@@ -3,7 +3,8 @@ source: https://modelcontextprotocol.io/docs/learn/architecture
 ingested_at: 2026-04-05T06:30:53.131187+00:00
 file_type: url
 word_count: 2711
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T06:35:59.039866+00:00
 ---
 
 # Architecture overview - Model Context Protocol

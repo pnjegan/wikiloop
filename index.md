@@ -28,6 +28,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -86,7 +87,14 @@
 
 
 
+
 ## Edges
+- model-context-protocol → json-rpc-messaging [REQUIRES]
+- model-context-protocol → client-server-architecture [REQUIRES]
+- model-context-protocol → tool-design [EXTENDS]
+- model-context-protocol → runtime-capability-discovery [REQUIRES]
+- model-context-protocol → authentication [REQUIRES]
+- model-context-protocol → security-protocols [REQUIRES]
 - agentic-loop → tool-design [REQUIRES]
 - agentic-loop → autonomous-systems [EXTENDS]
 - agentic-loop → prompt-engineering [REQUIRES]
@@ -387,6 +395,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- json-schema-validation
+- transport-layer-protocols
+- stdio-communication
+- server-sent-events
 - react-framework
 - llmcompiler
 - multi-agent-patterns
