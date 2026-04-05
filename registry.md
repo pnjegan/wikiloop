@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-code-skills.md](wiki/concepts/claude-code-skills.md) — Custom commands that extend Claude's capabilities through specialized instructions and workflows using the Agent Skills standard | concepts: claude-code-skills, agent-skills, slash-commands, skill-configuration, subagent-execution, shell-execution, skill-invocation-control, bundled-skills | confidence: 0.95
+- [wiki/concepts/agentic-ai-architecture.md](wiki/concepts/agentic-ai-architecture.md) — Systematic design principles for AI systems that autonomously plan, act, and learn across multiple tools and environments | concepts: agentic-ai-architecture, autonomous-systems, tool-design, multi-agent-systems, production-ai-systems | confidence: 0.95
