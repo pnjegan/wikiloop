@@ -3,7 +3,8 @@ source: manual-entry
 ingested_at: 2026-04-05T10:00:00+00:00
 file_type: md
 word_count: 410
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T06:19:02.362709+00:00
 ---
 
 # Idea File vs Repository: The New Economics of Software Distribution

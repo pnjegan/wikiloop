@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/hallucination-compounding-resolution.md](wiki/concepts/hallucination-compounding-resolution.md) — Architectural patterns preventing hallucination compounding in self-modifying AI systems through ground truth anchoring | concepts: hallucination-compounding-resolution, ground-truth-anchoring, nuclear-recompilation, self-consistent-fiction | confidence: 0.95
+- [wiki/concepts/idea-file-vs-repo-economics.md](wiki/concepts/idea-file-vs-repo-economics.md) — Analysis of the shift from repository-based to idea-file-based software distribution, where AI agents generate custom implementations from specifications rather than cloning existing code | concepts: idea-file-distribution, repository-distribution, software-distribution-economics, spec-first-development, ai-assisted-development | confidence: 0.95

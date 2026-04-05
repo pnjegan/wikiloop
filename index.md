@@ -24,6 +24,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -78,7 +79,13 @@
 
 
 
+
 ## Edges
+- idea-file-distribution → spec-first-development [EXTENDS]
+- idea-file-distribution → ai-assisted-development [REQUIRES]
+- repository-distribution → idea-file-distribution [CONTRASTS]
+- software-distribution-economics → idea-file-distribution [EXTENDS]
+- spec-first-development → prompt-engineering [EXTENDS]
 - hallucination-compounding-resolution → ai-safety [EXTENDS]
 - hallucination-compounding-resolution → system-architecture [REQUIRES]
 - ground-truth-anchoring → hallucination-compounding-resolution [EXTENDS]
@@ -356,6 +363,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- open-source
+- specification-quality
+- environmental-adaptation
+- bespoke-generation
+- implementation-ephemeral
 - goodharts-law-ai-systems
 - iterative-refinement-patterns
 - drift-detection
