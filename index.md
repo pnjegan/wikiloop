@@ -21,6 +21,11 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -72,7 +77,35 @@
 
 
 
+
+
+
+
+
 ## Edges
+- enterprise-wikiloop → wikiloop [EXTENDS]
+- enterprise-wikiloop → streaming-ingestion [REQUIRES]
+- enterprise-wikiloop → governance-requirements [REQUIRES]
+- enterprise-wikiloop → institutional-knowledge [REQUIRES]
+- enterprise-wikiloop → knowledge-synthesis [REQUIRES]
+- idea-file-distribution → spec-first-development [EXTENDS]
+- idea-file-distribution → ai-assisted-development [REQUIRES]
+- repository-distribution → idea-file-distribution [CONTRASTS]
+- software-distribution-economics → idea-file-distribution [EXTENDS]
+- spec-first-development → prompt-engineering [EXTENDS]
+- hallucination-compounding-resolution → ai-safety [EXTENDS]
+- hallucination-compounding-resolution → system-architecture [REQUIRES]
+- ground-truth-anchoring → hallucination-compounding-resolution [EXTENDS]
+- nuclear-recompilation → hallucination-compounding-resolution [EXTENDS]
+- self-consistent-fiction → hallucination-compounding-resolution [EXTENDS]
+- idea-file-concept → spec-first-development [EXTENDS]
+- idea-file-concept → ai-assisted-development [REQUIRES]
+- idea-file-concept → articulation-bottleneck [EXTENDS]
+- idea-file-concept → specification-quality [REQUIRES]
+- spec-first-development → ai-assisted-development [REQUIRES]
+- articulation-bottleneck → specification-quality [EXTENDS]
+- spec-first-development → prompt-engineering [EXTENDS]
+- specification-quality → tool-design [EXTENDS]
 - mcp-production-patterns → model-context-protocol [EXTENDS]
 - mcp-production-patterns → production-ai-systems [REQUIRES]
 - mcp-containerization → mcp-production-patterns [EXTENDS]
@@ -337,6 +370,28 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- wikiloop
+- streaming-ingestion
+- governance-requirements
+- institutional-knowledge
+- knowledge-synthesis
+- open-source
+- specification-quality
+- environmental-adaptation
+- bespoke-generation
+- implementation-ephemeral
+- goodharts-law-ai-systems
+- iterative-refinement-patterns
+- drift-detection
+- immutable-ground-truth-design
+- implementation-bottleneck
+- specification-hierarchy
+- adversarial-specification
+- constraint-forward-design
+- implementation-bottleneck
+- specification-hierarchy
+- adversarial-specification
+- constraint-forward-design
 - kubernetes-deployment
 - api-gateway-implementations
 - secrets-management
