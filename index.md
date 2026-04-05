@@ -20,6 +20,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -70,7 +71,20 @@
 
 
 
+
 ## Edges
+- mcp-production-patterns → model-context-protocol [EXTENDS]
+- mcp-production-patterns → production-ai-systems [REQUIRES]
+- mcp-containerization → mcp-production-patterns [EXTENDS]
+- mcp-security → mcp-production-patterns [REQUIRES]
+- mcp-scaling → mcp-production-patterns [REQUIRES]
+- api-gateway-pattern → mcp-production-patterns [EXTENDS]
+- mcp-guardian-pattern → security-protocols [EXTENDS]
+- mcp-monitoring → production-ai-reliability [EXTENDS]
+- mcp-authentication → authentication [EXTENDS]
+- mcp-registry-service → runtime-capability-discovery [EXTENDS]
+- horizontal-scaling → mcp-scaling [EXTENDS]
+- stateless-design → mcp-scaling [EXTENDS]
 - rag-long-context-integration → rag [EXTENDS]
 - rag-long-context-integration → context-window-management [REQUIRES]
 - rag-long-context-integration → token-budgeting [REQUIRES]
@@ -323,6 +337,14 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- kubernetes-deployment
+- api-gateway-implementations
+- secrets-management
+- rate-limiting-patterns
+- version-negotiation
+- compliance-frameworks
+- disaster-recovery
+- multi-cloud-deployment
 - gemini-1.5-pro
 - llama-3.1-models
 - order-preserving-retrieval
