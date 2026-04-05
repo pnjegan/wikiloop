@@ -33,6 +33,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -96,7 +97,11 @@
 
 
 
+
 ## Edges
+- claude-hooks → claude-code [REQUIRES]
+- claude-hooks → event-driven-programming [EXTENDS]
+- claude-hooks → development-automation [EXTENDS]
 - personal-wiki-skill → knowledge-synthesis [EXTENDS]
 - personal-wiki-skill → pattern-recognition [REQUIRES]
 - personal-wiki-skill → tool-design [EXTENDS]
@@ -430,6 +435,13 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- shell-scripting
+- json-processing
+- middleware-patterns
+- system-interceptors
+- process-lifecycle-management
+- security-boundaries
+- deterministic-enforcement
 - biographical-data-processing
 - ai-planning
 - agent-memory

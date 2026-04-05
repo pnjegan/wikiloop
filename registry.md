@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/skills/personal-wiki-skill.md](wiki/skills/personal-wiki-skill.md) — Claude skill for compiling personal data into structured knowledge wiki emphasizing synthesis over categorization | concepts: personal-wiki-skill, knowledge-synthesis, pattern-recognition, tool-design | confidence: 0.95
+- [wiki/concepts/claude-hooks.md](wiki/concepts/claude-hooks.md) — deterministic shell command interceptors that enforce agent behavior at system level | concepts: claude-hooks, claude-code, event-driven-programming, development-automation | confidence: 0.95
