@@ -22,6 +22,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -74,7 +75,12 @@
 
 
 
+
 ## Edges
+- idea-file-concept → spec-first-development [EXTENDS]
+- idea-file-concept → ai-assisted-development [REQUIRES]
+- idea-file-concept → articulation-bottleneck [EXTENDS]
+- idea-file-concept → specification-quality [REQUIRES]
 - spec-first-development → ai-assisted-development [REQUIRES]
 - articulation-bottleneck → specification-quality [EXTENDS]
 - spec-first-development → prompt-engineering [EXTENDS]
@@ -343,6 +349,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- implementation-bottleneck
+- specification-hierarchy
+- adversarial-specification
+- constraint-forward-design
 - implementation-bottleneck
 - specification-hierarchy
 - adversarial-specification

@@ -3,7 +3,8 @@ source: raw/karpathy-idea-file-concept.md
 ingested_at: 2026-04-05T06:17:15.751523+00:00
 file_type: md
 word_count: 449
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T06:18:01.445670+00:00
 ---
 
 ---

@@ -1,8 +1,8 @@
 {
-  "coverage": 0.9167,
+  "coverage": 0.9375,
   "consistency": 0.9474,
-  "gap": 0.6583,
-  "total": 0.8628,
+  "gap": 0.6667,
+  "total": 0.8732,
   "details": {
     "raw_files": 48,
     "canonical_concepts": 19,
@@ -15,7 +15,7 @@
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.8,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -45,12 +45,12 @@
       },
       {
         "query": "What is context management and why does it matter at scale?",
-        "confidence": 0.9,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
         "query": "What is CLAUDE.md and how does it control Claude Code behaviour?",
-        "confidence": 0.1,
+        "confidence": 0.2,
         "snippets_found": 5
       },
       {
@@ -70,5 +70,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-05T06:17:50.683148+00:00"
+  "scored_at": "2026-04-05T06:18:16.937123+00:00"
 }
