@@ -1,5 +1,5 @@
 # Gap Report
-Generated: 2026-04-05T06:19:55.517582+00:00
+Generated: 2026-04-05T06:19:55.627900+00:00
 ## Unanswered or Weak Queries
 - **0.00** — What are slash commands in Claude Code and how do you create them? (5 snippets)
 - **0.10** — What is CLAUDE.md and how does it control Claude Code behaviour? (5 snippets)
