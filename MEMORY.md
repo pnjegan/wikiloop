@@ -1,12 +1,12 @@
 # WikiLoop Memory
 
 ## CURRENT_STATE
-- WikiScore: 0.8951 (coverage=1.00, consistency=0.95, gap=0.65)
-- Articles: 52 (wiki/)
-- Raw docs: 48 (raw/)
-- Last loop: 2026-04-05 06:19 UTC — 5 compiled, 0 errored, 0 discarded, 0.8524 → 0.8951
+- WikiScore: 0.8582 (coverage=0.93, consistency=0.95, gap=0.62)
+- Articles: 56 (wiki/)
+- Raw docs: 54 (raw/)
+- Last loop: 2026-04-05 06:37 UTC — 3 compiled, 0 errored, 4 discarded, 0.8433 → 0.8582
 - Cron: installed (loop daily 2am, heal Sun 3am, forget Sun 4am)
-- Known gaps: What are slash commands in Cla (0.0), What is CLAUDE.md and how does (0.1), What is Constitutional AI and  (0.1)
+- Known gaps: What is Constitutional AI and  (0.1), What are slash commands in Cla (0.1), How do hooks work in Claude Co (0.2)
 
 ## ARCHITECTURE_DECISIONS
 - score.py never imports compile.py — Goodhart's Law
@@ -18,9 +18,9 @@
 - dry_run: false — flipped 2026-04-04, loop commits are real now
 
 ## NEXT_ACTIONS
-1. Fill gap: What are slash commands in Claude Code and how do you create them? (score 0.0)
-2. Fill gap: What is CLAUDE.md and how does it control Claude Code behaviour? (score 0.1)
-3. Fill gap: What is Constitutional AI and how does it shape Claude values? (score 0.1)
+1. Fill gap: What is Constitutional AI and how does it shape Claude values? (score 0.1)
+2. Fill gap: What are slash commands in Claude Code and how do you create them? (score 0.1)
+3. Fill gap: How do hooks work in Claude Code? (score 0.2)
 4. Monitor WikiScore overnight after cron runs
 
 This file is read by Claude Code at start of every session.
