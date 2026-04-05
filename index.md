@@ -29,6 +29,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -88,7 +89,15 @@
 
 
 
+
 ## Edges
+- constitutional-ai → ai-alignment [EXTENDS]
+- constitutional-ai → rlhf [CONTRASTS]
+- constitutional-ai → reinforcement-learning-from-ai-feedback [REQUIRES]
+- constitutional-ai → self-supervision [EXTENDS]
+- constitutional-ai → ai-safety [EXTENDS]
+- reinforcement-learning-from-ai-feedback → preference-learning [REQUIRES]
+- anthropic-constitution → constitutional-ai [REQUIRES]
 - model-context-protocol → json-rpc-messaging [REQUIRES]
 - model-context-protocol → client-server-architecture [REQUIRES]
 - model-context-protocol → tool-design [EXTENDS]
@@ -395,6 +404,12 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- reinforcement-learning-from-ai-feedback
+- anthropic-constitution
+- amanda-askell
+- chris-olah
+- jared-kaplan
+- holden-karnofsky
 - json-schema-validation
 - transport-layer-protocols
 - stdio-communication
