@@ -26,6 +26,9 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -82,7 +85,29 @@
 
 
 
+
+
+
 ## Edges
+- model-context-protocol → json-rpc-messaging [REQUIRES]
+- model-context-protocol → client-server-architecture [REQUIRES]
+- model-context-protocol → tool-design [EXTENDS]
+- model-context-protocol → runtime-capability-discovery [REQUIRES]
+- model-context-protocol → authentication [REQUIRES]
+- model-context-protocol → security-protocols [REQUIRES]
+- agentic-loop → tool-design [REQUIRES]
+- agentic-loop → autonomous-systems [EXTENDS]
+- agentic-loop → prompt-engineering [REQUIRES]
+- agentic-loop → cost-optimization [REQUIRES]
+- claude-code-architecture → agentic-systems [EXTENDS]
+- claude-code-architecture → execution-environments [REQUIRES]
+- claude-code-architecture → permission-systems [REQUIRES]
+- claude-code-architecture → context-management [REQUIRES]
+- claude-code-architecture → ai-safety [EXTENDS]
+- claude-code-architecture → model-context-protocol [REQUIRES]
+- execution-environments → sandboxing [REQUIRES]
+- permission-systems → hooks [EXTENDS]
+- context-management → subagents [EXTENDS]
 - enterprise-wikiloop → wikiloop [EXTENDS]
 - enterprise-wikiloop → streaming-ingestion [REQUIRES]
 - enterprise-wikiloop → governance-requirements [REQUIRES]
@@ -370,6 +395,20 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- json-schema-validation
+- transport-layer-protocols
+- stdio-communication
+- server-sent-events
+- react-framework
+- llmcompiler
+- multi-agent-patterns
+- stopping-conditions
+- agent-middleware
+- execution-environments
+- ai-governance
+- supply-chain-security
+- policy-as-code
+- agent-orchestration
 - wikiloop
 - streaming-ingestion
 - governance-requirements

@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/enterprise-wikiloop.md](wiki/concepts/enterprise-wikiloop.md) — Enterprise WikiLoop extends personal knowledge compilation to organizational scale with streaming ingestion and governance | concepts: enterprise-wikiloop | confidence: 0.95
+- [wiki/concepts/model-context-protocol.md](wiki/concepts/model-context-protocol.md) — Standardized protocol for AI applications to securely connect to diverse context sources through JSON-RPC 2.0 client-server architecture | concepts: model-context-protocol, json-rpc-messaging, client-server-architecture, tool-design, runtime-capability-discovery, authentication, security-protocols | confidence: 0.95

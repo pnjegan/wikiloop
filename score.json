@@ -1,10 +1,10 @@
 {
-  "coverage": 1.0,
+  "coverage": 0.9259,
   "consistency": 0.9474,
-  "gap": 0.6542,
-  "total": 0.8951,
+  "gap": 0.625,
+  "total": 0.8582,
   "details": {
-    "raw_files": 48,
+    "raw_files": 54,
     "canonical_concepts": 19,
     "test_queries": 12,
     "gap_details": [
@@ -15,17 +15,17 @@
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.8,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
         "query": "What is MCP and how does it differ from regular tool use?",
-        "confidence": 0.7,
+        "confidence": 0.3,
         "snippets_found": 5
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 1.0,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -35,27 +35,27 @@
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.8,
+        "confidence": 0.7,
         "snippets_found": 5
       },
       {
         "query": "How do hooks work in Claude Code?",
-        "confidence": 0.9,
+        "confidence": 0.2,
         "snippets_found": 5
       },
       {
         "query": "What is context management and why does it matter at scale?",
-        "confidence": 0.85,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
         "query": "What is CLAUDE.md and how does it control Claude Code behaviour?",
-        "confidence": 0.1,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
         "query": "How does chain of thought prompting improve Claude reasoning?",
-        "confidence": 0.8,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -65,10 +65,10 @@
       },
       {
         "query": "What are slash commands in Claude Code and how do you create them?",
-        "confidence": 0.0,
+        "confidence": 0.1,
         "snippets_found": 5
       }
     ]
   },
-  "scored_at": "2026-04-05T06:19:55.627608+00:00"
+  "scored_at": "2026-04-05T06:37:19.853996+00:00"
 }
