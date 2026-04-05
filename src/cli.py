@@ -39,6 +39,7 @@ BUILD NOTES FOR CLAUDE CODE:
 import re
 import json
 import logging
+from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from dataclasses import dataclass
 
@@ -55,7 +56,7 @@ _LOG_DIR.mkdir(exist_ok=True)
 _logger = logging.getLogger('wikiloop.cli')
 _logger.setLevel(logging.DEBUG)
 if not _logger.handlers:
-    _fh = logging.FileHandler(_LOG_DIR / 'cli.log')
+    _fh = RotatingFileHandler(_LOG_DIR / 'cli.log', maxBytes=1_000_000, backupCount=3)
     _fh.setFormatter(logging.Formatter('%(asctime)s | %(message)s'))
     _logger.addHandler(_fh)
 

@@ -50,6 +50,7 @@ BUILD NOTES FOR CLAUDE CODE:
 
 import json
 import logging
+from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from dataclasses import dataclass, field
 
@@ -66,7 +67,7 @@ MAX_INDEX_TOKENS = 4000
 _logger = logging.getLogger('wikiloop.index')
 _logger.setLevel(logging.DEBUG)
 if not _logger.handlers:
-    _fh = logging.FileHandler(_LOG_DIR / 'index.log')
+    _fh = RotatingFileHandler(_LOG_DIR / 'index.log', maxBytes=1_000_000, backupCount=3)
     _fh.setFormatter(logging.Formatter('%(asctime)s | %(message)s'))
     _logger.addHandler(_fh)
 

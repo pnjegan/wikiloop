@@ -43,13 +43,13 @@ BUILD NOTES FOR CLAUDE CODE:
 
 import re
 import logging
+from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from datetime import datetime, timezone
 
 from llm import complete
 from compile import CompileResult
 from index import update_index
-from score import score as run_score
 
 WIKILOOP_ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = WIKILOOP_ROOT / 'raw'
@@ -63,7 +63,7 @@ _LOG_DIR.mkdir(exist_ok=True)
 _logger = logging.getLogger('wikiloop.output')
 _logger.setLevel(logging.DEBUG)
 if not _logger.handlers:
-    _fh = logging.FileHandler(_LOG_DIR / 'output.log')
+    _fh = RotatingFileHandler(_LOG_DIR / 'output.log', maxBytes=1_000_000, backupCount=3)
     _fh.setFormatter(logging.Formatter('%(asctime)s | %(message)s'))
     _logger.addHandler(_fh)
 
@@ -160,9 +160,8 @@ def promote_pending(dry_run: bool = True) -> list[Path]:
             },
         )
         update_index(dest, cr)
-        ws = run_score()
-        _logger.info('promoted | %s | score=%.4f', rel_path, ws.total)
-        print(f"Promoted: {rel_path} (WikiScore: {ws.total:.4f})")
+        _logger.info('promoted | %s — scoring handled by loop', rel_path)
+        print(f"Promoted: {rel_path}")
 
         # Also file to raw/ as new source material for next compile cycle
         raw_path = RAW_DIR / f'synthesis-{dest.stem}.md'

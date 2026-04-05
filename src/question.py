@@ -40,6 +40,7 @@ BUILD NOTES FOR CLAUDE CODE:
 """
 
 import logging
+from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from datetime import datetime, timezone
 
@@ -58,7 +59,7 @@ _LOG_DIR.mkdir(exist_ok=True)
 _logger = logging.getLogger('wikiloop.question')
 _logger.setLevel(logging.DEBUG)
 if not _logger.handlers:
-    _fh = logging.FileHandler(_LOG_DIR / 'question.log')
+    _fh = RotatingFileHandler(_LOG_DIR / 'question.log', maxBytes=1_000_000, backupCount=3)
     _fh.setFormatter(logging.Formatter('%(asctime)s | %(message)s'))
     _logger.addHandler(_fh)
 

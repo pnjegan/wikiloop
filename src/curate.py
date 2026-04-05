@@ -52,6 +52,7 @@ import re
 import sys
 import json
 import logging
+from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from datetime import datetime, timezone
 from dataclasses import dataclass
@@ -73,7 +74,7 @@ _LOG_DIR.mkdir(exist_ok=True)
 _logger = logging.getLogger('wikiloop.curate')
 _logger.setLevel(logging.DEBUG)
 if not _logger.handlers:
-    _fh = logging.FileHandler(_LOG_DIR / 'curate.log')
+    _fh = RotatingFileHandler(_LOG_DIR / 'curate.log', maxBytes=1_000_000, backupCount=3)
     _fh.setFormatter(logging.Formatter('%(asctime)s | %(message)s'))
     _logger.addHandler(_fh)
 

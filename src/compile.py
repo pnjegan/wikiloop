@@ -50,6 +50,7 @@ BUILD NOTES FOR CLAUDE CODE:
 
 import json
 import logging
+from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from dataclasses import dataclass
 from datetime import datetime, timezone
@@ -64,7 +65,7 @@ _LOG_DIR.mkdir(exist_ok=True)
 _logger = logging.getLogger('wikiloop.compile')
 _logger.setLevel(logging.DEBUG)
 if not _logger.handlers:
-    _fh = logging.FileHandler(_LOG_DIR / 'compile.log')
+    _fh = RotatingFileHandler(_LOG_DIR / 'compile.log', maxBytes=1_000_000, backupCount=3)
     _fh.setFormatter(logging.Formatter('%(asctime)s | %(message)s'))
     _logger.addHandler(_fh)
 
@@ -126,9 +127,16 @@ def compile(raw_doc_path: Path) -> CompileResult:
         f"## Raw Source Document\nPath: {raw_doc_path.name}\n\n{raw_content}"
     )
 
-    # Call LLM
-    _logger.info('compiling | raw=%s', raw_doc_path.name)
-    response_text = complete(user_prompt, system=system_prompt)
+    # Call LLM — scale max_tokens for long source docs
+    word_count = len(raw_content.split())
+    if word_count > 5000:
+        max_tokens = 8192
+    elif word_count > 2000:
+        max_tokens = 6144
+    else:
+        max_tokens = 4096
+    _logger.info('compiling | raw=%s | words=%d | max_tokens=%d', raw_doc_path.name, word_count, max_tokens)
+    response_text = complete(user_prompt, system=system_prompt, max_tokens=max_tokens)
 
     # Parse JSON — strip markdown fences if present
     text = response_text.strip()

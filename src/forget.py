@@ -47,6 +47,7 @@ BUILD NOTES FOR CLAUDE CODE:
 import re
 import json
 import logging
+from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from datetime import datetime, timezone
 from dataclasses import dataclass
@@ -58,13 +59,14 @@ WIKI_DIR = WIKILOOP_ROOT / 'wiki'
 RAW_DIR = WIKILOOP_ROOT / 'raw'
 ARCHIVE_DIR = WIKI_DIR / 'archive'
 INDEX_PATH = WIKILOOP_ROOT / 'index.md'
+REGISTRY_PATH = WIKILOOP_ROOT / 'registry.md'
 _LOG_DIR = WIKILOOP_ROOT / 'logs'
 _LOG_DIR.mkdir(exist_ok=True)
 
 _logger = logging.getLogger('wikiloop.forget')
 _logger.setLevel(logging.DEBUG)
 if not _logger.handlers:
-    _fh = logging.FileHandler(_LOG_DIR / 'forget.log')
+    _fh = RotatingFileHandler(_LOG_DIR / 'forget.log', maxBytes=1_000_000, backupCount=3)
     _fh.setFormatter(logging.Formatter('%(asctime)s | %(message)s'))
     _logger.addHandler(_fh)
 
@@ -87,10 +89,12 @@ class ForgetFinding:
 
 
 def _parse_index_entries() -> list[dict]:
-    """Parse index.md entries for confidence and concept data."""
+    """Parse index.md + registry.md entries for confidence and concept data."""
     if not INDEX_PATH.exists():
         return []
     text = INDEX_PATH.read_text(encoding='utf-8')
+    if REGISTRY_PATH.exists():
+        text += '\n' + REGISTRY_PATH.read_text(encoding='utf-8')
     entries = []
     for line in text.split('\n'):
         m = re.match(r'^- \[(.+?)\]\(.+?\) — (.+?)$', line.strip())
@@ -106,10 +110,12 @@ def _parse_index_entries() -> list[dict]:
 
 
 def _count_references(article_path: str) -> int:
-    """Count how many edges reference this article's concepts in index.md."""
+    """Count how many edges reference this article's concepts in index.md + registry.md."""
     if not INDEX_PATH.exists():
         return 0
     text = INDEX_PATH.read_text(encoding='utf-8')
+    if REGISTRY_PATH.exists():
+        text += '\n' + REGISTRY_PATH.read_text(encoding='utf-8')
     # Find concepts for this article
     concepts = set()
     for line in text.split('\n'):

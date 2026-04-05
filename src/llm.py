@@ -38,6 +38,7 @@ import os
 import json
 import time
 import logging
+from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from dotenv import load_dotenv
 import httpx
@@ -60,7 +61,7 @@ _MAX_RETRIES = 3
 _logger = logging.getLogger('wikiloop.llm')
 _logger.setLevel(logging.DEBUG)
 if not _logger.handlers:
-    _fh = logging.FileHandler(_LOG_DIR / 'llm.log')
+    _fh = RotatingFileHandler(_LOG_DIR / 'llm.log', maxBytes=1_000_000, backupCount=3)
     _fh.setFormatter(logging.Formatter('%(asctime)s | %(message)s'))
     _logger.addHandler(_fh)
 
@@ -142,14 +143,18 @@ def _call_api(prompt: str, system: str = '', max_tokens: int = 4096) -> dict:
         except Exception as e:
             last_err = e
             _logger.warning('attempt %d failed: %s', attempt, e)
+            # Don't retry credit exhaustion (402) — fail fast
+            if '402' in str(e):
+                _logger.error('credit exhaustion (402) — not retrying')
+                raise
             if attempt < _MAX_RETRIES:
                 time.sleep(2 ** attempt)
     raise last_err
 
 
-def complete(prompt: str, system: str = '') -> str:
+def complete(prompt: str, system: str = '', max_tokens: int = 4096) -> str:
     """Call LLM and return text response."""
-    result = _call_api(prompt, system)
+    result = _call_api(prompt, system, max_tokens=max_tokens)
     return result['text']
 
 

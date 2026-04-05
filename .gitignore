@@ -5,4 +5,6 @@ score_cache.json
 __pycache__/
 *.pyc
 logs/*.log
+logs/*.log.*
+crawl_report.md
 .DS_Store
