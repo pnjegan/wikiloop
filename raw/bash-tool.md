@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool.
 ingested_at: 2026-04-05T11:00:38.249253+00:00
 file_type: url
 word_count: 1539
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T11:10:54.432756+00:00
 ---
 
 # [no-title]

@@ -39,6 +39,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -108,7 +109,14 @@
 
 
 
+
 ## Edges
+- bash-tool → tool-design [EXTENDS]
+- bash-tool → security-protocols [REQUIRES]
+- bash-tool → shell-scripting [ENABLES]
+- command-validation → allowlist-security [REQUIRES]
+- git-checkpointing → version-control [EXTENDS]
+- session-persistence → context-management [EXTENDS]
 - claude-code-agentic-loop → agentic-loop [EXTENDS]
 - claude-code-agentic-loop → tool-design [REQUIRES]
 - claude-code-agentic-loop → claude-code [EXTENDS]
@@ -471,6 +479,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- allowlist-security
+- container-isolation
+- resource-limiting
+- audit-logging
+- output-sanitization
 - hook-implementation-patterns
 - subagent-orchestration
 - cross-file-reasoning
