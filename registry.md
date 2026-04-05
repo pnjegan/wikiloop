@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/syntheses/mcp-production-deployment-patterns.md](wiki/syntheses/mcp-production-deployment-patterns.md) — Production deployment patterns for Model Context Protocol including containerization, security, monitoring, and scaling strategies for enterprise environments | concepts: mcp-production-patterns, mcp-containerization, mcp-security, mcp-scaling, api-gateway-pattern, mcp-guardian-pattern, mcp-monitoring, mcp-authentication, mcp-registry-service, production-ai-reliability, horizontal-scaling, stateless-design | confidence: 0.95
+- [wiki/concepts/spec-first-development.md](wiki/concepts/spec-first-development.md) — Articulation becomes the primary bottleneck in AI-assisted software engineering | concepts: spec-first-development, articulation-bottleneck, specification-quality, ai-assisted-development | confidence: 0.95

@@ -21,6 +21,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -72,7 +73,12 @@
 
 
 
+
 ## Edges
+- spec-first-development → ai-assisted-development [REQUIRES]
+- articulation-bottleneck → specification-quality [EXTENDS]
+- spec-first-development → prompt-engineering [EXTENDS]
+- specification-quality → tool-design [EXTENDS]
 - mcp-production-patterns → model-context-protocol [EXTENDS]
 - mcp-production-patterns → production-ai-systems [REQUIRES]
 - mcp-containerization → mcp-production-patterns [EXTENDS]
@@ -337,6 +343,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- implementation-bottleneck
+- specification-hierarchy
+- adversarial-specification
+- constraint-forward-design
 - kubernetes-deployment
 - api-gateway-implementations
 - secrets-management
