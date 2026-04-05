@@ -1,18 +1,18 @@
 # Gap Report
-Generated: 2026-04-05T11:11:59.828239+00:00
+Generated: 2026-04-05T11:13:53.196837+00:00
 ## Unanswered or Weak Queries
 All test queries are well-covered.
 
 ## All Queries
-- ✓ 0.90 — What is the agentic loop and how does it work in Claude?
-- ✓ 0.85 — How do you design tools for Claude to use effectively?
-- ✓ 0.90 — What is MCP and how does it differ from regular tool use?
-- ✓ 0.90 — What are the five domains of the CCAF exam?
-- ✓ 0.90 — How does prompt caching reduce costs in production systems?
-- ✓ 0.85 — What is the difference between subagents and orchestrators?
-- ✓ 0.90 — How do hooks work in Claude Code?
+- ✓ 0.95 — What is the agentic loop and how does it work in Claude?
+- ✓ 0.90 — How do you design tools for Claude to use effectively?
+- ✓ 0.80 — What is MCP and how does it differ from regular tool use?
+- ✓ 0.95 — What are the five domains of the CCAF exam?
+- ✓ 0.85 — How does prompt caching reduce costs in production systems?
+- ✓ 0.90 — What is the difference between subagents and orchestrators?
+- ✓ 0.95 — How do hooks work in Claude Code?
 - ✓ 0.90 — What is context management and why does it matter at scale?
-- ✓ 0.95 — What is CLAUDE.md and how does it control Claude Code behaviour?
+- ✓ 0.90 — What is CLAUDE.md and how does it control Claude Code behaviour?
 - ✓ 0.80 — How does chain of thought prompting improve Claude reasoning?
 - ✓ 0.80 — What is Constitutional AI and how does it shape Claude values?
-- ✓ 0.90 — What are slash commands in Claude Code and how do you create them?
+- ✓ 0.80 — What are slash commands in Claude Code and how do you create them?

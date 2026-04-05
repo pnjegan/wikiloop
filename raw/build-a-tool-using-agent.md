@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-to
 ingested_at: 2026-04-05T11:00:38.972637+00:00
 file_type: url
 word_count: 5562
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T11:13:35.819531+00:00
 ---
 
 # [no-title]

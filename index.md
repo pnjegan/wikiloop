@@ -41,6 +41,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -112,7 +113,14 @@
 
 
 
+
 ## Edges
+- tool-use-tutorial → tool-design [REQUIRES]
+- tool-use-tutorial → agentic-loop [EXTENDS]
+- tool-use-tutorial → json-schema [REQUIRES]
+- tool-use-tutorial → error-handling [REQUIRES]
+- tool-use-tutorial → parallel-tool-use [EXTENDS]
+- tool-use-tutorial → claude-api [REQUIRES]
 - batch-processing → cost-optimization [ENABLES]
 - batch-processing → asynchronous-processing [EXTENDS]
 - batch-processing → prompt-caching [REQUIRES]
@@ -484,6 +492,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- sdk-integration-patterns
+- tool-composition
+- production-monitoring
+- calendar-api-integration
+- tool-security-patterns
 - asynchronous-processing
 - request-batching
 - workspace-isolation
