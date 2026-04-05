@@ -25,6 +25,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -80,7 +81,13 @@
 
 
 
+
 ## Edges
+- enterprise-wikiloop → wikiloop [EXTENDS]
+- enterprise-wikiloop → streaming-ingestion [REQUIRES]
+- enterprise-wikiloop → governance-requirements [REQUIRES]
+- enterprise-wikiloop → institutional-knowledge [REQUIRES]
+- enterprise-wikiloop → knowledge-synthesis [REQUIRES]
 - idea-file-distribution → spec-first-development [EXTENDS]
 - idea-file-distribution → ai-assisted-development [REQUIRES]
 - repository-distribution → idea-file-distribution [CONTRASTS]
@@ -363,6 +370,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- wikiloop
+- streaming-ingestion
+- governance-requirements
+- institutional-knowledge
+- knowledge-synthesis
 - open-source
 - specification-quality
 - environmental-adaptation

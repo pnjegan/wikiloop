@@ -3,7 +3,8 @@ source: manual-entry
 ingested_at: 2026-04-05T10:00:00+00:00
 file_type: md
 word_count: 460
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T06:19:41.047631+00:00
 ---
 
 # WikiLoop at Team and Enterprise Scale

@@ -1,8 +1,8 @@
 {
-  "coverage": 0.9792,
+  "coverage": 1.0,
   "consistency": 0.9474,
-  "gap": 0.6417,
-  "total": 0.8837,
+  "gap": 0.6542,
+  "total": 0.8951,
   "details": {
     "raw_files": 48,
     "canonical_concepts": 19,
@@ -45,7 +45,7 @@
       },
       {
         "query": "What is context management and why does it matter at scale?",
-        "confidence": 0.8,
+        "confidence": 0.85,
         "snippets_found": 5
       },
       {
@@ -60,7 +60,7 @@
       },
       {
         "query": "What is Constitutional AI and how does it shape Claude values?",
-        "confidence": 0.0,
+        "confidence": 0.1,
         "snippets_found": 5
       },
       {
@@ -70,5 +70,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-05T06:19:18.193941+00:00"
+  "scored_at": "2026-04-05T06:19:55.516057+00:00"
 }
