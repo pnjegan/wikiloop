@@ -37,6 +37,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -104,7 +105,12 @@
 
 
 
+
 ## Edges
+- administration-api → api-key-management [REQUIRES]
+- administration-api → workspace-administration [EXTENDS]
+- administration-api → organizational-roles [REQUIRES]
+- workspace-administration → claude-console [CONTRASTS]
 - adaptive-thinking → extended-thinking [EXTENDS]
 - adaptive-thinking → effort-parameter [REQUIRES]
 - adaptive-thinking → prompt-caching [EXTENDS]
@@ -457,6 +463,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- claude-console
+- enterprise-claude-deployment
+- api-governance
+- role-based-access-control
 - interleaved-thinking
 - claude-opus-4-6
 - claude-sonnet-4-6

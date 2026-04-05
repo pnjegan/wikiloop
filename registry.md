@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/adaptive-thinking.md](wiki/concepts/adaptive-thinking.md) — Dynamic thinking allocation in Claude 4.6 models that automatically determines when and how much extended reasoning to use | concepts: adaptive-thinking, extended-thinking, effort-parameter | confidence: 0.95
+- [wiki/concepts/administration-api.md](wiki/concepts/administration-api.md) — Claude's programmatic interface for enterprise organizational management including members, workspaces, and API keys with admin-only access | concepts: administration-api, api-key-management, workspace-administration, organizational-roles | confidence: 0.95
