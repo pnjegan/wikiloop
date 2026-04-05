@@ -64,7 +64,7 @@ import git
 
 from compile import compile as compile_doc, CompileError
 from index import update_index
-from score import score as run_score, WikiScore
+from score import score as run_score, score_fast as run_score_fast, WikiScore
 from output import promote_pending
 
 WIKILOOP_ROOT = Path(__file__).resolve().parent.parent
@@ -324,7 +324,7 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
             continue
 
         try:
-            new_score = run_score()
+            new_score = run_score_fast()
             print(f"  Score: {new_score.total:.4f} (was {current_best:.4f}, delta={new_score.total - current_best:+.4f})")
 
             if new_score.total >= current_best:

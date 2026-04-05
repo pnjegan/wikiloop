@@ -170,22 +170,23 @@ def _save_score_cache(cache: dict) -> None:
     _SCORE_CACHE_PATH.write_text(json.dumps(cache, indent=2), encoding='utf-8')
 
 
-def _wiki_content_hash() -> str:
-    """MD5 hash of all wiki article contents — changes when any article changes."""
+def _query_content_hash(query: str, snippets: list[str]) -> str:
+    """Per-query hash: query + actual snippets returned. Changes only when
+    the search results for THIS query change, not when any wiki article changes."""
     h = hashlib.md5()
-    for md_file in sorted(WIKI_DIR.rglob('*.md')):
-        h.update(md_file.read_bytes())
+    h.update(query.encode())
+    for s in snippets:
+        h.update(s.encode())
     return h.hexdigest()
 
 
 def score_gap() -> tuple[float, list]:
     """Test queries against wiki via search + llm.rate_confidence. Returns (score, details).
-    Uses score_cache.json to skip LLM calls when wiki content hasn't changed."""
+    Uses score_cache.json with per-query content hashes to skip LLM calls."""
     if not _TEST_QUERIES:
         return 1.0, []
 
     cache = _load_score_cache()
-    content_hash = _wiki_content_hash()
     now = datetime.now(timezone.utc)
     cache_hit = 0
 
@@ -193,23 +194,24 @@ def score_gap() -> tuple[float, list]:
     total_confidence = 0.0
 
     for query in _TEST_QUERIES:
-        # Check cache: same content hash and < 24 hours old
-        cache_key = query
-        cached = cache.get(cache_key)
-        if cached and cached.get('content_hash') == content_hash:
+        # Always run search to get current snippets (cheap, no LLM)
+        snippets = _search_wiki(query, top_k=5)
+        query_hash = _query_content_hash(query, snippets)
+
+        # Check cache: same per-query hash and < 24 hours old
+        cached = cache.get(query)
+        if cached and cached.get('content_hash') == query_hash:
             cached_time = datetime.fromisoformat(cached['scored_at'])
             age_hours = (now - cached_time).total_seconds() / 3600
             if age_hours < _CACHE_TTL_HOURS:
                 confidence = cached['confidence']
-                snippets_found = cached['snippets_found']
                 cache_hit += 1
                 _logger.info('gap | CACHED | query=%s | confidence=%.2f', query, confidence)
-                details.append({'query': query, 'confidence': confidence, 'snippets_found': snippets_found})
+                details.append({'query': query, 'confidence': confidence, 'snippets_found': len(snippets)})
                 total_confidence += confidence
                 continue
 
         # Cache miss — call LLM
-        snippets = _search_wiki(query, top_k=5)
         if snippets:
             confidence = rate_confidence(query, snippets)
         else:
@@ -218,11 +220,11 @@ def score_gap() -> tuple[float, list]:
         total_confidence += confidence
         _logger.info('gap | query=%s | confidence=%.2f | snippets=%d', query, confidence, len(snippets))
 
-        # Update cache
-        cache[cache_key] = {
+        # Update cache with per-query hash
+        cache[query] = {
             'confidence': confidence,
             'snippets_found': len(snippets),
-            'content_hash': content_hash,
+            'content_hash': query_hash,
             'scored_at': now.isoformat(),
         }
 
@@ -259,6 +261,54 @@ def write_gap_report(details: list) -> None:
         lines.append(f"- {status} {d['confidence']:.2f} — {d['query']}\n")
 
     (WIKILOOP_ROOT / 'gap_report.md').write_text(''.join(lines), encoding='utf-8')
+
+
+def score_fast() -> WikiScore:
+    """Fast scorer: coverage + consistency (no LLM) + cached gap score.
+    Never calls LLM. Used inside loop iterations for keep/discard decisions."""
+    _logger.info('score_fast started')
+
+    cov = score_coverage()
+    con = score_consistency()
+
+    # Read cached gap score from score_cache.json — never call LLM
+    cache = _load_score_cache()
+    if cache and _TEST_QUERIES:
+        total_conf = 0.0
+        gap_details = []
+        for query in _TEST_QUERIES:
+            cached = cache.get(query, {})
+            confidence = cached.get('confidence', 0.0)
+            snippets_found = cached.get('snippets_found', 0)
+            gap_details.append({'query': query, 'confidence': confidence, 'snippets_found': snippets_found})
+            total_conf += confidence
+        gap_score = total_conf / len(_TEST_QUERIES)
+    else:
+        gap_score = 0.0
+        gap_details = []
+
+    total = (
+        cov * _WEIGHTS['coverage'] +
+        con * _WEIGHTS['consistency'] +
+        gap_score * _WEIGHTS['gap']
+    )
+
+    ws = WikiScore(
+        coverage=round(cov, 4),
+        consistency=round(con, 4),
+        gap=round(gap_score, 4),
+        total=round(total, 4),
+        details={
+            'raw_files': len(list(RAW_DIR.glob('*.md'))),
+            'canonical_concepts': len(_CANONICAL),
+            'test_queries': len(_TEST_QUERIES),
+            'gap_details': gap_details,
+        },
+    )
+
+    _logger.info('score_fast | coverage=%.2f consistency=%.2f gap=%.2f(cached) total=%.2f',
+                 ws.coverage, ws.consistency, ws.gap, ws.total)
+    return ws
 
 
 def score() -> WikiScore:
