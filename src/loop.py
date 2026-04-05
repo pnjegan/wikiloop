@@ -281,6 +281,9 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
     print(f"Baseline WikiScore: {baseline.total:.4f} (cov={baseline.coverage:.2f} con={baseline.consistency:.2f} gap={baseline.gap:.2f})")
     _logger.info('baseline | total=%.4f', baseline.total)
 
+    # Track wiki paths compiled this session to prevent overwrites
+    compiled_this_session: set[str] = set()
+
     # Process each uncompiled doc
     for raw_path in uncompiled:
         ts = datetime.now(timezone.utc).isoformat()
@@ -292,6 +295,13 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
         cr = None
         try:
             cr = compile_doc(raw_path)
+            # Collision detection: skip if another doc already wrote this path
+            if cr.file in compiled_this_session:
+                _logger.warning('collision skip | %s → %s (already written this session)', raw_path.name, cr.file)
+                print(f"  SKIP: {cr.file} already written this session by another doc")
+                results.append(LoopResult(ts, 'discard', raw_path.name, current_best, current_best))
+                continue
+            compiled_this_session.add(cr.file)
             print(f"  Compiled → {cr.file} ({cr.action})")
             article_path = WIKILOOP_ROOT / cr.file
             delta = update_index(article_path, cr)

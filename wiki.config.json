@@ -71,6 +71,15 @@
     "index_max_tokens": 4000
   },
 
+  "domain_routing": {
+    "claude": "https://docs.anthropic.com/en/docs",
+    "mcp": "https://docs.anthropic.com/en/docs/mcp",
+    "slash command": "https://docs.anthropic.com/en/docs/claude-code/slash-commands",
+    "constitutional": "https://www.anthropic.com/research/constitutional-ai",
+    "kafka": "https://docs.confluent.io",
+    "flink": "https://nightlies.apache.org/flink/flink-docs-stable"
+  },
+
   "dry_run": false,
 
   "_build_order": [

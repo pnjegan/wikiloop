@@ -85,6 +85,8 @@ _CANONICAL = [c.lower() for c in _config.get('canonical_concepts', [])]
 _DOMAIN = _config.get('domain', 'CCAF Exam Preparation')
 _CURATE_WEIGHTS = _config.get('curate_weights', {'relevance': 0.40, 'novelty': 0.35, 'quality': 0.25})
 _CURATE_THRESHOLD = _config.get('curate_threshold', 0.65)
+_DOMAIN_ROUTING = _config.get('domain_routing', {})
+_SCORE_JSON = WIKILOOP_ROOT / 'score.json'
 
 
 @dataclass
@@ -347,6 +349,58 @@ def _log_rejected(source: str, total: float, rel: float, nov: float, qual: float
         f.write(f"- force_ingest: false\n\n")
 
 
+# ── Domain routing ───────────────────────────────────────────────────────────
+
+def match_domain_route(query: str) -> str | None:
+    """Check if query keywords match a domain_routing entry.
+    Returns the base docs URL if matched, None otherwise."""
+    query_lower = query.lower()
+    for keyword in sorted(_DOMAIN_ROUTING, key=len, reverse=True):
+        if keyword.lower() in query_lower:
+            url = _DOMAIN_ROUTING[keyword]
+            _logger.info('domain_route | keyword=%s → %s | query=%s', keyword, url, query[:60])
+            return url
+    return None
+
+
+def curate_from_domain(base_url: str, query: str) -> list[CurateResult]:
+    """Ingest directly from a known domain docs URL."""
+    results = []
+    print(f"    Domain route → {base_url}")
+    result = curate(base_url)
+    results.append(result)
+    print(f"    → {result.action} (score={result.total_score:.2f})")
+    return results
+
+
+# ── Gap saturation check ────────────────────────────────────────────────────
+
+def _load_gap_confidences() -> dict[str, float]:
+    """Read score.json gap_details into {query: confidence} map."""
+    if not _SCORE_JSON.exists():
+        return {}
+    try:
+        with open(_SCORE_JSON) as f:
+            data = json.load(f)
+        return {d['query']: d['confidence']
+                for d in data.get('details', {}).get('gap_details', [])}
+    except Exception:
+        return {}
+
+
+def _question_already_satisfied(question: str, gap_map: dict[str, float], threshold: float = 0.7) -> bool:
+    """Return True if this question's gap is already satisfied (confidence >= threshold).
+    Matches by checking if gap query terms overlap substantially with the question."""
+    q_lower = question.lower()
+    for gap_query, confidence in gap_map.items():
+        gq_lower = gap_query.lower()
+        gap_terms = [w for w in gq_lower.split() if len(w) > 3]
+        hits = sum(1 for t in gap_terms if t in q_lower)
+        if hits >= len(gap_terms) * 0.6 and confidence >= threshold:
+            return True
+    return False
+
+
 # ── Web search via DuckDuckGo ─────────────────────────────────────────────────
 
 def search_web(query: str, max_results: int = 5) -> list[dict]:
@@ -387,11 +441,34 @@ def curate_from_questions(questions_path: Path = None, max_per_question: int = 3
             if q.endswith('?') and len(q) > 20:
                 questions.append(q)
 
-    print(f"Curating {len(questions)} research questions via DuckDuckGo...")
+    # Load gap confidences for saturation check
+    gap_map = _load_gap_confidences()
+    if gap_map:
+        print(f"Loaded {len(gap_map)} gap scores from score.json")
+
+    print(f"Curating {len(questions)} research questions...")
     all_results = []
 
     for q in questions:
         print(f"\n  Searching: {q[:70]}...")
+
+        # Gap saturation check: skip if wiki already answers this well
+        if _question_already_satisfied(q, gap_map):
+            print(f"    SKIP: already satisfied (confidence >= 0.7)")
+            _logger.info('gap_saturated | %s', q[:60])
+            continue
+
+        # Domain routing: check if query matches a known docs domain
+        domain_url = match_domain_route(q)
+        if domain_url:
+            print(f"    Domain match → {domain_url}")
+            domain_results = curate_from_domain(domain_url, q)
+            all_results.extend(domain_results)
+            if any(r.action == 'accepted' for r in domain_results):
+                continue
+            print(f"    Domain route yielded no accepts, falling back to DuckDuckGo...")
+
+        # Fallback: DuckDuckGo search
         web_results = search_web(q, max_results=max_per_question)
         for wr in web_results:
             url = wr.get('href', '')
@@ -402,7 +479,6 @@ def curate_from_questions(questions_path: Path = None, max_per_question: int = 3
             all_results.append(result)
             print(f"    → {result.action} (score={result.total_score:.2f})")
             if result.reason:
-                # Print first reason part for visibility
                 short_reason = result.reason[:120]
                 print(f"      {short_reason}")
 
@@ -413,7 +489,11 @@ def curate_from_questions(questions_path: Path = None, max_per_question: int = 3
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Usage: python curate.py <file_or_url>")
+        print("       python curate.py --from-questions")
         sys.exit(1)
-    result = curate(sys.argv[1])
-    print(f"{result.action.upper()} (score: {result.total_score:.2f}): {result.source}")
-    print(f"  {result.reason}")
+    if sys.argv[1] == '--from-questions':
+        curate_from_questions()
+    else:
+        result = curate(sys.argv[1])
+        print(f"{result.action.upper()} (score: {result.total_score:.2f}): {result.source}")
+        print(f"  {result.reason}")
