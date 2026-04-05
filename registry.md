@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/enterprise-wikiloop.md](wiki/concepts/enterprise-wikiloop.md) — Enterprise WikiLoop extends personal knowledge compilation to organizational scale with streaming ingestion and governance | concepts: enterprise-wikiloop | confidence: 0.95
+- [wiki/papers/claude-code-architecture-analysis.md](wiki/papers/claude-code-architecture-analysis.md) — Technical analysis of Claude Code's five-layer architecture including agent loop, context management, execution surface, governance, and extensibility layers | concepts: claude-code-architecture, agentic-systems, ai-safety, model-context-protocol, execution-environments, permission-systems, context-management, hooks, sandboxing, subagents | confidence: 0.95

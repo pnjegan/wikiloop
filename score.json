@@ -1,10 +1,10 @@
 {
-  "coverage": 1.0,
+  "coverage": 0.8889,
   "consistency": 0.9474,
-  "gap": 0.6542,
-  "total": 0.8951,
+  "gap": 0.6667,
+  "total": 0.8538,
   "details": {
-    "raw_files": 48,
+    "raw_files": 54,
     "canonical_concepts": 19,
     "test_queries": 12,
     "gap_details": [
@@ -25,7 +25,7 @@
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 1.0,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -35,7 +35,7 @@
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.8,
+        "confidence": 0.3,
         "snippets_found": 5
       },
       {
@@ -45,12 +45,12 @@
       },
       {
         "query": "What is context management and why does it matter at scale?",
-        "confidence": 0.85,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
         "query": "What is CLAUDE.md and how does it control Claude Code behaviour?",
-        "confidence": 0.1,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
@@ -60,15 +60,15 @@
       },
       {
         "query": "What is Constitutional AI and how does it shape Claude values?",
-        "confidence": 0.1,
+        "confidence": 0.0,
         "snippets_found": 5
       },
       {
         "query": "What are slash commands in Claude Code and how do you create them?",
-        "confidence": 0.0,
+        "confidence": 0.1,
         "snippets_found": 5
       }
     ]
   },
-  "scored_at": "2026-04-05T06:19:55.627608+00:00"
+  "scored_at": "2026-04-05T06:33:03.942834+00:00"
 }

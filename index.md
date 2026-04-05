@@ -26,6 +26,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -82,7 +83,17 @@
 
 
 
+
 ## Edges
+- claude-code-architecture → agentic-systems [EXTENDS]
+- claude-code-architecture → execution-environments [REQUIRES]
+- claude-code-architecture → permission-systems [REQUIRES]
+- claude-code-architecture → context-management [REQUIRES]
+- claude-code-architecture → ai-safety [EXTENDS]
+- claude-code-architecture → model-context-protocol [REQUIRES]
+- execution-environments → sandboxing [REQUIRES]
+- permission-systems → hooks [EXTENDS]
+- context-management → subagents [EXTENDS]
 - enterprise-wikiloop → wikiloop [EXTENDS]
 - enterprise-wikiloop → streaming-ingestion [REQUIRES]
 - enterprise-wikiloop → governance-requirements [REQUIRES]
@@ -370,6 +381,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- execution-environments
+- ai-governance
+- supply-chain-security
+- policy-as-code
+- agent-orchestration
 - wikiloop
 - streaming-ingestion
 - governance-requirements
