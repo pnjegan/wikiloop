@@ -3,7 +3,8 @@ source: https://docs.anthropic.com/en/docs/claude-code/slash-commands
 ingested_at: 2026-04-05T10:16:03.479929+00:00
 file_type: url
 word_count: 4703
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T10:18:21.202413+00:00
 ---
 
 # Extend Claude with skills - Claude Code Docs

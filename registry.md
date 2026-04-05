@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/constitutional-ai.md](wiki/concepts/constitutional-ai.md) — training technique using written principles to achieve AI alignment without extensive human feedback | concepts: constitutional-ai, ai-alignment, rlhf, reinforcement-learning-from-ai-feedback, ai-safety, anthropic-constitution, self-supervision, preference-learning | confidence: 0.92
+- [wiki/concepts/claude-code-skills.md](wiki/concepts/claude-code-skills.md) — Custom commands that extend Claude's capabilities through specialized instructions and workflows using the Agent Skills standard | concepts: claude-code-skills, agent-skills, slash-commands, skill-configuration, subagent-execution, shell-execution, skill-invocation-control, bundled-skills | confidence: 0.95

@@ -1,8 +1,8 @@
 {
-  "coverage": 0.8947,
+  "coverage": 0.9123,
   "consistency": 0.9474,
-  "gap": 0.6917,
-  "total": 0.8624,
+  "gap": 0.6875,
+  "total": 0.8684,
   "details": {
     "raw_files": 57,
     "canonical_concepts": 19,
@@ -20,27 +20,27 @@
       },
       {
         "query": "What is MCP and how does it differ from regular tool use?",
-        "confidence": 0.3,
+        "confidence": 0.2,
         "snippets_found": 5
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 0.9,
+        "confidence": 0.95,
         "snippets_found": 5
       },
       {
         "query": "How does prompt caching reduce costs in production systems?",
-        "confidence": 0.85,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.7,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
         "query": "How do hooks work in Claude Code?",
-        "confidence": 0.95,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -65,10 +65,10 @@
       },
       {
         "query": "What are slash commands in Claude Code and how do you create them?",
-        "confidence": 0.1,
+        "confidence": 0.0,
         "snippets_found": 5
       }
     ]
   },
-  "scored_at": "2026-04-05T10:17:43.555875+00:00"
+  "scored_at": "2026-04-05T10:18:37.894238+00:00"
 }
