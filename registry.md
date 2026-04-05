@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/mcp-cncf-security-standards.md](wiki/concepts/mcp-cncf-security-standards.md) — CNCF initiative to standardize MCP server authentication and authorization in cloud-native environments | concepts: mcp-cncf-security-standards, cncf-ai-initiatives, mcp-kubernetes-security, ai-infrastructure-security | confidence: 0.95
+- [wiki/concepts/claude-microsoft-foundry.md](wiki/concepts/claude-microsoft-foundry.md) — Claude models deployed through Microsoft Azure Foundry with native Azure authentication and billing integration | concepts: claude-microsoft-foundry | confidence: 0.95

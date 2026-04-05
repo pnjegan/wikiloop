@@ -1,107 +1,85 @@
 # Claude Code Agentic Loop
 
-Claude Code operates as an agentic loop system rather than a traditional code completion engine. This fundamental architecture shapes how developers should interact with and configure the tool for maximum effectiveness.
+The Claude Code agentic loop is the core execution model that powers autonomous AI agents using the Claude Agent SDK. It implements a continuous cycle where Claude evaluates prompts, executes tools, processes results, and repeats until tasks are complete.
 
-## The Core Loop
+## Loop Architecture
 
-Every Claude Code session executes the same five-step cycle:
+The agentic loop follows a five-step cycle:
 
-1. **Receive** a task or message
-2. **Decide** which tool to use
-3. **Execute** the tool
-4. **Observe** the output
-5. **Decide** next step — repeat until completion
+1. **Receive prompt** - Claude receives the user prompt plus system prompt, tool definitions, and conversation history
+2. **Evaluate and respond** - Claude determines how to proceed, potentially requesting tool calls
+3. **Execute tools** - The SDK runs requested tools and collects results
+4. **Repeat** - Steps 2-3 cycle as "turns" until Claude produces a response without tool calls
+5. **Return result** - Final response with text, usage, cost, and session metadata
 
-This loop continues until Claude determines the task is complete, context limits are reached, or the user interrupts. Complex tasks may involve dozens of iterations across multiple files and tools.
+## Turns and Messages
 
-## Available Tools
+A **turn** is one round trip through the loop - Claude produces output with tool calls, the SDK executes them, and results feed back automatically. Turns continue until Claude produces text-only output with no tool calls.
 
-Claude Code can invoke several tool categories within the loop:
-- File operations (read, write, search)
-- Bash command execution
-- Web search capabilities
-- External API calls via MCP connections
-- Subagent spawning for parallel work
+The SDK yields a stream of typed messages:
+- `SystemMessage` - Session lifecycle events (init, compaction)
+- `AssistantMessage` - Claude's responses including tool call requests
+- `UserMessage` - Tool execution results sent back to Claude
+- `StreamEvent` - Real-time streaming data (when enabled)
+- `ResultMessage` - Final output with cost, usage, and success status
 
-Each tool execution is transparent and visible in the terminal, making the decision process observable rather than opaque.
+## Tool Execution Model
 
-## Configuration Architecture
+Tools provide action capabilities beyond text generation:
 
-### CLAUDE.md Files
+### Built-in Tools
+- **File operations**: `Read`, `Edit`, `Write`
+- **Search**: `Glob`, `Grep`
+- **Execution**: `Bash`
+- **Web**: `WebSearch`, `WebFetch`
+- **Orchestration**: `Agent`, `Skill`, `AskUserQuestion`
 
-The most critical configuration element is the `CLAUDE.md` file placed in repository roots. This file:
-- Contains machine-readable instructions, not documentation
-- Encodes team judgment and codebase conventions
-- Is read at the start of every session
-- Should evolve with the codebase and team knowledge
+### Execution Patterns
+- Read-only tools can run concurrently
+- State-modifying tools run sequentially to avoid conflicts
+- Tool permissions control auto-approval vs. required authorization
 
-Essential CLAUDE.md content includes:
-- Testing conventions and runners
-- Code style deviations from language defaults
-- Protected directories
-- Migration, secrets, and environment handling
-- Architectural decisions
+## Context Management
 
-### Skills System
+The context window accumulates across turns without resetting:
+- System prompt and tool definitions (prompt-cached)
+- Full conversation history
+- All tool inputs and outputs
+- Project files (CLAUDE.md) when loaded
 
-Skills are specialized behaviors triggered by `/command` syntax. They transform process knowledge into executable instructions:
-- `/deploy` — standardized deployment workflows
-- `/review` — consistent code review processes
-- `/debug` — structured investigation patterns
+### Automatic Compaction
+When approaching context limits, the SDK automatically summarizes older history while preserving recent exchanges. This maintains continuity while preventing context overflow.
 
-Skills ensure consistent execution of team processes rather than ad-hoc prompting.
+## Control Mechanisms
 
-## Advanced Capabilities
+### Limits and Safety
+- `maxTurns` - Maximum tool-use round trips
+- `maxBudgetUsd` - Cost threshold before stopping
+- `effort` - Reasoning depth ("low", "medium", "high", "max")
+- Permission modes control tool execution approval
 
-### Subagent Execution
+### Session Continuity
+Sessions can be resumed, continued, or forked using session IDs, maintaining full context across interactions.
 
-Claude Code can spawn independent Claude instances for parallel task execution:
-- Parent agent defines overall objectives
-- Tasks decompose into independent subtasks
-- Subagents execute simultaneously
-- Results merge back into parent context
+## Integration Points
 
-This architecture enables complex workflows and reduces calendar time for parallelizable work.
+The agentic loop integrates with:
+- **Hooks** - Callbacks for tool validation, output processing, lifecycle events
+- **MCP Servers** - External service connections
+- **Subagents** - Isolated task execution with fresh context
+- **Streaming** - Real-time progress updates
 
-### MCP Integration
+## Production Considerations
 
-Model Context Protocol connections extend Claude's reach to external systems:
-- Databases and APIs become accessible tools
-- Internal systems integrate seamlessly
-- External data appears as local information
-- Production workflows incorporate naturally
+### Performance
+- Lower effort levels reduce cost and latency for simple tasks
+- Subagents prevent context bloat for isolated work
+- Tool selection affects context consumption
 
-### Hooks for Process Control
+### Safety
+- Permission systems gate dangerous operations
+- Hooks enable validation and intervention
+- Automatic limits prevent runaway execution
+- Compaction preserves essential context while managing window size
 
-Hooks execute shell commands at specific lifecycle moments:
-- Before/after tool execution
-- Session start/end events
-- Policy enforcement points
-- Audit trail generation
-
-Hooks provide organizational control independent of individual prompting.
-
-## Engineering Team Implications
-
-Effective Claude Code usage prioritizes configuration over prompting:
-
-**High-leverage activities:**
-- Maintaining comprehensive CLAUDE.md files
-- Defining reusable Skills for common processes
-- Implementing appropriate Hooks for governance
-- Establishing MCP connections for system integration
-
-**Common anti-patterns:**
-- Treating Claude Code as intelligent autocomplete
-- Using vague prompts suited for completion engines
-- Ignoring configuration in favor of prompt engineering
-- Expecting consistent results without structured context
-
-The agentic loop's effectiveness is bounded by the quality of configuration provided, not the sophistication of individual prompts.
-
-## See Also
-
-- [Tool Design](tool-design.md)
-- [Model Context Protocol](model-context-protocol.md)
-- [Autonomous Systems](autonomous-systems.md)
-- [Context Management](context-management.md)
+The Claude Code agentic loop provides a robust foundation for autonomous AI agents that can reason, plan, execute tools, and adapt based on results while maintaining safety and cost controls.

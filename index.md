@@ -35,6 +35,17 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -100,7 +111,76 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
 ## Edges
+- claude-microsoft-foundry → claude-api [EXTENDS]
+- claude-microsoft-foundry → azure-authentication [REQUIRES]
+- claude-microsoft-foundry → enterprise-deployment-patterns [EXTENDS]
+- claude-microsoft-foundry → cost-optimization [ENABLES]
+- claude-code-features → agent-sdk [REQUIRES]
+- claude-code-features → claude-code [EXTENDS]
+- claude-code-features → context-management [REQUIRES]
+- setting-sources → project-instructions [ENABLES]
+- setting-sources → skills-integration [ENABLES]
+- setting-sources → filesystem-hooks [ENABLES]
+- skills-integration → tool-design [REQUIRES]
+- hooks-system → execution-control [EXTENDS]
+- programmatic-hooks → filesystem-hooks [CONTRASTS]
+- claude-code-features → context-window-management [REQUIRES]
+- claude-api-skill → agent-skills [EXTENDS]
+- claude-api-skill → progressive-disclosure [REQUIRES]
+- claude-api-skill → claude-code [REQUIRES]
+- claude-api-skill → sdk-documentation [EXTENDS]
+- claude-api-skill → multi-language-support [EXTENDS]
+- claude-model-selection → cost-optimization [REQUIRES]
+- claude-model-selection → performance-benchmarking [REQUIRES]
+- claude-model-selection → claude-opus [EXTENDS]
+- claude-model-selection → claude-sonnet [EXTENDS]
+- claude-model-selection → claude-haiku [EXTENDS]
+- tool-use-tutorial → tool-design [REQUIRES]
+- tool-use-tutorial → agentic-loop [EXTENDS]
+- tool-use-tutorial → json-schema [REQUIRES]
+- tool-use-tutorial → error-handling [REQUIRES]
+- tool-use-tutorial → parallel-tool-use [EXTENDS]
+- tool-use-tutorial → claude-api [REQUIRES]
+- batch-processing → cost-optimization [ENABLES]
+- batch-processing → asynchronous-processing [EXTENDS]
+- batch-processing → prompt-caching [REQUIRES]
+- bash-tool → tool-design [EXTENDS]
+- bash-tool → security-protocols [REQUIRES]
+- bash-tool → shell-scripting [ENABLES]
+- command-validation → allowlist-security [REQUIRES]
+- git-checkpointing → version-control [EXTENDS]
+- session-persistence → context-management [EXTENDS]
+- claude-code-agentic-loop → agentic-loop [EXTENDS]
+- claude-code-agentic-loop → tool-design [REQUIRES]
+- claude-code-agentic-loop → claude-code [EXTENDS]
+- claude-code-agentic-loop → autonomous-systems [EXTENDS]
+- claude-code-agentic-loop → model-context-protocol [REQUIRES]
+- claude-code-agentic-loop → context-management [REQUIRES]
+- administration-api → api-key-management [REQUIRES]
+- administration-api → workspace-administration [EXTENDS]
+- administration-api → organizational-roles [REQUIRES]
+- workspace-administration → claude-console [CONTRASTS]
+- adaptive-thinking → extended-thinking [EXTENDS]
+- adaptive-thinking → effort-parameter [REQUIRES]
+- adaptive-thinking → prompt-caching [EXTENDS]
+- adaptive-thinking → cost-optimization [EXTENDS]
+- wikiloop → search-architecture [REQUIRES]
+- wikiloop → loop-safety [REQUIRES]
+- sag → knowledge-synthesis [EXTENDS]
+- source-quality → information-retrieval [EXTENDS]
+- production-metrics → evaluation-driven-development [CONTRASTS]
 - mcp-cncf-security-standards → model-context-protocol [EXTENDS]
 - mcp-cncf-security-standards → kubernetes-security [REQUIRES]
 - mcp-cncf-security-standards → cloud-native-security [EXTENDS]
@@ -444,6 +524,61 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- azure-ai-foundry
+- claude-deployment-patterns
+- azure-authentication
+- enterprise-claude-integration
+- microsoft-marketplace-billing
+- execution-control
+- agent-sdk
+- setting-inheritance-patterns
+- claude-code-cli-parity
+- auto-activation-patterns
+- skill-bundling
+- anthropic-skills-repository
+- claude-code
+- fast-mode
+- model-capabilities
+- claude-4.6-improvements
+- api-pricing
+- prompt-engineering
+- enterprise-deployment-patterns
+- sdk-integration-patterns
+- tool-composition
+- production-monitoring
+- calendar-api-integration
+- tool-security-patterns
+- asynchronous-processing
+- request-batching
+- workspace-isolation
+- result-streaming
+- extended-output
+- allowlist-security
+- container-isolation
+- resource-limiting
+- audit-logging
+- output-sanitization
+- hook-implementation-patterns
+- subagent-orchestration
+- cross-file-reasoning
+- large-codebase-analysis
+- rag-replacement-patterns
+- context-degradation-analysis
+- claude-console
+- enterprise-claude-deployment
+- api-governance
+- role-based-access-control
+- interleaved-thinking
+- claude-opus-4-6
+- claude-sonnet-4-6
+- budget-tokens
+- bm25
+- tf-idf
+- filename-structure
+- collision-detection
+- gap-saturation
+- metric-gaming
+- cli-validation
 - cncf-toc
 - tag-security
 - spiffe-spire
