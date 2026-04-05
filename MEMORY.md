@@ -1,10 +1,10 @@
 # WikiLoop Memory
 
 ## CURRENT_STATE
-- WikiScore: 0.8879 (coverage=0.98, consistency=0.95, gap=0.66)
-- Articles: 46 (wiki/)
+- WikiScore: 0.8941 (coverage=1.00, consistency=0.95, gap=0.65)
+- Articles: 47 (wiki/)
 - Raw docs: 43 (raw/)
-- Last loop: 2026-04-04 17:09 UTC — 11 compiled, 0 errored, 1 discarded, 0.7352 → 0.8879
+- Last loop: 2026-04-05 02:01 UTC — 1 compiled, 0 errored, 0 discarded, 0.8879 → 0.8941
 - Cron: installed (loop daily 2am, heal Sun 3am, forget Sun 4am)
 - Known gaps: What is Constitutional AI and  (0.0), What are slash commands in Cla (0.0), What is CLAUDE.md and how does (0.1)
 
