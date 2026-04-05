@@ -3,7 +3,8 @@ source: https://www.dotzlaw.com/insights/claude-hooks/
 ingested_at: 2026-04-05T06:31:03.329336+00:00
 file_type: url
 word_count: 3447
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T10:25:39.471071+00:00
 ---
 
 # Claude Code Hooks: The Deterministic Control Layer for AI Agents - Dotzlaw Consulting
