@@ -36,6 +36,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -102,7 +103,12 @@
 
 
 
+
 ## Edges
+- adaptive-thinking → extended-thinking [EXTENDS]
+- adaptive-thinking → effort-parameter [REQUIRES]
+- adaptive-thinking → prompt-caching [EXTENDS]
+- adaptive-thinking → cost-optimization [EXTENDS]
 - wikiloop → search-architecture [REQUIRES]
 - wikiloop → loop-safety [REQUIRES]
 - sag → knowledge-synthesis [EXTENDS]
@@ -451,6 +457,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- interleaved-thinking
+- claude-opus-4-6
+- claude-sonnet-4-6
+- budget-tokens
 - bm25
 - tf-idf
 - filename-structure

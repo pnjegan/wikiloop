@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/build-with-claude/adaptive-thinking.
 ingested_at: 2026-04-05T11:00:55.847443+00:00
 file_type: url
 word_count: 3455
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T11:07:47.438127+00:00
 ---
 
 # [no-title]

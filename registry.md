@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/syntheses/wikiloop-session-learnings.md](wiki/syntheses/wikiloop-session-learnings.md) — Production insights from WikiLoop development including search architecture, loop safety, source quality correlation, and SAG vs RAG distinctions | concepts: wikiloop, sag, search-architecture, loop-safety, source-quality, production-metrics | confidence: 0.95
+- [wiki/concepts/adaptive-thinking.md](wiki/concepts/adaptive-thinking.md) — Dynamic thinking allocation in Claude 4.6 models that automatically determines when and how much extended reasoning to use | concepts: adaptive-thinking, extended-thinking, effort-parameter | confidence: 0.95

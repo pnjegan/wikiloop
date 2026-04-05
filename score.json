@@ -1,8 +1,8 @@
 {
-  "coverage": 0.3958,
+  "coverage": 0.4028,
   "consistency": 0.9474,
-  "gap": 0.8625,
-  "total": 0.7055,
+  "gap": 0.8583,
+  "total": 0.7073,
   "details": {
     "raw_files": 144,
     "canonical_concepts": 19,
@@ -15,17 +15,17 @@
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.9,
-        "snippets_found": 5
-      },
-      {
-        "query": "What is MCP and how does it differ from regular tool use?",
         "confidence": 0.8,
         "snippets_found": 5
       },
       {
+        "query": "What is MCP and how does it differ from regular tool use?",
+        "confidence": 0.9,
+        "snippets_found": 5
+      },
+      {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 1.0,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -35,7 +35,7 @@
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.8,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -50,7 +50,7 @@
       },
       {
         "query": "What is CLAUDE.md and how does it control Claude Code behaviour?",
-        "confidence": 0.8,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -65,10 +65,10 @@
       },
       {
         "query": "What are slash commands in Claude Code and how do you create them?",
-        "confidence": 0.85,
+        "confidence": 0.7,
         "snippets_found": 5
       }
     ]
   },
-  "scored_at": "2026-04-05T11:07:15.832256+00:00"
+  "scored_at": "2026-04-05T11:08:01.578100+00:00"
 }
