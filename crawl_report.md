@@ -1,0 +1,112 @@
+# Anthropic Docs Crawl Report
+Generated: 2026-04-05T11:01:20.658302+00:00
+
+## Summary
+- Total URLs in llms.txt (CCAF-relevant): 98
+- Already ingested: 4
+- Newly ingested: 94
+- Failed: 0
+
+## Details
+
+- INGESTED: https://platform.claude.com/docs/en/about-claude/models/choosing-a-model.md → raw/choosing-a-model.md
+- INGESTED: https://platform.claude.com/docs/en/about-claude/models/migration-guide.md → raw/migration-guide.md
+- INGESTED: https://platform.claude.com/docs/en/about-claude/models/overview.md → raw/overview.md
+- INGESTED: https://platform.claude.com/docs/en/about-claude/models/whats-new-claude-4-6.md → raw/whats-new-claude-4-6.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/agent-loop.md → raw/agent-loop.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/claude-code-features.md → raw/claude-code-features.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/cost-tracking.md → raw/cost-tracking.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/custom-tools.md → raw/custom-tools.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/file-checkpointing.md → raw/file-checkpointing.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/hosting.md → raw/hosting.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/mcp.md → raw/mcp.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/migration-guide.md → raw/migration-guide.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/modifying-system-prompts.md → raw/modifying-system-prompts.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/overview.md → raw/overview.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/permissions.md → raw/permissions.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/plugins.md → raw/plugins.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/python.md → raw/python.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/quickstart.md → raw/quickstart.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/secure-deployment.md → raw/secure-deployment.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/sessions.md → raw/sessions.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/skills.md → raw/skills.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/streaming-output.md → raw/streaming-output.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/streaming-vs-single-mode.md → raw/streaming-vs-single-mode.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/structured-outputs.md → raw/structured-outputs.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/subagents.md → raw/subagents.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/todo-tracking.md → raw/todo-tracking.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/tool-search.md → raw/tool-search.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/typescript-v2-preview.md → raw/typescript-v2-preview.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/typescript.md → raw/typescript.md
+- INGESTED: https://platform.claude.com/docs/en/agent-sdk/user-input.md → raw/user-input.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices.md → raw/best-practices.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/claude-api-skill.md → raw/claude-api-skill.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/enterprise.md → raw/enterprise.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview.md → raw/overview.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/quickstart.md → raw/quickstart.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/mcp-connector.md → raw/mcp-connector.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/remote-mcp-servers.md → raw/remote-mcp-servers.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool.md → raw/bash-tool.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent.md → raw/build-a-tool-using-agent.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool.md → raw/code-execution-tool.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool.md → raw/computer-use-tool.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools.md → raw/define-tools.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/fine-grained-tool-streaming.md → raw/fine-grained-tool-streaming.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls.md → raw/handle-tool-calls.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works.md → raw/how-tool-use-works.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/manage-tool-context.md → raw/manage-tool-context.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool.md → raw/memory-tool.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview.md → raw/overview.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use.md → raw/parallel-tool-use.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling.md → raw/programmatic-tool-calling.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/server-tools.md → raw/server-tools.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use.md → raw/strict-tool-use.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool.md → raw/text-editor-tool.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-combinations.md → raw/tool-combinations.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference.md → raw/tool-reference.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner.md → raw/tool-runner.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool.md → raw/tool-search-tool.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching.md → raw/tool-use-with-prompt-caching.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use.md → raw/troubleshooting-tool-use.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool.md → raw/web-fetch-tool.md
+- INGESTED: https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool.md → raw/web-search-tool.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/adaptive-thinking.md → raw/adaptive-thinking.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/administration-api.md → raw/administration-api.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/api-and-data-retention.md → raw/api-and-data-retention.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/batch-processing.md → raw/batch-processing.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/citations.md → raw/citations.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/claude-code-analytics-api.md → raw/claude-code-analytics-api.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry.md → raw/claude-in-microsoft-foundry.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock.md → raw/claude-on-amazon-bedrock.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/claude-on-vertex-ai.md → raw/claude-on-vertex-ai.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/compaction.md → raw/compaction.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/context-editing.md → raw/context-editing.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/data-residency.md → raw/data-residency.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/effort.md → raw/effort.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/embeddings.md → raw/embeddings.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/extended-thinking.md → raw/extended-thinking.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/fast-mode.md → raw/fast-mode.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/files.md → raw/files.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons.md → raw/handling-stop-reasons.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/multilingual-support.md → raw/multilingual-support.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/overview.md → raw/overview.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/pdf-support.md → raw/pdf-support.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices.md → raw/claude-prompting-best-practices.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview.md → raw/overview.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-tools.md → raw/prompting-tools.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/search-results.md → raw/search-results.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/skills-guide.md → raw/skills-guide.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/streaming.md → raw/streaming.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/structured-outputs.md → raw/structured-outputs.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/token-counting.md → raw/token-counting.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/usage-cost-api.md → raw/usage-cost-api.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/vision.md → raw/vision.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/working-with-messages.md → raw/working-with-messages.md
+- INGESTED: https://platform.claude.com/docs/en/build-with-claude/workspaces.md → raw/workspaces.md
+
+## Already Ingested (4)
+
+- https://platform.claude.com/docs/en/agent-sdk/hooks.md
+- https://platform.claude.com/docs/en/agent-sdk/slash-commands.md
+- https://platform.claude.com/docs/en/build-with-claude/context-windows.md
+- https://platform.claude.com/docs/en/build-with-claude/prompt-caching.md

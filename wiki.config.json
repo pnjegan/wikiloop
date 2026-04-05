@@ -68,7 +68,8 @@
     "review_staleness": 0.50,
     "plateau_days": 7,
     "token_budget": 50000,
-    "index_max_tokens": 4000
+    "index_max_tokens": 4000,
+    "max_iterations": 10
   },
 
   "domain_routing": {

@@ -92,6 +92,7 @@ with open(WIKILOOP_ROOT / 'wiki.config.json') as f:
 
 _DRY_RUN = _config.get('dry_run', True)
 _PLATEAU_DAYS = _config.get('thresholds', {}).get('plateau_days', 7)
+_MAX_ITERATIONS = _config.get('thresholds', {}).get('max_iterations', 0)  # 0 = unlimited
 
 
 @dataclass
@@ -258,6 +259,12 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
 
     # KAIROS: rank by expected impact
     uncompiled = rank_by_expected_impact(uncompiled)
+
+    # Respect max_iterations cap
+    if _MAX_ITERATIONS > 0 and len(uncompiled) > _MAX_ITERATIONS:
+        _logger.info('capping iterations: %d → %d', len(uncompiled), _MAX_ITERATIONS)
+        print(f"Capping at {_MAX_ITERATIONS} iterations (of {len(uncompiled)} uncompiled)")
+        uncompiled = uncompiled[:_MAX_ITERATIONS]
 
     # Create branch
     date_str = now.strftime('%Y%m%d')
