@@ -43,6 +43,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -116,7 +117,13 @@
 
 
 
+
 ## Edges
+- claude-api-skill → agent-skills [EXTENDS]
+- claude-api-skill → progressive-disclosure [REQUIRES]
+- claude-api-skill → claude-code [REQUIRES]
+- claude-api-skill → sdk-documentation [EXTENDS]
+- claude-api-skill → multi-language-support [EXTENDS]
 - claude-model-selection → cost-optimization [REQUIRES]
 - claude-model-selection → performance-benchmarking [REQUIRES]
 - claude-model-selection → claude-opus [EXTENDS]
@@ -499,6 +506,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- auto-activation-patterns
+- skill-bundling
+- anthropic-skills-repository
+- claude-code
 - fast-mode
 - model-capabilities
 - claude-4.6-improvements

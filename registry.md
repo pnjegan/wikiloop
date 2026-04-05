@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-model-selection.md](wiki/concepts/claude-model-selection.md) — Strategic framework for selecting the optimal Claude model based on capabilities, speed, and cost considerations | concepts: claude-model-selection, cost-optimization, performance-benchmarking, claude-opus, claude-sonnet, claude-haiku | confidence: 0.95
+- [wiki/concepts/claude-api-skill.md](wiki/concepts/claude-api-skill.md) — Open-source Agent Skill providing up-to-date Claude API documentation and SDK guidance across 8 programming languages | concepts: claude-api-skill, agent-skills, progressive-disclosure, sdk-documentation, multi-language-support | confidence: 0.93
