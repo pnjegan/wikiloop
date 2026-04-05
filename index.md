@@ -45,6 +45,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -120,7 +121,12 @@
 
 
 
+
 ## Edges
+- claude-microsoft-foundry → claude-api [EXTENDS]
+- claude-microsoft-foundry → azure-authentication [REQUIRES]
+- claude-microsoft-foundry → enterprise-deployment-patterns [EXTENDS]
+- claude-microsoft-foundry → cost-optimization [ENABLES]
 - claude-code-features → agent-sdk [REQUIRES]
 - claude-code-features → claude-code [EXTENDS]
 - claude-code-features → context-management [REQUIRES]
@@ -518,6 +524,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- azure-ai-foundry
+- claude-deployment-patterns
+- azure-authentication
+- enterprise-claude-integration
+- microsoft-marketplace-billing
 - execution-control
 - agent-sdk
 - setting-inheritance-patterns

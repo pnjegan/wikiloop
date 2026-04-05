@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/build-with-claude/claude-in-microsof
 ingested_at: 2026-04-05T11:01:00.167086+00:00
 file_type: url
 word_count: 2182
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T11:18:02.519546+00:00
 ---
 
 # [no-title]

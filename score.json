@@ -1,8 +1,8 @@
 {
-  "coverage": 0.4583,
+  "coverage": 0.4653,
   "consistency": 0.9474,
-  "gap": 0.8667,
-  "total": 0.7316,
+  "gap": 0.8875,
+  "total": 0.7396,
   "details": {
     "raw_files": 144,
     "canonical_concepts": 19,
@@ -15,7 +15,7 @@
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.7,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
@@ -35,7 +35,7 @@
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.85,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -55,7 +55,7 @@
       },
       {
         "query": "How does chain of thought prompting improve Claude reasoning?",
-        "confidence": 0.9,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
@@ -65,10 +65,10 @@
       },
       {
         "query": "What are slash commands in Claude Code and how do you create them?",
-        "confidence": 0.7,
+        "confidence": 0.9,
         "snippets_found": 5
       }
     ]
   },
-  "scored_at": "2026-04-05T11:17:31.187154+00:00"
+  "scored_at": "2026-04-05T11:18:19.216133+00:00"
 }
