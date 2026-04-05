@@ -46,6 +46,7 @@ WIKILOOP_ROOT = Path(__file__).resolve().parent.parent
 WIKI_DIR = WIKILOOP_ROOT / 'wiki'
 RAW_DIR = WIKILOOP_ROOT / 'raw'
 INDEX_PATH = WIKILOOP_ROOT / 'index.md'
+REGISTRY_PATH = WIKILOOP_ROOT / 'registry.md'
 _LOG_DIR = WIKILOOP_ROOT / 'logs'
 _LOG_DIR.mkdir(exist_ok=True)
 
@@ -111,11 +112,14 @@ def fetch_article(path: str) -> str:
 
 
 def _parse_index() -> dict:
-    """Parse index.md into structured data. Cached per call."""
+    """Parse index.md (+ registry.md if entries were split) into structured data."""
     if not INDEX_PATH.exists():
         return {'entries': [], 'edges': [], 'gaps': []}
 
     text = INDEX_PATH.read_text(encoding='utf-8')
+    # Also read registry.md if entries were split out
+    if REGISTRY_PATH.exists():
+        text += '\n' + REGISTRY_PATH.read_text(encoding='utf-8')
     entries = []
     edges = []
     gaps = []
@@ -254,3 +258,115 @@ def get_score() -> dict:
     if not score_path.exists():
         return {}
     return json.loads(score_path.read_text(encoding='utf-8'))
+
+
+# ── CLI interface ────────────────────────────────────────────────────────────
+
+import sys
+import textwrap
+
+
+def _print_search_results(query: str, results: list[SearchResult]) -> None:
+    """Format and print search results clearly."""
+    if not results:
+        print(f"No results found for: \"{query}\"")
+        print(f"  Wiki has {len(list(WIKI_DIR.rglob('*.md')))} articles — try different keywords.")
+        return
+
+    print(f"\n{len(results)} result(s) for \"{query}\":\n")
+    for i, r in enumerate(results, 1):
+        print(f"  {i}. {r.path} (score: {r.score:.0f})")
+        # Clean and wrap snippet
+        snippet = r.snippet.replace('\n', ' ').strip()
+        if len(snippet) > 200:
+            snippet = snippet[:200] + '...'
+        for line in textwrap.wrap(snippet, width=76, initial_indent='     ', subsequent_indent='     '):
+            print(line)
+        print()
+
+
+def _cmd_search(args: list[str]) -> None:
+    """Handle: cli.py search <query>"""
+    if not args:
+        print("Usage: python src/cli.py search <query>")
+        return
+    query = ' '.join(args)
+    results = search(query)
+    _print_search_results(query, results)
+
+
+def _cmd_read(args: list[str]) -> None:
+    """Handle: cli.py read <path>"""
+    if not args:
+        print("Usage: python src/cli.py read <wiki/path/article.md>")
+        return
+    path = args[0]
+    try:
+        content = fetch_article(path)
+        print(content)
+    except FileNotFoundError as e:
+        print(f"Error: {e}")
+
+
+def _cmd_ask(args: list[str]) -> None:
+    """Handle: cli.py ask <question> — search + show best answer."""
+    if not args:
+        print("Usage: python src/cli.py ask <question>")
+        return
+    query = ' '.join(args)
+    results = search(query, top_k=3)
+    if not results:
+        print(f"No articles found for: \"{query}\"")
+        return
+
+    # Show the top result's full content
+    best = results[0]
+    print(f"Best match: {best.path} (score: {best.score:.0f})\n")
+    try:
+        content = fetch_article(best.path)
+        print(content)
+    except FileNotFoundError:
+        print(f"Error: could not read {best.path}")
+
+    if len(results) > 1:
+        print(f"\n--- Related articles ---")
+        for r in results[1:]:
+            print(f"  - {r.path}")
+
+
+def _cmd_score(args: list[str]) -> None:
+    """Handle: cli.py score"""
+    s = get_score()
+    if not s:
+        print("No score.json found. Run: python src/score.py")
+        return
+    print(f"WikiScore: {s.get('total', 0):.4f}")
+    print(f"  Coverage:    {s.get('coverage', 0):.4f}")
+    print(f"  Consistency: {s.get('consistency', 0):.4f}")
+    print(f"  Gap:         {s.get('gap', 0):.4f}")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 2:
+        print("Usage: python src/cli.py <command> [args]")
+        print("Commands:")
+        print("  search <query>    Search wiki articles")
+        print("  ask <question>    Search + show best article content")
+        print("  read <path>       Read a specific wiki article")
+        print("  score             Show current WikiScore")
+        sys.exit(0)
+
+    cmd = sys.argv[1].lower()
+    cmd_args = sys.argv[2:]
+
+    if cmd == 'search':
+        _cmd_search(cmd_args)
+    elif cmd == 'ask':
+        _cmd_ask(cmd_args)
+    elif cmd == 'read':
+        _cmd_read(cmd_args)
+    elif cmd == 'score':
+        _cmd_score(cmd_args)
+    else:
+        print(f"Unknown command: {cmd}")
+        print("Available: search, ask, read, score")
