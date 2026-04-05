@@ -3,7 +3,8 @@ source: https://collabnix.com/how-to-use-mcp-in-production-a-practical-guide/
 ingested_at: 2026-04-04T17:00:19.392363+00:00
 file_type: url
 word_count: 1701
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T02:00:42.659444+00:00
 ---
 
 # How to Use MCP in Production: A Practical Guide - Collabnix
