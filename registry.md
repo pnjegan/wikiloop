@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-hooks.md](wiki/concepts/claude-hooks.md) — deterministic shell command interceptors that enforce agent behavior at system level | concepts: claude-hooks, claude-code, event-driven-programming, development-automation | confidence: 0.95
+- [wiki/concepts/mcp-cncf-security-standards.md](wiki/concepts/mcp-cncf-security-standards.md) — CNCF initiative to standardize MCP server authentication and authorization in cloud-native environments | concepts: mcp-cncf-security-standards, cncf-ai-initiatives, mcp-kubernetes-security, ai-infrastructure-security | confidence: 0.95

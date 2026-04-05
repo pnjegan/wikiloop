@@ -34,6 +34,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -98,7 +99,15 @@
 
 
 
+
 ## Edges
+- mcp-cncf-security-standards → model-context-protocol [EXTENDS]
+- mcp-cncf-security-standards → kubernetes-security [REQUIRES]
+- mcp-cncf-security-standards → cloud-native-security [EXTENDS]
+- mcp-cncf-security-standards → ai-infrastructure-security [EXTENDS]
+- cncf-ai-initiatives → cloud-native-ai [EXTENDS]
+- mcp-kubernetes-security → kubernetes-deployment [REQUIRES]
+- ai-infrastructure-security → production-ai-systems [REQUIRES]
 - claude-hooks → claude-code [REQUIRES]
 - claude-hooks → event-driven-programming [EXTENDS]
 - claude-hooks → development-automation [EXTENDS]
@@ -435,6 +444,14 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- cncf-toc
+- tag-security
+- spiffe-spire
+- open-policy-agent
+- sigstore
+- cloud-native-ai
+- kubernetes-security
+- service-mesh-security
 - shell-scripting
 - json-processing
 - middleware-patterns
