@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/tool-use-tutorial.md](wiki/concepts/tool-use-tutorial.md) — Five-ring progressive tutorial building tool-using agents from single calls to production SDK abstractions | concepts: tool-use-tutorial, agentic-loop, tool-design, json-schema, error-handling, parallel-tool-use, claude-api | confidence: 0.95
+- [wiki/concepts/claude-model-selection.md](wiki/concepts/claude-model-selection.md) — Strategic framework for selecting the optimal Claude model based on capabilities, speed, and cost considerations | concepts: claude-model-selection, cost-optimization, performance-benchmarking, claude-opus, claude-sonnet, claude-haiku | confidence: 0.95

@@ -42,6 +42,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -114,7 +115,13 @@
 
 
 
+
 ## Edges
+- claude-model-selection → cost-optimization [REQUIRES]
+- claude-model-selection → performance-benchmarking [REQUIRES]
+- claude-model-selection → claude-opus [EXTENDS]
+- claude-model-selection → claude-sonnet [EXTENDS]
+- claude-model-selection → claude-haiku [EXTENDS]
 - tool-use-tutorial → tool-design [REQUIRES]
 - tool-use-tutorial → agentic-loop [EXTENDS]
 - tool-use-tutorial → json-schema [REQUIRES]
@@ -492,6 +499,12 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- fast-mode
+- model-capabilities
+- claude-4.6-improvements
+- api-pricing
+- prompt-engineering
+- enterprise-deployment-patterns
 - sdk-integration-patterns
 - tool-composition
 - production-monitoring
