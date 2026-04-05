@@ -1,8 +1,8 @@
 {
-  "coverage": 0.9649,
+  "coverage": 0.9825,
   "consistency": 0.9474,
-  "gap": 0.8208,
-  "total": 0.9228,
+  "gap": 0.85,
+  "total": 0.9371,
   "details": {
     "raw_files": 57,
     "canonical_concepts": 19,
@@ -15,17 +15,17 @@
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.85,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
         "query": "What is MCP and how does it differ from regular tool use?",
-        "confidence": 0.85,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 0.95,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -50,7 +50,7 @@
       },
       {
         "query": "What is CLAUDE.md and how does it control Claude Code behaviour?",
-        "confidence": 0.9,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
@@ -65,10 +65,10 @@
       },
       {
         "query": "What are slash commands in Claude Code and how do you create them?",
-        "confidence": 0.3,
+        "confidence": 0.7,
         "snippets_found": 5
       }
     ]
   },
-  "scored_at": "2026-04-05T10:44:37.646342+00:00"
+  "scored_at": "2026-04-05T10:50:09.946020+00:00"
 }
