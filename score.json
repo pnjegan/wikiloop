@@ -1,8 +1,8 @@
 {
   "coverage": 0.9298,
   "consistency": 0.9474,
-  "gap": 0.6792,
-  "total": 0.8733,
+  "gap": 0.6292,
+  "total": 0.8608,
   "details": {
     "raw_files": 57,
     "canonical_concepts": 19,
@@ -35,12 +35,12 @@
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.7,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
         "query": "How do hooks work in Claude Code?",
-        "confidence": 0.9,
+        "confidence": 0.2,
         "snippets_found": 5
       },
       {
@@ -70,5 +70,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-05T10:20:06.242888+00:00"
+  "scored_at": "2026-04-05T10:22:04.433775+00:00"
 }
