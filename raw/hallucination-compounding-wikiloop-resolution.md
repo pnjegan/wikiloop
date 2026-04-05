@@ -3,7 +3,8 @@ source: manual-entry
 ingested_at: 2026-04-05T10:00:00+00:00
 file_type: md
 word_count: 450
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T06:18:32.756603+00:00
 ---
 
 # The Hallucination Compounding Problem in Self-Healing Wikis

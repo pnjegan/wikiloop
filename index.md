@@ -23,6 +23,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -76,7 +77,13 @@
 
 
 
+
 ## Edges
+- hallucination-compounding-resolution → ai-safety [EXTENDS]
+- hallucination-compounding-resolution → system-architecture [REQUIRES]
+- ground-truth-anchoring → hallucination-compounding-resolution [EXTENDS]
+- nuclear-recompilation → hallucination-compounding-resolution [EXTENDS]
+- self-consistent-fiction → hallucination-compounding-resolution [EXTENDS]
 - idea-file-concept → spec-first-development [EXTENDS]
 - idea-file-concept → ai-assisted-development [REQUIRES]
 - idea-file-concept → articulation-bottleneck [EXTENDS]
@@ -349,6 +356,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- goodharts-law-ai-systems
+- iterative-refinement-patterns
+- drift-detection
+- immutable-ground-truth-design
 - implementation-bottleneck
 - specification-hierarchy
 - adversarial-specification

@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/idea-file-concept.md](wiki/concepts/idea-file-concept.md) — Karpathy's concept of markdown specification files that replace repositories as the unit of software distribution in AI-native development | concepts: idea-file-concept, spec-first-development, ai-assisted-development, articulation-bottleneck, specification-quality | confidence: 0.95
+- [wiki/concepts/hallucination-compounding-resolution.md](wiki/concepts/hallucination-compounding-resolution.md) — Architectural patterns preventing hallucination compounding in self-modifying AI systems through ground truth anchoring | concepts: hallucination-compounding-resolution, ground-truth-anchoring, nuclear-recompilation, self-consistent-fiction | confidence: 0.95
