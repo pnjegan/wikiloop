@@ -1,10 +1,10 @@
 {
-  "coverage": 0.9259,
+  "coverage": 0.9298,
   "consistency": 0.9474,
-  "gap": 0.625,
-  "total": 0.8582,
+  "gap": 0.6292,
+  "total": 0.8608,
   "details": {
-    "raw_files": 54,
+    "raw_files": 57,
     "canonical_concepts": 19,
     "test_queries": 12,
     "gap_details": [
@@ -15,7 +15,7 @@
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.9,
+        "confidence": 0.85,
         "snippets_found": 5
       },
       {
@@ -35,7 +35,7 @@
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.7,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
@@ -45,7 +45,7 @@
       },
       {
         "query": "What is context management and why does it matter at scale?",
-        "confidence": 0.8,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -60,7 +60,7 @@
       },
       {
         "query": "What is Constitutional AI and how does it shape Claude values?",
-        "confidence": 0.1,
+        "confidence": 0.0,
         "snippets_found": 5
       },
       {
@@ -70,5 +70,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-05T06:37:19.853996+00:00"
+  "scored_at": "2026-04-05T10:22:04.433775+00:00"
 }

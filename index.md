@@ -29,6 +29,9 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -88,7 +91,31 @@
 
 
 
+
+
+
 ## Edges
+- agentic-ai-architecture → autonomous-systems [EXTENDS]
+- agentic-ai-architecture → tool-design [REQUIRES]
+- agentic-ai-architecture → multi-agent-systems [EXTENDS]
+- agentic-ai-architecture → production-ai-systems [EXTENDS]
+- claude-code-skills → claude-code [EXTENDS]
+- claude-code-skills → tool-design [REQUIRES]
+- claude-code-skills → prompt-engineering [REQUIRES]
+- agent-skills → claude-code-skills [REQUIRES]
+- skill-configuration → yaml-frontmatter [REQUIRES]
+- slash-commands → command-line-interface [EXTENDS]
+- subagent-execution → context-isolation [REQUIRES]
+- shell-execution → dynamic-context-injection [EXTENDS]
+- skill-invocation-control → permission-systems [REQUIRES]
+- bundled-skills → production-ai-workflows [EXTENDS]
+- constitutional-ai → ai-alignment [EXTENDS]
+- constitutional-ai → rlhf [CONTRASTS]
+- constitutional-ai → reinforcement-learning-from-ai-feedback [REQUIRES]
+- constitutional-ai → self-supervision [EXTENDS]
+- constitutional-ai → ai-safety [EXTENDS]
+- reinforcement-learning-from-ai-feedback → preference-learning [REQUIRES]
+- anthropic-constitution → constitutional-ai [REQUIRES]
 - model-context-protocol → json-rpc-messaging [REQUIRES]
 - model-context-protocol → client-server-architecture [REQUIRES]
 - model-context-protocol → tool-design [EXTENDS]
@@ -395,6 +422,21 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- ai-planning
+- agent-memory
+- agent-coordination
+- agent-skills
+- yaml-frontmatter
+- command-line-interface
+- context-isolation
+- dynamic-context-injection
+- production-ai-workflows
+- reinforcement-learning-from-ai-feedback
+- anthropic-constitution
+- amanda-askell
+- chris-olah
+- jared-kaplan
+- holden-karnofsky
 - json-schema-validation
 - transport-layer-protocols
 - stdio-communication

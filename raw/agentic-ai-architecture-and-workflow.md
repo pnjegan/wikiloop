@@ -3,7 +3,8 @@ source: https://www.designveloper.com/blog/agentic-ai-architecture-and-workflow/
 ingested_at: 2026-04-05T06:31:20.882597+00:00
 file_type: url
 word_count: 2545
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T10:19:52.202662+00:00
 ---
 
 # Agentic AI Architecture: Components, Workflow, Design Patterns - Designveloper
