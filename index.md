@@ -32,6 +32,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -94,7 +95,14 @@
 
 
 
+
 ## Edges
+- personal-wiki-skill → knowledge-synthesis [EXTENDS]
+- personal-wiki-skill → pattern-recognition [REQUIRES]
+- personal-wiki-skill → tool-design [EXTENDS]
+- personal-wiki-skill → wikiloop [EXTENDS]
+- personal-wiki-skill → context-management [REQUIRES]
+- personal-wiki-skill → autonomous-systems [EXTENDS]
 - agentic-ai-architecture → autonomous-systems [EXTENDS]
 - agentic-ai-architecture → tool-design [REQUIRES]
 - agentic-ai-architecture → multi-agent-systems [EXTENDS]
@@ -422,6 +430,7 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- biographical-data-processing
 - ai-planning
 - agent-memory
 - agent-coordination

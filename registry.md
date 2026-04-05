@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/agentic-ai-architecture.md](wiki/concepts/agentic-ai-architecture.md) — Systematic design principles for AI systems that autonomously plan, act, and learn across multiple tools and environments | concepts: agentic-ai-architecture, autonomous-systems, tool-design, multi-agent-systems, production-ai-systems | confidence: 0.95
+- [wiki/skills/personal-wiki-skill.md](wiki/skills/personal-wiki-skill.md) — Claude skill for compiling personal data into structured knowledge wiki emphasizing synthesis over categorization | concepts: personal-wiki-skill, knowledge-synthesis, pattern-recognition, tool-design | confidence: 0.95

@@ -1,8 +1,8 @@
 {
-  "coverage": 0.9298,
+  "coverage": 0.9474,
   "consistency": 0.9474,
-  "gap": 0.6292,
-  "total": 0.8608,
+  "gap": 0.6375,
+  "total": 0.8699,
   "details": {
     "raw_files": 57,
     "canonical_concepts": 19,
@@ -60,7 +60,7 @@
       },
       {
         "query": "What is Constitutional AI and how does it shape Claude values?",
-        "confidence": 0.0,
+        "confidence": 0.1,
         "snippets_found": 5
       },
       {
@@ -70,5 +70,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-05T10:22:04.433775+00:00"
+  "scored_at": "2026-04-05T10:24:59.155636+00:00"
 }
