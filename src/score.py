@@ -143,23 +143,16 @@ def score_consistency() -> float:
 
 
 def _search_wiki(query: str, top_k: int = 3) -> list[str]:
-    """Search wiki articles. Returns best 1000-char snippet per article.
-    Boosts articles whose filename or H1 title matches query terms."""
-    terms = [t.lower() for t in query.split() if len(t) > 2]
-    results = []
-    for md_file in WIKI_DIR.rglob('*.md'):
-        text = md_file.read_text(encoding='utf-8')
-        text_lower = text.lower()
-        hits = sum(1 for t in terms if t in text_lower)
-        if hits > 0:
-            # Title/filename boost: articles ABOUT the topic rank higher
-            fname = md_file.stem.replace('-', ' ').lower()
-            title_line = text.split('\n', 1)[0].lower().lstrip('# ')
-            title_hits = sum(2 for t in terms if t in fname or t in title_line)
-            score = hits + title_hits
-            results.append((score, text[:1000]))
-    results.sort(key=lambda x: x[0], reverse=True)
-    return [snippet for _, snippet in results[:top_k]]
+    """Search wiki articles via BM25 + structural boost.
+    Returns best 1000-char snippet per article."""
+    from cli import search as cli_search
+    results = cli_search(query, top_k=top_k)
+    snippets = []
+    for r in results:
+        full_path = WIKILOOP_ROOT / r.path
+        if full_path.exists():
+            snippets.append(full_path.read_text(encoding='utf-8')[:1000])
+    return snippets
 
 
 def _load_score_cache() -> dict:

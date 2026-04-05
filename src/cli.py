@@ -42,6 +42,8 @@ import logging
 from pathlib import Path
 from dataclasses import dataclass
 
+from rank_bm25 import BM25Okapi
+
 WIKILOOP_ROOT = Path(__file__).resolve().parent.parent
 WIKI_DIR = WIKILOOP_ROOT / 'wiki'
 RAW_DIR = WIKILOOP_ROOT / 'raw'
@@ -65,42 +67,109 @@ class SearchResult:
     score: float
 
 
-def _grep_search(directory: Path, query: str, top_k: int) -> list[SearchResult]:
-    """Grep-based search: rank files by term frequency. Read-only."""
-    terms = [t.lower() for t in query.split() if len(t) > 2]
-    if not terms:
+# ── BM25 search engine ──────────────────────────────────────────────────────
+
+_STOPWORDS = frozenset({
+    'the', 'a', 'an', 'is', 'are', 'was', 'were', 'in', 'of', 'and', 'or',
+    'to', 'for', 'how', 'what', 'why', 'do', 'does', 'it', 'its', 'this',
+    'that', 'with', 'from', 'by', 'on', 'at', 'be', 'has', 'have', 'had',
+    'not', 'but', 'can', 'will', 'would', 'should', 'could',
+})
+
+
+def _tokenize(text: str) -> list[str]:
+    """Tokenize text: lowercase, split on non-alphanumeric, remove stopwords."""
+    tokens = re.split(r'[^a-z0-9]+', text.lower())
+    return [t for t in tokens if t and t not in _STOPWORDS]
+
+
+def _extract_snippet(text: str, terms: list[str]) -> str:
+    """Extract first paragraph containing a query term, or first 300 chars."""
+    for para in text.split('\n\n'):
+        if any(t in para.lower() for t in terms):
+            return para.strip()[:300]
+    return text[:300].strip()
+
+
+def _bm25_search(directory: Path, query: str, top_k: int) -> list[SearchResult]:
+    """BM25 + structural boost search. Read-only."""
+    query_tokens = _tokenize(query)
+    if not query_tokens:
         return []
 
-    results = []
-    for md_file in directory.rglob('*.md'):
+    # Build corpus
+    files: list[Path] = sorted(directory.rglob('*.md'))
+    if not files:
+        return []
+
+    corpus: list[list[str]] = []
+    file_texts: list[str] = []
+    file_fnames: list[str] = []
+    file_titles: list[str] = []
+
+    for md_file in files:
         text = md_file.read_text(encoding='utf-8')
-        text_lower = text.lower()
-        hits = sum(text_lower.count(t) for t in terms)
-        if hits > 0:
-            # Extract snippet: first paragraph with a hit, or first 300 chars
-            snippet = ''
-            for para in text.split('\n\n'):
-                if any(t in para.lower() for t in terms):
-                    snippet = para.strip()[:300]
-                    break
-            if not snippet:
-                snippet = text[:300].strip()
-            rel_path = str(md_file.relative_to(WIKILOOP_ROOT))
-            results.append(SearchResult(path=rel_path, snippet=snippet, score=float(hits)))
+        file_texts.append(text)
+
+        # Filename tokens (e.g. "model-context-protocol" → ["model","context","protocol"])
+        fname = md_file.stem.replace('-', ' ').replace('_', ' ').lower()
+        file_fnames.append(fname)
+
+        # H1 title tokens
+        first_line = text.split('\n', 1)[0].lstrip('# ').strip().lower()
+        file_titles.append(first_line)
+
+        # Full document tokens for BM25
+        corpus.append(_tokenize(text))
+
+    # Build BM25 index
+    bm25 = BM25Okapi(corpus)
+    bm25_scores = bm25.get_scores(query_tokens)
+
+    # Score with structural boost
+    results = []
+    for i, md_file in enumerate(files):
+        bm25_score = float(bm25_scores[i])
+        if bm25_score <= 0:
+            continue
+
+        # Structural boost
+        boost = 0.0
+        fname_tokens = set(_tokenize(file_fnames[i]))
+        title_tokens = set(_tokenize(file_titles[i]))
+        qt_set = set(query_tokens)
+
+        fname_overlap = len(qt_set & fname_tokens) / len(qt_set) if qt_set else 0
+        title_overlap = len(qt_set & title_tokens) / len(qt_set) if qt_set else 0
+
+        if fname_overlap >= 1.0:
+            boost += 50
+        elif fname_overlap >= 0.5:
+            boost += 25
+
+        if title_overlap >= 1.0:
+            boost += 40
+        elif title_overlap >= 0.5:
+            boost += 20
+
+        final_score = bm25_score + boost
+        snippet = _extract_snippet(file_texts[i], query_tokens)
+        rel_path = str(md_file.relative_to(WIKILOOP_ROOT))
+        results.append(SearchResult(path=rel_path, snippet=snippet, score=final_score))
 
     results.sort(key=lambda r: r.score, reverse=True)
-    _logger.info('search | dir=%s | query=%s | results=%d', directory.name, query[:50], len(results))
+    _logger.info('bm25_search | dir=%s | query=%s | results=%d', directory.name, query[:50], len(results))
     return results[:top_k]
 
 
 def search(query: str, top_k: int = 5) -> list[SearchResult]:
-    """Search wiki/ articles. v0: grep. v1: vector. Interface never changes."""
-    return _grep_search(WIKI_DIR, query, top_k)
+    """Search wiki/ articles. BM25 + structural boost. Interface never changes."""
+    return _bm25_search(WIKI_DIR, query, top_k)
 
 
 def search_raw(query: str, top_k: int = 3) -> list[SearchResult]:
     """Search raw/ source docs. Used by heal.py exclusively."""
-    return _grep_search(RAW_DIR, query, top_k)
+    return _bm25_search(RAW_DIR, query, top_k)
 
 
 def fetch_article(path: str) -> str:

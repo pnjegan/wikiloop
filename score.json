@@ -1,8 +1,8 @@
 {
   "coverage": 0.9649,
   "consistency": 0.9474,
-  "gap": 0.7917,
-  "total": 0.9155,
+  "gap": 0.8208,
+  "total": 0.9228,
   "details": {
     "raw_files": 57,
     "canonical_concepts": 19,
@@ -10,22 +10,22 @@
     "gap_details": [
       {
         "query": "What is the agentic loop and how does it work in Claude?",
-        "confidence": 0.8,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.9,
+        "confidence": 0.85,
         "snippets_found": 5
       },
       {
         "query": "What is MCP and how does it differ from regular tool use?",
-        "confidence": 0.9,
+        "confidence": 0.85,
         "snippets_found": 5
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 0.8,
+        "confidence": 0.95,
         "snippets_found": 5
       },
       {
@@ -35,7 +35,7 @@
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.7,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
@@ -50,25 +50,25 @@
       },
       {
         "query": "What is CLAUDE.md and how does it control Claude Code behaviour?",
-        "confidence": 0.8,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
         "query": "How does chain of thought prompting improve Claude reasoning?",
-        "confidence": 0.9,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
         "query": "What is Constitutional AI and how does it shape Claude values?",
-        "confidence": 0.1,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
         "query": "What are slash commands in Claude Code and how do you create them?",
-        "confidence": 0.9,
+        "confidence": 0.3,
         "snippets_found": 5
       }
     ]
   },
-  "scored_at": "2026-04-05T10:35:10.163161+00:00"
+  "scored_at": "2026-04-05T10:44:37.646342+00:00"
 }
