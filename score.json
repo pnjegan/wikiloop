@@ -1,8 +1,8 @@
 {
-  "coverage": 0.4236,
+  "coverage": 0.4306,
   "consistency": 0.9474,
-  "gap": 0.8833,
-  "total": 0.7219,
+  "gap": 0.8792,
+  "total": 0.7236,
   "details": {
     "raw_files": 144,
     "canonical_concepts": 19,
@@ -15,7 +15,7 @@
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.8,
+        "confidence": 0.85,
         "snippets_found": 5
       },
       {
@@ -25,7 +25,7 @@
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 1.0,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -35,7 +35,7 @@
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.9,
+        "confidence": 0.85,
         "snippets_found": 5
       },
       {
@@ -50,7 +50,7 @@
       },
       {
         "query": "What is CLAUDE.md and how does it control Claude Code behaviour?",
-        "confidence": 0.9,
+        "confidence": 0.95,
         "snippets_found": 5
       },
       {
@@ -70,5 +70,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-05T11:11:09.013304+00:00"
+  "scored_at": "2026-04-05T11:11:59.827918+00:00"
 }

@@ -40,6 +40,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -110,7 +111,11 @@
 
 
 
+
 ## Edges
+- batch-processing → cost-optimization [ENABLES]
+- batch-processing → asynchronous-processing [EXTENDS]
+- batch-processing → prompt-caching [REQUIRES]
 - bash-tool → tool-design [EXTENDS]
 - bash-tool → security-protocols [REQUIRES]
 - bash-tool → shell-scripting [ENABLES]
@@ -479,6 +484,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- asynchronous-processing
+- request-batching
+- workspace-isolation
+- result-streaming
+- extended-output
 - allowlist-security
 - container-isolation
 - resource-limiting
