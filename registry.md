@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/administration-api.md](wiki/concepts/administration-api.md) — Claude's programmatic interface for enterprise organizational management including members, workspaces, and API keys with admin-only access | concepts: administration-api, api-key-management, workspace-administration, organizational-roles | confidence: 0.95
+- [wiki/concepts/claude-code-agentic-loop.md](wiki/concepts/claude-code-agentic-loop.md) — Claude Code's core agentic execution loop with turns, tool execution, context management, and safety controls | concepts: claude-code-agentic-loop, agentic-loop, tool-design, claude-code, autonomous-systems, model-context-protocol, context-management | confidence: 0.95

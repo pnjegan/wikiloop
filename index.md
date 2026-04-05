@@ -38,6 +38,7 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
 <!-- No entries yet — compile.py + index.py will populate this -->
 
 
@@ -106,7 +107,14 @@
 
 
 
+
 ## Edges
+- claude-code-agentic-loop → agentic-loop [EXTENDS]
+- claude-code-agentic-loop → tool-design [REQUIRES]
+- claude-code-agentic-loop → claude-code [EXTENDS]
+- claude-code-agentic-loop → autonomous-systems [EXTENDS]
+- claude-code-agentic-loop → model-context-protocol [REQUIRES]
+- claude-code-agentic-loop → context-management [REQUIRES]
 - administration-api → api-key-management [REQUIRES]
 - administration-api → workspace-administration [EXTENDS]
 - administration-api → organizational-roles [REQUIRES]
@@ -463,6 +471,12 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- hook-implementation-patterns
+- subagent-orchestration
+- cross-file-reasoning
+- large-codebase-analysis
+- rag-replacement-patterns
+- context-degradation-analysis
 - claude-console
 - enterprise-claude-deployment
 - api-governance

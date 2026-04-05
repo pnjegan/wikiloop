@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/agent-sdk/agent-loop.md
 ingested_at: 2026-04-05T11:00:12.615779+00:00
 file_type: url
 word_count: 3973
-compiled: false
+compiled: true
+compiled_at: 2026-04-05T11:09:11.278280+00:00
 ---
 
 # [no-title]

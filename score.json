@@ -1,8 +1,8 @@
 {
-  "coverage": 0.4097,
+  "coverage": 0.4167,
   "consistency": 0.9474,
-  "gap": 0.8583,
-  "total": 0.7101,
+  "gap": 0.8875,
+  "total": 0.7201,
   "details": {
     "raw_files": 144,
     "canonical_concepts": 19,
@@ -10,12 +10,12 @@
     "gap_details": [
       {
         "query": "What is the agentic loop and how does it work in Claude?",
-        "confidence": 0.9,
+        "confidence": 0.95,
         "snippets_found": 5
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.8,
+        "confidence": 0.85,
         "snippets_found": 5
       },
       {
@@ -25,17 +25,17 @@
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 0.95,
+        "confidence": 1.0,
         "snippets_found": 5
       },
       {
         "query": "How does prompt caching reduce costs in production systems?",
-        "confidence": 0.8,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
         "query": "What is the difference between subagents and orchestrators?",
-        "confidence": 0.85,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -50,7 +50,7 @@
       },
       {
         "query": "What is CLAUDE.md and how does it control Claude Code behaviour?",
-        "confidence": 0.9,
+        "confidence": 0.95,
         "snippets_found": 5
       },
       {
@@ -70,5 +70,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-05T11:08:42.340325+00:00"
+  "scored_at": "2026-04-05T11:09:28.289447+00:00"
 }
