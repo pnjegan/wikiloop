@@ -43,6 +43,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -83,6 +85,10 @@
 
 
 ## Edges
+- gut-health-supplements → probiotics [EXTENDS]
+- gut-health-supplements → prebiotics [EXTENDS]
+- gut-health-supplements → digestive-enzymes [EXTENDS]
+- gut-health-supplements → gut-barrier-support [EXTENDS]
 - bharuka-shraddha → ai-education [EXTENDS]
 - bharuka-shraddha → llm-introduction [CITES]
 - bharuka-shraddha → agentic-ai [CITES]
@@ -668,6 +674,13 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- microbiome-testing
+- functional-medicine-approach
+- supplement-interactions
+- bioavailability-optimization
+- elimination-diets
+- stress-management
+- sleep-optimization
 - educational-content-curation
 - social-media-ai-education
 - twitter-content-strategy

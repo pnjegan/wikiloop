@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/people/bharuka-shraddha.md](wiki/people/bharuka-shraddha.md) — Twitter AI educator who curates structured learning resources and no-fluff educational content | concepts: ai-education, llm-introduction, agentic-ai | confidence: 0.88
+- [wiki/concepts/gut-health-supplements.md](wiki/concepts/gut-health-supplements.md) — Strategic supplementation as complementary support for gut health alongside whole food nutrition | concepts: gut-health-supplements, probiotics, prebiotics, digestive-enzymes, gut-barrier-support | confidence: 0.95

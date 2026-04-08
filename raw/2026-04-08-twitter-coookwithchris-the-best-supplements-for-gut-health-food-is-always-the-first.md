@@ -8,7 +8,8 @@ tags: [entertainment, health]
 signal_score: 4
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:58:14.081763+00:00
 ---
 
 # The Best Supplements for Gut Health
