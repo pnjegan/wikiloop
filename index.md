@@ -9,12 +9,18 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
 
 
 ## Edges
+- claude-code-analytics-api → administration-api [REQUIRES]
+- claude-code-analytics-api → claude-code [EXTENDS]
+- claude-code-analytics-api → productivity-metrics [ENABLES]
+- claude-code-analytics-api → cost-optimization [ENABLES]
 - citations → document-processing [REQUIRES]
 - citations → cost-optimization [ENABLES]
 - citations → prompt-caching [EXTENDS]
@@ -437,6 +443,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- executive-dashboards
+- developer-productivity-analysis
+- tool-acceptance-metrics
+- organizational-claude-deployment
+- admin-api-key-management
 - structured-outputs-compatibility
 - image-citations
 - streaming-citation-handling

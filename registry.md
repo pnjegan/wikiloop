@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/citations.md](wiki/concepts/citations.md) — Claude API feature enabling automatic generation of structured source references for document-based queries | concepts: citations, document-processing, cost-optimization, prompt-caching, zero-data-retention, claude-api, token-budgeting | confidence: 0.95
+- [wiki/concepts/claude-code-analytics-api.md](wiki/concepts/claude-code-analytics-api.md) — API for accessing Claude Code usage analytics and developer productivity metrics at organizational scale | concepts: claude-code-analytics-api, administration-api, claude-code, productivity-metrics, cost-optimization | confidence: 0.95
