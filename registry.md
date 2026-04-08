@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/server-side-compaction.md](wiki/concepts/server-side-compaction.md) — Claude's automatic context management through summarization when approaching token limits | concepts: server-side-compaction, context-management, token-budgeting, prompt-caching, claude-opus, claude-sonnet | confidence: 0.95
+- [wiki/concepts/computer-use-tool.md](wiki/concepts/computer-use-tool.md) — Claude's beta computer use tool enables autonomous desktop interaction through screenshots and direct mouse/keyboard control | concepts: computer-use-tool, autonomous-desktop-interaction, agentic-loop, screenshot-analysis, mouse-keyboard-control, desktop-automation, beta-api-feature, sandboxed-computing, prompt-injection-protection, coordinate-scaling | confidence: 0.95

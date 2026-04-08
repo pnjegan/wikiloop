@@ -15,6 +15,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -27,6 +29,16 @@
 
 
 ## Edges
+- computer-use-tool → tool-design [EXTENDS]
+- computer-use-tool → claude-api [REQUIRES]
+- computer-use-tool → agentic-loop [REQUIRES]
+- computer-use-tool → autonomous-systems [EXTENDS]
+- autonomous-desktop-interaction → computer-use-tool [REQUIRES]
+- screenshot-analysis → computer-vision [EXTENDS]
+- mouse-keyboard-control → desktop-automation [ENABLES]
+- sandboxed-computing → security-protocols [REQUIRES]
+- prompt-injection-protection → ai-safety [EXTENDS]
+- coordinate-scaling → computer-vision [REQUIRES]
 - server-side-compaction → context-management [EXTENDS]
 - server-side-compaction → token-budgeting [REQUIRES]
 - server-side-compaction → prompt-caching [ENABLES]
@@ -489,6 +501,13 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- computer-vision
+- desktop-virtualization
+- xvfb-configuration
+- docker-environments
+- webarena-benchmarking
+- ui-element-recognition
+- accessibility-automation
 - context-degradation-patterns
 - summarization-quality-metrics
 - compaction-testing-strategies
