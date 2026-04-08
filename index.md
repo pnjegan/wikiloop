@@ -12,6 +12,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -21,6 +23,15 @@
 
 
 ## Edges
+- claude-prompting-best-practices → prompt-engineering [EXTENDS]
+- claude-prompting-best-practices → xml-tags [EXTENDS]
+- claude-prompting-best-practices → adaptive-thinking [EXTENDS]
+- claude-prompting-best-practices → tool-use [EXTENDS]
+- claude-prompting-best-practices → agentic-workflows [EXTENDS]
+- claude-prompting-best-practices → context-management [EXTENDS]
+- claude-prompting-best-practices → subagent-orchestration [EXTENDS]
+- claude-prompting-best-practices → cost-optimization [EXTENDS]
+- claude-prompting-best-practices → claude-api [REQUIRES]
 - claude-vertex-ai → claude-api [EXTENDS]
 - claude-vertex-ai → google-cloud-platform [REQUIRES]
 - claude-vertex-ai → global-vs-regional-endpoints [REQUIRES]
@@ -460,6 +471,17 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- claude-opus-4-6
+- claude-sonnet-4-6
+- claude-haiku-4-5
+- frontend-design
+- structured-outputs
+- effort-parameter
+- prefilled-responses
+- latex-output-control
+- document-creation
+- vision-capabilities
+- migration-strategies
 - vertex-ai-pricing-optimization
 - gcp-iam-claude-integration
 - vertex-ai-monitoring
