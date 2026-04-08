@@ -8,11 +8,19 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
 
 ## Edges
+- citations → document-processing [REQUIRES]
+- citations → cost-optimization [ENABLES]
+- citations → prompt-caching [EXTENDS]
+- citations → zero-data-retention [EXTENDS]
+- citations → claude-api [REQUIRES]
+- citations → token-budgeting [EXTENDS]
 - skill-authoring → claude-code [EXTENDS]
 - skill-authoring → prompt-engineering [REQUIRES]
 - skill-authoring → tool-design [EXTENDS]
@@ -429,6 +437,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- structured-outputs-compatibility
+- image-citations
+- streaming-citation-handling
 - skill-testing-frameworks
 - skill-version-management
 - cross-skill-dependencies

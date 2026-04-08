@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/build-with-claude/citations.md
 ingested_at: 2026-04-05T11:00:58.608572+00:00
 file_type: url
 word_count: 2255
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T02:02:57.271476+00:00
 ---
 
 # [no-title]

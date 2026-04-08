@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/skill-authoring-best-practices.md](wiki/concepts/skill-authoring-best-practices.md) — Guidelines for writing effective Skills that Claude can discover and use successfully | concepts: skill-authoring, progressive-disclosure, evaluation-driven-development, workflow-patterns | confidence: 0.95
+- [wiki/concepts/citations.md](wiki/concepts/citations.md) — Claude API feature enabling automatic generation of structured source references for document-based queries | concepts: citations, document-processing, cost-optimization, prompt-caching, zero-data-retention, claude-api, token-budgeting | confidence: 0.95
