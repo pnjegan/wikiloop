@@ -31,6 +31,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -59,6 +61,10 @@
 
 
 ## Edges
+- claude-ai-education → ai-education [EXTENDS]
+- claude-ai-education → claude-api [REQUIRES]
+- claude-ai-education → prompt-engineering [REQUIRES]
+- claude-ai-education → cost-optimization [ENABLES]
 - negative-prompting → prompt-engineering [EXTENDS]
 - negative-prompting → constitutional-ai [CONTRASTS]
 - negative-prompting → claude-prompting-best-practices [EXTENDS]
@@ -605,6 +611,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- educational-ai-systems
+- learning-acceleration
+- skill-assessment
 - prompt-quality-metrics
 - negative-instruction-design
 - anthropic-certification-program

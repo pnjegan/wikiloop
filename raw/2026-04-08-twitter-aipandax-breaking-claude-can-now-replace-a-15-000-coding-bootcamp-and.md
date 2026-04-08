@@ -8,7 +8,8 @@ tags: [ai, coding, learning, news]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:54:32.954106+00:00
 ---
 
 # BREAKING: Claude can now replace a $15,000 coding bootcamp and teach you like a 

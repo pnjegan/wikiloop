@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/negative-prompting.md](wiki/concepts/negative-prompting.md) — Prompt engineering technique that improves AI response quality by explicitly instructing what to avoid or exclude | concepts: negative-prompting, prompt-engineering | confidence: 0.88
+- [wiki/concepts/claude-ai-education.md](wiki/concepts/claude-ai-education.md) — Claude as educational tool replacing coding bootcamps with senior-level AI development instruction | concepts: claude-ai-education, ai-education, coding-bootcamp-alternative, personalized-learning | confidence: 0.89
