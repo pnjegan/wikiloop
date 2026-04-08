@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/data-residency.md](wiki/concepts/data-residency.md) — Geographic controls for where Claude API data is processed and stored | concepts: data-residency, compliance-frameworks, claude-api, cost-optimization, zero-data-retention | confidence: 0.95
+- [wiki/concepts/claude-tool-definition.md](wiki/concepts/claude-tool-definition.md) — comprehensive guide to defining effective tools for Claude including schema design and output control | concepts: claude-tool-definition, tool-design, json-schema, prompt-engineering | confidence: 0.95

@@ -20,6 +20,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -37,6 +39,10 @@
 
 
 ## Edges
+- claude-tool-definition → tool-design [EXTENDS]
+- claude-tool-definition → json-schema [REQUIRES]
+- claude-tool-definition → prompt-engineering [REQUIRES]
+- claude-tool-definition → claude-api [REQUIRES]
 - data-residency → claude-api [REQUIRES]
 - data-residency → compliance-frameworks [EXTENDS]
 - data-residency → cost-optimization [REQUIRES]
@@ -531,6 +537,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- tool-performance-optimization
+- tool-testing-strategies
+- schema-validation-patterns
 - data-sovereignty
 - geographic-compliance
 - inference-routing
