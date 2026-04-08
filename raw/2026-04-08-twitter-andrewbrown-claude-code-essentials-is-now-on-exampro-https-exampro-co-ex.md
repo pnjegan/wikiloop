@@ -8,7 +8,8 @@ tags: [ai, coding, learning]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:55:10.207357+00:00
 ---
 
 # Claude Code Essentials is now on ExamPro.

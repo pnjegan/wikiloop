@@ -33,6 +33,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -63,6 +65,12 @@
 
 
 ## Edges
+- andrew-brown → exampro [EXTENDS]
+- andrew-brown → claude-code-essentials [EXTENDS]
+- andrew-brown → claude-certified-architect [EXTENDS]
+- claude-code-essentials → claude-certified-architect [ENABLES]
+- claude-code-essentials → ai-education [EXTENDS]
+- claude-certified-architect → ai-education [EXTENDS]
 - automatic-ai-skill-improvement → andrej-karpathy [CITES]
 - automatic-ai-skill-improvement → prompt-engineering [EXTENDS]
 - automatic-ai-skill-improvement → ai-education [EXTENDS]
@@ -617,6 +625,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- ai-education-monetization
+- certification-program-design
+- professional-ai-credentials
 - self-improving-systems
 - ai-failure-analysis
 - automated-prompt-optimization

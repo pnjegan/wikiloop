@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/automatic-ai-skill-improvement.md](wiki/concepts/automatic-ai-skill-improvement.md) — Andrej Karpathy's method for automatically improving AI skills and reducing prompt failure rates | concepts: automatic-ai-skill-improvement | confidence: 0.85
+- [wiki/people/andrew-brown.md](wiki/people/andrew-brown.md) — ExamPro founder creating Claude Code education and certification programs | concepts: andrew-brown, exampro, claude-code-essentials, claude-certified-architect | confidence: 0.88
