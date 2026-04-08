@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/extended-thinking.md](wiki/concepts/extended-thinking.md) — Enhanced reasoning capabilities with internal thought processes before final answers | concepts: extended-thinking, adaptive-thinking, thinking-blocks, interleaved-thinking, tool-use, prompt-caching, context-management, token-budgeting | confidence: 0.95
+- [wiki/concepts/kafka-streams.md](wiki/concepts/kafka-streams.md) — Client library for stream processing that embeds in applications without requiring separate clusters | concepts: kafka-streams, stream-processing, microservices, event-driven-architecture | confidence: 0.95

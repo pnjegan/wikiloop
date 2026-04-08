@@ -25,6 +25,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -47,6 +49,9 @@
 
 
 ## Edges
+- kafka-streams → stream-processing [EXTENDS]
+- kafka-streams → microservices [ENABLES]
+- kafka-streams → event-driven-architecture [REQUIRES]
 - extended-thinking → adaptive-thinking [EXTENDS]
 - extended-thinking → thinking-blocks [REQUIRES]
 - extended-thinking → interleaved-thinking [ENABLES]
@@ -571,6 +576,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- apache-kafka
+- exactly-once-semantics
+- stateful-stream-processing
 - thinking-block-preservation
 - signature-encryption
 - thinking-streaming
