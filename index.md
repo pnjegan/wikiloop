@@ -30,6 +30,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -57,6 +59,9 @@
 
 
 ## Edges
+- negative-prompting → prompt-engineering [EXTENDS]
+- negative-prompting → constitutional-ai [CONTRASTS]
+- negative-prompting → claude-prompting-best-practices [EXTENDS]
 - claude-architect-certification → prompt-engineering [REQUIRES]
 - claude-architect-certification → claude-api [REQUIRES]
 - claude-architect-certification → tool-use [REQUIRES]
@@ -600,6 +605,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- prompt-quality-metrics
+- negative-instruction-design
 - anthropic-certification-program
 - professional-ai-credentials
 - ai-hiring-patterns
