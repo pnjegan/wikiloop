@@ -5,8 +5,14 @@
 
 ## Entries
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 ## Edges
+- wikiloop → autonomous-systems [EXTENDS]
+- score-optimization → cost-optimization [ENABLES]
+- bm25-search → search-architecture [EXTENDS]
+- autonomous-scheduling → autonomous-systems [REQUIRES]
 - claude-microsoft-foundry → claude-api [EXTENDS]
 - claude-microsoft-foundry → azure-authentication [REQUIRES]
 - claude-microsoft-foundry → enterprise-deployment-patterns [EXTENDS]
@@ -408,6 +414,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- weekend-autonomous-operation
+- cached-gap-scoring
+- llms-txt-crawler
+- loop-crash-recovery
 - azure-ai-foundry
 - claude-deployment-patterns
 - azure-authentication
