@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-ai-education.md](wiki/concepts/claude-ai-education.md) — Claude as educational tool replacing coding bootcamps with senior-level AI development instruction | concepts: claude-ai-education, ai-education, coding-bootcamp-alternative, personalized-learning | confidence: 0.89
+- [wiki/concepts/automatic-ai-skill-improvement.md](wiki/concepts/automatic-ai-skill-improvement.md) — Andrej Karpathy's method for automatically improving AI skills and reducing prompt failure rates | concepts: automatic-ai-skill-improvement | confidence: 0.85

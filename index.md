@@ -32,6 +32,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -61,6 +63,10 @@
 
 
 ## Edges
+- automatic-ai-skill-improvement → andrej-karpathy [CITES]
+- automatic-ai-skill-improvement → prompt-engineering [EXTENDS]
+- automatic-ai-skill-improvement → ai-education [EXTENDS]
+- automatic-ai-skill-improvement → evaluation-driven-development [REQUIRES]
 - claude-ai-education → ai-education [EXTENDS]
 - claude-ai-education → claude-api [REQUIRES]
 - claude-ai-education → prompt-engineering [REQUIRES]
@@ -611,6 +617,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- self-improving-systems
+- ai-failure-analysis
+- automated-prompt-optimization
 - educational-ai-systems
 - learning-acceleration
 - skill-assessment

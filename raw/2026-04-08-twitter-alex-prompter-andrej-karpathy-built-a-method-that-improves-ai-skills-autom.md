@@ -8,7 +8,8 @@ tags: [ai]
 signal_score: 4
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:54:50.550471+00:00
 ---
 
 # Andrej Karpathy built a method that improves AI skills automatically.
