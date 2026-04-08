@@ -38,6 +38,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -73,6 +75,8 @@
 
 
 ## Edges
+- saas-exits → acquisition-process [REQUIRES]
+- founder-knowledge-transfer → saas-exits [ENABLES]
 - ai-job-displacement → enterprise-ai-adoption [REQUIRES]
 - workforce-transformation → ai-job-displacement [EXTENDS]
 - indian-employment-market → enterprise-ai-adoption [ENABLES]
@@ -645,6 +649,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- buyer-evaluation-criteria
+- mid-market-saas-valuations
 - reskilling-initiatives
 - human-ai-collaboration-patterns
 - emerging-market-ai-adoption
