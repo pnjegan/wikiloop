@@ -8,7 +8,8 @@ tags: [ai, coding]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:55:45.651704+00:00
 ---
 
 # A full GPT in 180 lines with zero dependencies.  

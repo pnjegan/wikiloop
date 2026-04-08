@@ -35,6 +35,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -67,6 +69,10 @@
 
 
 ## Edges
+- minimal-gpt-implementation → transformer-architecture [EXTENDS]
+- minimal-gpt-implementation → code-minimalism [EXTENDS]
+- minimal-gpt-implementation → educational-ai-implementations [EXTENDS]
+- minimal-gpt-implementation → claude-code [ENABLES]
 - andrew-brown → skill-authoring [EXTENDS]
 - skill-authoring → agent-skills [REQUIRES]
 - andrew-brown → exampro [EXTENDS]
@@ -629,6 +635,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- dependency-free-ai
+- architectural-distillation
+- anishmoonka
 - documentation-quality
 - sub-agent-orchestration
 - claude-code-camp

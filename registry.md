@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/people/andrew-brown-documentation-advocacy.md](wiki/people/andrew-brown-documentation-advocacy.md) — Andrew Brown advocates for better documentation as critical to AI agent effectiveness, promoting Claude Code Camp to solve development workflow friction | concepts: andrew-brown, claude-code-essentials, agent-skills, skill-authoring | confidence: 0.85
+- [wiki/papers/minimal-gpt-implementation.md](wiki/papers/minimal-gpt-implementation.md) — 180-line GPT implementation with zero dependencies yielding 7 actionable coding rules | concepts: minimal-gpt-implementation, transformer-architecture, code-minimalism, educational-ai-implementations | confidence: 0.88
