@@ -14,6 +14,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -25,6 +27,12 @@
 
 
 ## Edges
+- server-side-compaction → context-management [EXTENDS]
+- server-side-compaction → token-budgeting [REQUIRES]
+- server-side-compaction → prompt-caching [ENABLES]
+- server-side-compaction → claude-opus [REQUIRES]
+- server-side-compaction → claude-sonnet [REQUIRES]
+- server-side-compaction → cost-optimization [ENABLES]
 - code-execution-tool → tool-design [EXTENDS]
 - code-execution-tool → web-search-tool [EXTENDS]
 - code-execution-tool → web-fetch-tool [EXTENDS]
@@ -481,6 +489,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- context-degradation-patterns
+- summarization-quality-metrics
+- compaction-testing-strategies
 - container-orchestration
 - execution-monitoring
 - resource-scaling
