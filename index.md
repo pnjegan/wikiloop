@@ -19,6 +19,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -35,6 +37,10 @@
 
 
 ## Edges
+- data-residency → claude-api [REQUIRES]
+- data-residency → compliance-frameworks [EXTENDS]
+- data-residency → cost-optimization [REQUIRES]
+- data-residency → zero-data-retention [EXTENDS]
 - claude-agent-sdk-custom-tools → tool-design [EXTENDS]
 - claude-agent-sdk-custom-tools → model-context-protocol [REQUIRES]
 - claude-agent-sdk-custom-tools → claude-agent-sdk [EXTENDS]
@@ -525,6 +531,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- data-sovereignty
+- geographic-compliance
+- inference-routing
+- workspace-governance
 - tool-performance-optimization
 - custom-tool-testing-strategies
 - mcp-server-scaling-patterns

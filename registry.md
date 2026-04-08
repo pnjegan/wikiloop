@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-agent-sdk-custom-tools.md](wiki/concepts/claude-agent-sdk-custom-tools.md) — Custom tools extend Claude through in-process MCP servers with schema validation and async execution | concepts: claude-agent-sdk-custom-tools, tool-design, model-context-protocol, claude-agent-sdk, json-schema | confidence: 0.95
+- [wiki/concepts/data-residency.md](wiki/concepts/data-residency.md) — Geographic controls for where Claude API data is processed and stored | concepts: data-residency, compliance-frameworks, claude-api, cost-optimization, zero-data-retention | confidence: 0.95
