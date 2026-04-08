@@ -17,6 +17,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -31,6 +33,12 @@
 
 
 ## Edges
+- cost-tracking → claude-agent-sdk [REQUIRES]
+- cost-tracking → token-budgeting [EXTENDS]
+- cost-tracking → prompt-caching [REQUIRES]
+- parallel-tool-deduplication → tool-use [REQUIRES]
+- cache-token-accounting → prompt-caching [EXTENDS]
+- usage-reporting → cost-optimization [ENABLES]
 - context-editing → context-management [EXTENDS]
 - context-editing → server-side-compaction [CONTRASTS]
 - context-editing → prompt-caching [REQUIRES]
@@ -511,6 +519,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- session-level-cost-aggregation
+- cost-alerting-patterns
+- budget-enforcement-mechanisms
 - context-degradation-analysis
 - memory-persistence-patterns
 - cache-invalidation-strategies

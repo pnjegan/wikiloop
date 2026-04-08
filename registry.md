@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/context-editing.md](wiki/concepts/context-editing.md) — Fine-grained runtime control over conversation history through automated tool result and thinking block clearing strategies | concepts: context-editing, tool-result-clearing, thinking-block-clearing, server-side-compaction, prompt-caching, memory-tool, context-management | confidence: 0.95
+- [wiki/concepts/cost-tracking.md](wiki/concepts/cost-tracking.md) — Token usage monitoring and cost calculation across queries, steps, and sessions in Claude Agent SDK | concepts: cost-tracking, token-usage, parallel-tool-deduplication, cache-token-accounting, usage-reporting | confidence: 0.95
