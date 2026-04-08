@@ -8,7 +8,8 @@ tags: [ai, coding, design]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:53:39.202157+00:00
 ---
 
 # Look at job postings from OpenAI, Anthropic, and Google DeepMind. They want PMs 

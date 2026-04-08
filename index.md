@@ -28,6 +28,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -53,6 +55,10 @@
 
 
 ## Edges
+- ai-pm-evolution → evaluation-driven-development [REQUIRES]
+- ai-pm-evolution → technical-product-management [EXTENDS]
+- role-boundary-dissolution → ai-pm-evolution [REQUIRES]
+- technical-product-management → ai-safety [ENABLES]
 - andrej-karpathy → ai-education [EXTENDS]
 - andrej-karpathy → transformer-architecture [EXTENDS]
 - enterprise-ai-adoption → data-governance [REQUIRES]
@@ -587,6 +593,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- ai-hiring-patterns
+- organizational-design-ai
 - gpt-from-scratch-tutorial
 - pytorch-implementation
 - step-by-step-implementation

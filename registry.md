@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/people/andrej-karpathy.md](wiki/people/andrej-karpathy.md) — AI researcher and educator known for making transformer architecture accessible through step-by-step tutorials | concepts: andrej-karpathy, ai-education, transformer-architecture | confidence: 0.85
+- [wiki/syntheses/ai-pm-evolution.md](wiki/syntheses/ai-pm-evolution.md) — analysis of evolving AI product manager requirements at leading companies | concepts: ai-pm-evolution, technical-product-management, evaluation-driven-development, role-boundary-dissolution | confidence: 0.88
