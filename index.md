@@ -26,6 +26,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -49,6 +51,11 @@
 
 
 ## Edges
+- enterprise-ai-adoption → data-governance [REQUIRES]
+- enterprise-ai-adoption → model-operations [REQUIRES]
+- enterprise-ai-adoption → trust-frameworks [REQUIRES]
+- model-operations → production-ai-systems [EXTENDS]
+- trust-frameworks → ai-safety [EXTENDS]
 - kafka-streams → stream-processing [EXTENDS]
 - kafka-streams → microservices [ENABLES]
 - kafka-streams → event-driven-architecture [REQUIRES]
@@ -576,6 +583,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- enterprise-deployment-patterns
+- ai-governance
 - apache-kafka
 - exactly-once-semantics
 - stateful-stream-processing

@@ -8,7 +8,8 @@ tags: [ai, business]
 signal_score: 7
 key_insight: "Enterprise AI adoption requires data governance, model ops, and trust frameworks"
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:53:04.393173+00:00
 ---
 
 # AI Enterprise Future
