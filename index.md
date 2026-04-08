@@ -37,6 +37,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -71,6 +73,9 @@
 
 
 ## Edges
+- ai-job-displacement → enterprise-ai-adoption [REQUIRES]
+- workforce-transformation → ai-job-displacement [EXTENDS]
+- indian-employment-market → enterprise-ai-adoption [ENABLES]
 - boris-cherny → claude-code [EXTENDS]
 - boris-cherny → ai-assisted-programming [EXTENDS]
 - boris-cherny → future-of-software-development [EXTENDS]
@@ -640,6 +645,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- reskilling-initiatives
+- human-ai-collaboration-patterns
+- emerging-market-ai-adoption
 - lenny-podcast-interview
 - coding-solved-thesis
 - dependency-free-ai

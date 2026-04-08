@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/people/boris-cherny.md](wiki/people/boris-cherny.md) — Boris Cherny, Head of Claude Code at Anthropic, leading AI-assisted programming development | concepts: boris-cherny, claude-code, ai-assisted-programming, future-of-software-development | confidence: 0.75
+- [wiki/syntheses/ai-job-displacement-india.md](wiki/syntheses/ai-job-displacement-india.md) — Analysis of AI job displacement trends in India based on actual company layoff data from TCS, Wipro, and Zomato | concepts: ai-job-displacement, workforce-transformation, indian-employment-market | confidence: 0.88

@@ -8,7 +8,8 @@ tags: [ai]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:56:22.968801+00:00
 ---
 
 # I asked one of the most capable AI models I know:
