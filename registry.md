@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/syntheses/ai-pm-evolution.md](wiki/syntheses/ai-pm-evolution.md) — analysis of evolving AI product manager requirements at leading companies | concepts: ai-pm-evolution, technical-product-management, evaluation-driven-development, role-boundary-dissolution | confidence: 0.88
+- [wiki/concepts/claude-architect-certification.md](wiki/concepts/claude-architect-certification.md) — Professional certification program by Anthropic for Claude AI system expertise validation | concepts: claude-architect-certification | confidence: 0.85

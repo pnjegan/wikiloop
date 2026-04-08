@@ -29,6 +29,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -55,6 +57,11 @@
 
 
 ## Edges
+- claude-architect-certification → prompt-engineering [REQUIRES]
+- claude-architect-certification → claude-api [REQUIRES]
+- claude-architect-certification → tool-use [REQUIRES]
+- claude-architect-certification → ai-safety [REQUIRES]
+- claude-architect-certification → agentic-workflows [REQUIRES]
 - ai-pm-evolution → evaluation-driven-development [REQUIRES]
 - ai-pm-evolution → technical-product-management [EXTENDS]
 - role-boundary-dissolution → ai-pm-evolution [REQUIRES]
@@ -593,6 +600,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- anthropic-certification-program
+- professional-ai-credentials
 - ai-hiring-patterns
 - organizational-design-ai
 - gpt-from-scratch-tutorial

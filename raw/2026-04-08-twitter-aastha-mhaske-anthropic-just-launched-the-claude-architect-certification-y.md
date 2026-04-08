@@ -8,7 +8,8 @@ tags: [ai, learning, news]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:53:57.498894+00:00
 ---
 
 # Anthropic just launched the Claude Architect Certification!
