@@ -121,6 +121,23 @@ def compile(raw_doc_path: Path) -> CompileResult:
     index_path = WIKILOOP_ROOT / 'index.md'
     index_content = index_path.read_text(encoding='utf-8') if index_path.exists() else ''
 
+    # Truncate raw content to cap input cost (huge docs like SDK refs)
+    MAX_RAW_WORDS = 9000
+    raw_words = raw_content.split()
+    if len(raw_words) > MAX_RAW_WORDS:
+        raw_content = ' '.join(raw_words[:MAX_RAW_WORDS])
+        raw_content += '\n\n[Document truncated at 9000 words]'
+        _logger.info('truncated raw | %s | %dw→%dw',
+                     raw_doc_path.name, len(raw_words), MAX_RAW_WORDS)
+
+    # Truncate index to avoid paying more for routing context than content
+    # At 1500 words we still get ~50 article summaries for routing
+    MAX_INDEX_WORDS = 1500
+    index_words = index_content.split()
+    if len(index_words) > MAX_INDEX_WORDS:
+        index_content = ' '.join(index_words[:MAX_INDEX_WORDS])
+        index_content += '\n[Index truncated]'
+
     # Build the user prompt
     user_prompt = (
         f"## Current Index\n{index_content}\n\n"
