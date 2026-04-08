@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-tool-definition.md](wiki/concepts/claude-tool-definition.md) — comprehensive guide to defining effective tools for Claude including schema design and output control | concepts: claude-tool-definition, tool-design, json-schema, prompt-engineering | confidence: 0.95
+- [wiki/concepts/effort-parameter.md](wiki/concepts/effort-parameter.md) — Control mechanism in Claude that trades response thoroughness for token efficiency | concepts: effort-parameter, cost-optimization, token-budgeting, claude-opus-4-6, claude-sonnet-4-6, adaptive-thinking, tool-use | confidence: 0.95

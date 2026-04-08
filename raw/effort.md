@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/build-with-claude/effort.md
 ingested_at: 2026-04-05T11:01:04.745653+00:00
 file_type: url
 word_count: 1461
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T04:04:05.771940+00:00
 ---
 
 # [no-title]

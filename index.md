@@ -21,6 +21,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -39,6 +41,12 @@
 
 
 ## Edges
+- effort-parameter → cost-optimization [ENABLES]
+- effort-parameter → token-budgeting [EXTENDS]
+- effort-parameter → claude-opus-4-6 [REQUIRES]
+- effort-parameter → claude-sonnet-4-6 [REQUIRES]
+- effort-parameter → adaptive-thinking [REQUIRES]
+- effort-parameter → tool-use [EXTENDS]
 - claude-tool-definition → tool-design [EXTENDS]
 - claude-tool-definition → json-schema [REQUIRES]
 - claude-tool-definition → prompt-engineering [REQUIRES]
@@ -537,6 +545,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- effort-performance-benchmarking
+- dynamic-effort-adjustment
+- effort-cost-modeling
 - tool-performance-optimization
 - tool-testing-strategies
 - schema-validation-patterns
