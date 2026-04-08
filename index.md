@@ -18,6 +18,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -33,6 +35,10 @@
 
 
 ## Edges
+- claude-agent-sdk-custom-tools → tool-design [EXTENDS]
+- claude-agent-sdk-custom-tools → model-context-protocol [REQUIRES]
+- claude-agent-sdk-custom-tools → claude-agent-sdk [EXTENDS]
+- claude-agent-sdk-custom-tools → json-schema [REQUIRES]
 - cost-tracking → claude-agent-sdk [REQUIRES]
 - cost-tracking → token-budgeting [EXTENDS]
 - cost-tracking → prompt-caching [REQUIRES]
@@ -519,6 +525,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- tool-performance-optimization
+- custom-tool-testing-strategies
+- mcp-server-scaling-patterns
 - session-level-cost-aggregation
 - cost-alerting-patterns
 - budget-enforcement-mechanisms
