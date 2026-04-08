@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/build-with-claude/extended-thinking.
 ingested_at: 2026-04-05T11:01:06.401913+00:00
 file_type: url
 word_count: 13199
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T04:05:57.387957+00:00
 ---
 
 # [no-title]

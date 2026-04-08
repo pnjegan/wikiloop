@@ -24,6 +24,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -45,6 +47,14 @@
 
 
 ## Edges
+- extended-thinking → adaptive-thinking [EXTENDS]
+- extended-thinking → thinking-blocks [REQUIRES]
+- extended-thinking → interleaved-thinking [ENABLES]
+- extended-thinking → tool-use [EXTENDS]
+- extended-thinking → prompt-caching [REQUIRES]
+- extended-thinking → context-management [REQUIRES]
+- extended-thinking → token-budgeting [REQUIRES]
+- interleaved-thinking → tool-use [REQUIRES]
 - enterprise-agent-skills-governance → agent-skills [EXTENDS]
 - enterprise-agent-skills-governance → enterprise-security-policies [REQUIRES]
 - enterprise-agent-skills-governance → evaluation-driven-development [EXTENDS]
@@ -561,6 +571,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- thinking-block-preservation
+- signature-encryption
+- thinking-streaming
+- budget-optimization-strategies
 - enterprise-skills-api-management
 - skills-performance-monitoring
 - cross-surface-skills-synchronization
