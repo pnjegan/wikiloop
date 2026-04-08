@@ -1,8 +1,8 @@
 {
-  "coverage": 0.531,
+  "coverage": 0.6,
   "consistency": 0.9474,
-  "gap": 0.8875,
-  "total": 0.7659,
+  "gap": 0.9042,
+  "total": 0.7976,
   "details": {
     "raw_files": 145,
     "canonical_concepts": 19,
@@ -15,7 +15,7 @@
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.8,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -60,7 +60,7 @@
       },
       {
         "query": "What is Constitutional AI and how does it shape Claude values?",
-        "confidence": 0.8,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -70,5 +70,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-08T02:07:47.223966+00:00"
+  "scored_at": "2026-04-08T04:06:05.820671+00:00"
 }

@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-u
 ingested_at: 2026-04-05T11:00:40.550654+00:00
 file_type: url
 word_count: 4719
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T04:00:45.190535+00:00
 ---
 
 # [no-title]

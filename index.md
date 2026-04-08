@@ -15,6 +15,26 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -27,6 +47,68 @@
 
 
 ## Edges
+- extended-thinking → adaptive-thinking [EXTENDS]
+- extended-thinking → thinking-blocks [REQUIRES]
+- extended-thinking → interleaved-thinking [ENABLES]
+- extended-thinking → tool-use [EXTENDS]
+- extended-thinking → prompt-caching [REQUIRES]
+- extended-thinking → context-management [REQUIRES]
+- extended-thinking → token-budgeting [REQUIRES]
+- interleaved-thinking → tool-use [REQUIRES]
+- enterprise-agent-skills-governance → agent-skills [EXTENDS]
+- enterprise-agent-skills-governance → enterprise-security-policies [REQUIRES]
+- enterprise-agent-skills-governance → evaluation-driven-development [EXTENDS]
+- agent-skills-security-review → security-protocols [EXTENDS]
+- agent-skills-security-review → code-execution-tool [REQUIRES]
+- skills-lifecycle-management → version-control [REQUIRES]
+- role-based-skill-organization → workspace-administration [EXTENDS]
+- embeddings → rag [ENABLES]
+- embeddings → semantic-search [ENABLES]
+- voyage-ai → embeddings [EXTENDS]
+- quantization → embeddings [EXTENDS]
+- matryoshka-embeddings → embeddings [EXTENDS]
+- effort-parameter → cost-optimization [ENABLES]
+- effort-parameter → token-budgeting [EXTENDS]
+- effort-parameter → claude-opus-4-6 [REQUIRES]
+- effort-parameter → claude-sonnet-4-6 [REQUIRES]
+- effort-parameter → adaptive-thinking [REQUIRES]
+- effort-parameter → tool-use [EXTENDS]
+- claude-tool-definition → tool-design [EXTENDS]
+- claude-tool-definition → json-schema [REQUIRES]
+- claude-tool-definition → prompt-engineering [REQUIRES]
+- claude-tool-definition → claude-api [REQUIRES]
+- data-residency → claude-api [REQUIRES]
+- data-residency → compliance-frameworks [EXTENDS]
+- data-residency → cost-optimization [REQUIRES]
+- data-residency → zero-data-retention [EXTENDS]
+- claude-agent-sdk-custom-tools → tool-design [EXTENDS]
+- claude-agent-sdk-custom-tools → model-context-protocol [REQUIRES]
+- claude-agent-sdk-custom-tools → claude-agent-sdk [EXTENDS]
+- claude-agent-sdk-custom-tools → json-schema [REQUIRES]
+- cost-tracking → claude-agent-sdk [REQUIRES]
+- cost-tracking → token-budgeting [EXTENDS]
+- cost-tracking → prompt-caching [REQUIRES]
+- parallel-tool-deduplication → tool-use [REQUIRES]
+- cache-token-accounting → prompt-caching [EXTENDS]
+- usage-reporting → cost-optimization [ENABLES]
+- context-editing → context-management [EXTENDS]
+- context-editing → server-side-compaction [CONTRASTS]
+- context-editing → prompt-caching [REQUIRES]
+- context-editing → memory-tool [ENABLES]
+- tool-result-clearing → context-editing [REQUIRES]
+- thinking-block-clearing → context-editing [REQUIRES]
+- thinking-block-clearing → extended-thinking [REQUIRES]
+- context-editing → token-counting [ENABLES]
+- computer-use-tool → tool-design [EXTENDS]
+- computer-use-tool → claude-api [REQUIRES]
+- computer-use-tool → agentic-loop [REQUIRES]
+- computer-use-tool → autonomous-systems [EXTENDS]
+- autonomous-desktop-interaction → computer-use-tool [REQUIRES]
+- screenshot-analysis → computer-vision [EXTENDS]
+- mouse-keyboard-control → desktop-automation [ENABLES]
+- sandboxed-computing → security-protocols [REQUIRES]
+- prompt-injection-protection → ai-safety [EXTENDS]
+- coordinate-scaling → computer-vision [REQUIRES]
 - server-side-compaction → context-management [EXTENDS]
 - server-side-compaction → token-budgeting [REQUIRES]
 - server-side-compaction → prompt-caching [ENABLES]
@@ -489,6 +571,43 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- thinking-block-preservation
+- signature-encryption
+- thinking-streaming
+- budget-optimization-strategies
+- enterprise-skills-api-management
+- skills-performance-monitoring
+- cross-surface-skills-synchronization
+- skills-usage-analytics
+- embedding-evaluation-metrics
+- vector-database-optimization
+- embedding-fine-tuning
+- effort-performance-benchmarking
+- dynamic-effort-adjustment
+- effort-cost-modeling
+- tool-performance-optimization
+- tool-testing-strategies
+- schema-validation-patterns
+- data-sovereignty
+- geographic-compliance
+- inference-routing
+- workspace-governance
+- tool-performance-optimization
+- custom-tool-testing-strategies
+- mcp-server-scaling-patterns
+- session-level-cost-aggregation
+- cost-alerting-patterns
+- budget-enforcement-mechanisms
+- context-degradation-analysis
+- memory-persistence-patterns
+- cache-invalidation-strategies
+- computer-vision
+- desktop-virtualization
+- xvfb-configuration
+- docker-environments
+- webarena-benchmarking
+- ui-element-recognition
+- accessibility-automation
 - context-degradation-patterns
 - summarization-quality-metrics
 - compaction-testing-strategies

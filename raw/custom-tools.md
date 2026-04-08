@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/agent-sdk/custom-tools.md
 ingested_at: 2026-04-05T11:00:15.026680+00:00
 file_type: url
 word_count: 3826
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T04:02:37.095954+00:00
 ---
 
 # [no-title]

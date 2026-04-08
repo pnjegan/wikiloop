@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/build-with-claude/data-residency.md
 ingested_at: 2026-04-05T11:01:04.004597+00:00
 file_type: url
 word_count: 1030
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T04:03:05.202183+00:00
 ---
 
 # [no-title]

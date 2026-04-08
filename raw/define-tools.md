@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-too
 ingested_at: 2026-04-05T11:00:41.308277+00:00
 file_type: url
 word_count: 2567
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T04:03:32.383082+00:00
 ---
 
 # [no-title]

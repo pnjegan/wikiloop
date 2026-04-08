@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/server-side-compaction.md](wiki/concepts/server-side-compaction.md) — Claude's automatic context management through summarization when approaching token limits | concepts: server-side-compaction, context-management, token-budgeting, prompt-caching, claude-opus, claude-sonnet | confidence: 0.95
+- [wiki/concepts/extended-thinking.md](wiki/concepts/extended-thinking.md) — Enhanced reasoning capabilities with internal thought processes before final answers | concepts: extended-thinking, adaptive-thinking, thinking-blocks, interleaved-thinking, tool-use, prompt-caching, context-management, token-budgeting | confidence: 0.95
