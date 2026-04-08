@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/build-with-claude/embeddings.md
 ingested_at: 2026-04-05T11:01:05.538356+00:00
 file_type: url
 word_count: 2047
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T04:04:36.030773+00:00
 ---
 
 # [no-title]

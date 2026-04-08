@@ -22,6 +22,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -41,6 +43,11 @@
 
 
 ## Edges
+- embeddings → rag [ENABLES]
+- embeddings → semantic-search [ENABLES]
+- voyage-ai → embeddings [EXTENDS]
+- quantization → embeddings [EXTENDS]
+- matryoshka-embeddings → embeddings [EXTENDS]
 - effort-parameter → cost-optimization [ENABLES]
 - effort-parameter → token-budgeting [EXTENDS]
 - effort-parameter → claude-opus-4-6 [REQUIRES]
@@ -545,6 +552,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- embedding-evaluation-metrics
+- vector-database-optimization
+- embedding-fine-tuning
 - effort-performance-benchmarking
 - dynamic-effort-adjustment
 - effort-cost-modeling
