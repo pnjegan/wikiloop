@@ -8,7 +8,8 @@ tags: [ai, ideas]
 signal_score: 4
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:57:18.405890+00:00
 ---
 
 # anytime i finish a blog post, i feed it to an LLM asking it to produce 20-40 HN 

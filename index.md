@@ -40,6 +40,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -77,6 +79,9 @@
 
 
 ## Edges
+- synthetic-audience-feedback → prompt-engineering [REQUIRES]
+- synthetic-audience-feedback → ai-assisted-development [EXTENDS]
+- synthetic-audience-feedback → evaluation-driven-development [EXTENDS]
 - product-review-signal-extraction → consumer-sentiment [ENABLES]
 - product-review-signal-extraction → multilingual-content [REQUIRES]
 - product-review-signal-extraction → social-commerce [EXTENDS]
@@ -654,6 +659,12 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- content-optimization
+- ai-assisted-writing
+- social-media-strategy
+- beta-testing
+- content-performance-prediction
+- platform-specific-optimization
 - social-commerce-authenticity
 - cross-cultural-consumer-behavior
 - personal-care-product-marketing
