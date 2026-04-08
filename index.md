@@ -6,9 +6,16 @@
 ## Entries
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 ## Edges
+- anthropic-api-data-retention → zero-data-retention [EXTENDS]
+- anthropic-api-data-retention → hipaa-readiness [EXTENDS]
+- anthropic-api-data-retention → compliance-frameworks [REQUIRES]
+- hipaa-readiness → enterprise-security-policies [REQUIRES]
+- zero-data-retention → cost-optimization [ENABLES]
 - wikiloop → autonomous-systems [EXTENDS]
 - score-optimization → cost-optimization [ENABLES]
 - bm25-search → search-architecture [EXTENDS]
@@ -414,6 +421,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- business-associate-agreement
+- phi-handling-guidelines
+- retention-policy-automation
 - weekend-autonomous-operation
 - cached-gap-scoring
 - llms-txt-crawler
