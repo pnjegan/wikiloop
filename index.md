@@ -16,6 +16,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -29,6 +31,14 @@
 
 
 ## Edges
+- context-editing → context-management [EXTENDS]
+- context-editing → server-side-compaction [CONTRASTS]
+- context-editing → prompt-caching [REQUIRES]
+- context-editing → memory-tool [ENABLES]
+- tool-result-clearing → context-editing [REQUIRES]
+- thinking-block-clearing → context-editing [REQUIRES]
+- thinking-block-clearing → extended-thinking [REQUIRES]
+- context-editing → token-counting [ENABLES]
 - computer-use-tool → tool-design [EXTENDS]
 - computer-use-tool → claude-api [REQUIRES]
 - computer-use-tool → agentic-loop [REQUIRES]
@@ -501,6 +511,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- context-degradation-analysis
+- memory-persistence-patterns
+- cache-invalidation-strategies
 - computer-vision
 - desktop-virtualization
 - xvfb-configuration
