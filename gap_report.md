@@ -1,5 +1,5 @@
 # Gap Report
-Generated: 2026-04-08T02:00:19.033082+00:00
+Generated: 2026-04-08T02:07:47.224366+00:00
 ## Unanswered or Weak Queries
 All test queries are well-covered.
 
@@ -12,7 +12,7 @@ All test queries are well-covered.
 - ✓ 0.90 — What is the difference between subagents and orchestrators?
 - ✓ 0.90 — How do hooks work in Claude Code?
 - ✓ 0.90 — What is context management and why does it matter at scale?
-- ✓ 0.90 — What is CLAUDE.md and how does it control Claude Code behaviour?
+- ✓ 0.95 — What is CLAUDE.md and how does it control Claude Code behaviour?
 - ✓ 0.80 — How does chain of thought prompting improve Claude reasoning?
-- ✓ 0.90 — What is Constitutional AI and how does it shape Claude values?
-- ✓ 0.85 — What are slash commands in Claude Code and how do you create them?
+- ✓ 0.80 — What is Constitutional AI and how does it shape Claude values?
+- ✓ 0.90 — What are slash commands in Claude Code and how do you create them?
