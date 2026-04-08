@@ -8,7 +8,8 @@ tags: [ai, coding, tools]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:56:01.696667+00:00
 ---
 
 # Boris Cherny (Head of Claude Code, Anthropic) just dropped ~90 mins on Lenny's P

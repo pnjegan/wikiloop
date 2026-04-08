@@ -36,6 +36,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -69,6 +71,9 @@
 
 
 ## Edges
+- boris-cherny → claude-code [EXTENDS]
+- boris-cherny → ai-assisted-programming [EXTENDS]
+- boris-cherny → future-of-software-development [EXTENDS]
 - minimal-gpt-implementation → transformer-architecture [EXTENDS]
 - minimal-gpt-implementation → code-minimalism [EXTENDS]
 - minimal-gpt-implementation → educational-ai-implementations [EXTENDS]
@@ -635,6 +640,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- lenny-podcast-interview
+- coding-solved-thesis
 - dependency-free-ai
 - architectural-distillation
 - anishmoonka
