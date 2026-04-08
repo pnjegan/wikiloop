@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/synthetic-audience-feedback.md](wiki/concepts/synthetic-audience-feedback.md) — Using LLMs to generate simulated audience responses for content validation before publication | concepts: synthetic-audience-feedback | confidence: 0.88
+- [wiki/syntheses/effective-bottle-cleaning.md](wiki/syntheses/effective-bottle-cleaning.md) — Natural bottle cleaning method using rice, salt, and vinegar to remove soap residues | concepts: household-cleaning-hacks, natural-cleaning-methods, soap-residue-removal | confidence: 0.88

@@ -8,7 +8,8 @@ tags: [useful]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:57:38.834170+00:00
 ---
 
 # Think your bottle is clean? Think again. 

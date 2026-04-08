@@ -41,6 +41,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -79,6 +81,8 @@
 
 
 ## Edges
+- natural-cleaning-methods → household-cleaning-hacks [EXTENDS]
+- soap-residue-removal → natural-cleaning-methods [REQUIRES]
 - synthetic-audience-feedback → prompt-engineering [REQUIRES]
 - synthetic-audience-feedback → ai-assisted-development [EXTENDS]
 - synthetic-audience-feedback → evaluation-driven-development [EXTENDS]
@@ -659,6 +663,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- food-safety-practices
+- container-hygiene-standards
 - content-optimization
 - ai-assisted-writing
 - social-media-strategy
