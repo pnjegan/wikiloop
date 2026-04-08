@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-prompting-best-practices.md](wiki/concepts/claude-prompting-best-practices.md) — Comprehensive guide to prompt engineering techniques for Claude's latest models including clarity, examples, XML structuring, thinking, and agentic systems | concepts: claude-prompting-best-practices | confidence: 0.95
+- [wiki/tools/code-execution-tool.md](wiki/tools/code-execution-tool.md) — sandboxed code execution environment enabling data analysis, file manipulation, and dynamic web processing | concepts: code-execution-tool, sandboxed-execution, container-environment, file-processing, web-tool-integration, bash-execution, python-environment | confidence: 0.95

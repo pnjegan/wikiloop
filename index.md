@@ -13,6 +13,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -23,6 +25,14 @@
 
 
 ## Edges
+- code-execution-tool → tool-design [EXTENDS]
+- code-execution-tool → web-search-tool [EXTENDS]
+- code-execution-tool → web-fetch-tool [EXTENDS]
+- code-execution-tool → files-api [REQUIRES]
+- sandboxed-execution → security-protocols [EXTENDS]
+- container-environment → resource-limiting [REQUIRES]
+- code-execution-tool → cost-optimization [ENABLES]
+- code-execution-tool → agent-skills [ENABLES]
 - claude-prompting-best-practices → prompt-engineering [EXTENDS]
 - claude-prompting-best-practices → xml-tags [EXTENDS]
 - claude-prompting-best-practices → adaptive-thinking [EXTENDS]
@@ -471,6 +481,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- container-orchestration
+- execution-monitoring
+- resource-scaling
+- security-auditing
 - claude-opus-4-6
 - claude-sonnet-4-6
 - claude-haiku-4-5
