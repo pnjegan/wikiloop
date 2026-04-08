@@ -8,7 +8,8 @@ tags: [ai, coding]
 signal_score: 9
 key_insight: "Step-by-step GPT implementation in PyTorch"
 action: read_now
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:53:20.911906+00:00
 ---
 
 # GPT from Scratch

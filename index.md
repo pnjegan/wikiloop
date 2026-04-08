@@ -27,6 +27,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -51,6 +53,8 @@
 
 
 ## Edges
+- andrej-karpathy → ai-education [EXTENDS]
+- andrej-karpathy → transformer-architecture [EXTENDS]
 - enterprise-ai-adoption → data-governance [REQUIRES]
 - enterprise-ai-adoption → model-operations [REQUIRES]
 - enterprise-ai-adoption → trust-frameworks [REQUIRES]
@@ -583,6 +587,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- gpt-from-scratch-tutorial
+- pytorch-implementation
+- step-by-step-implementation
 - enterprise-deployment-patterns
 - ai-governance
 - apache-kafka
