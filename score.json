@@ -1,10 +1,10 @@
 {
-  "coverage": 0.6,
+  "coverage": 0.4909,
   "consistency": 0.9474,
-  "gap": 0.9042,
-  "total": 0.7976,
+  "gap": 0.8958,
+  "total": 0.7519,
   "details": {
-    "raw_files": 145,
+    "raw_files": 220,
     "canonical_concepts": 19,
     "test_queries": 12,
     "gap_details": [
@@ -15,7 +15,7 @@
       },
       {
         "query": "How do you design tools for Claude to use effectively?",
-        "confidence": 0.9,
+        "confidence": 0.85,
         "snippets_found": 5
       },
       {
@@ -50,7 +50,7 @@
       },
       {
         "query": "What is CLAUDE.md and how does it control Claude Code behaviour?",
-        "confidence": 0.95,
+        "confidence": 0.9,
         "snippets_found": 5
       },
       {
@@ -70,5 +70,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-08T04:06:05.820671+00:00"
+  "scored_at": "2026-04-08T10:58:50.565597+00:00"
 }

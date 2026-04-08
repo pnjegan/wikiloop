@@ -25,6 +25,46 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -47,6 +87,73 @@
 
 
 ## Edges
+- video-pitch-hiring → direct-outreach-hiring [EXTENDS]
+- video-pitch-hiring → modern-hiring-strategies [EXTENDS]
+- gut-health-supplements → probiotics [EXTENDS]
+- gut-health-supplements → prebiotics [EXTENDS]
+- gut-health-supplements → digestive-enzymes [EXTENDS]
+- gut-health-supplements → gut-barrier-support [EXTENDS]
+- bharuka-shraddha → ai-education [EXTENDS]
+- bharuka-shraddha → llm-introduction [CITES]
+- bharuka-shraddha → agentic-ai [CITES]
+- natural-cleaning-methods → household-cleaning-hacks [EXTENDS]
+- soap-residue-removal → natural-cleaning-methods [REQUIRES]
+- synthetic-audience-feedback → prompt-engineering [REQUIRES]
+- synthetic-audience-feedback → ai-assisted-development [EXTENDS]
+- synthetic-audience-feedback → evaluation-driven-development [EXTENDS]
+- product-review-signal-extraction → consumer-sentiment [ENABLES]
+- product-review-signal-extraction → multilingual-content [REQUIRES]
+- product-review-signal-extraction → social-commerce [EXTENDS]
+- saas-exits → acquisition-process [REQUIRES]
+- founder-knowledge-transfer → saas-exits [ENABLES]
+- ai-job-displacement → enterprise-ai-adoption [REQUIRES]
+- workforce-transformation → ai-job-displacement [EXTENDS]
+- indian-employment-market → enterprise-ai-adoption [ENABLES]
+- boris-cherny → claude-code [EXTENDS]
+- boris-cherny → ai-assisted-programming [EXTENDS]
+- boris-cherny → future-of-software-development [EXTENDS]
+- minimal-gpt-implementation → transformer-architecture [EXTENDS]
+- minimal-gpt-implementation → code-minimalism [EXTENDS]
+- minimal-gpt-implementation → educational-ai-implementations [EXTENDS]
+- minimal-gpt-implementation → claude-code [ENABLES]
+- andrew-brown → skill-authoring [EXTENDS]
+- skill-authoring → agent-skills [REQUIRES]
+- andrew-brown → exampro [EXTENDS]
+- andrew-brown → claude-code-essentials [EXTENDS]
+- andrew-brown → claude-certified-architect [EXTENDS]
+- claude-code-essentials → claude-certified-architect [ENABLES]
+- claude-code-essentials → ai-education [EXTENDS]
+- claude-certified-architect → ai-education [EXTENDS]
+- automatic-ai-skill-improvement → andrej-karpathy [CITES]
+- automatic-ai-skill-improvement → prompt-engineering [EXTENDS]
+- automatic-ai-skill-improvement → ai-education [EXTENDS]
+- automatic-ai-skill-improvement → evaluation-driven-development [REQUIRES]
+- claude-ai-education → ai-education [EXTENDS]
+- claude-ai-education → claude-api [REQUIRES]
+- claude-ai-education → prompt-engineering [REQUIRES]
+- claude-ai-education → cost-optimization [ENABLES]
+- negative-prompting → prompt-engineering [EXTENDS]
+- negative-prompting → constitutional-ai [CONTRASTS]
+- negative-prompting → claude-prompting-best-practices [EXTENDS]
+- claude-architect-certification → prompt-engineering [REQUIRES]
+- claude-architect-certification → claude-api [REQUIRES]
+- claude-architect-certification → tool-use [REQUIRES]
+- claude-architect-certification → ai-safety [REQUIRES]
+- claude-architect-certification → agentic-workflows [REQUIRES]
+- ai-pm-evolution → evaluation-driven-development [REQUIRES]
+- ai-pm-evolution → technical-product-management [EXTENDS]
+- role-boundary-dissolution → ai-pm-evolution [REQUIRES]
+- technical-product-management → ai-safety [ENABLES]
+- andrej-karpathy → ai-education [EXTENDS]
+- andrej-karpathy → transformer-architecture [EXTENDS]
+- enterprise-ai-adoption → data-governance [REQUIRES]
+- enterprise-ai-adoption → model-operations [REQUIRES]
+- enterprise-ai-adoption → trust-frameworks [REQUIRES]
+- model-operations → production-ai-systems [EXTENDS]
+- trust-frameworks → ai-safety [EXTENDS]
+- kafka-streams → stream-processing [EXTENDS]
+- kafka-streams → microservices [ENABLES]
+- kafka-streams → event-driven-architecture [REQUIRES]
 - extended-thinking → adaptive-thinking [EXTENDS]
 - extended-thinking → thinking-blocks [REQUIRES]
 - extended-thinking → interleaved-thinking [ENABLES]
@@ -571,6 +678,68 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- hiring-differentiation
+- job-market-competition
+- employer-branding
+- recruitment-technology
+- candidate-experience
+- microbiome-testing
+- functional-medicine-approach
+- supplement-interactions
+- bioavailability-optimization
+- elimination-diets
+- stress-management
+- sleep-optimization
+- educational-content-curation
+- social-media-ai-education
+- twitter-content-strategy
+- food-safety-practices
+- container-hygiene-standards
+- content-optimization
+- ai-assisted-writing
+- social-media-strategy
+- beta-testing
+- content-performance-prediction
+- platform-specific-optimization
+- social-commerce-authenticity
+- cross-cultural-consumer-behavior
+- personal-care-product-marketing
+- buyer-evaluation-criteria
+- mid-market-saas-valuations
+- reskilling-initiatives
+- human-ai-collaboration-patterns
+- emerging-market-ai-adoption
+- lenny-podcast-interview
+- coding-solved-thesis
+- dependency-free-ai
+- architectural-distillation
+- anishmoonka
+- documentation-quality
+- sub-agent-orchestration
+- claude-code-camp
+- ai-education-monetization
+- certification-program-design
+- professional-ai-credentials
+- self-improving-systems
+- ai-failure-analysis
+- automated-prompt-optimization
+- educational-ai-systems
+- learning-acceleration
+- skill-assessment
+- prompt-quality-metrics
+- negative-instruction-design
+- anthropic-certification-program
+- professional-ai-credentials
+- ai-hiring-patterns
+- organizational-design-ai
+- gpt-from-scratch-tutorial
+- pytorch-implementation
+- step-by-step-implementation
+- enterprise-deployment-patterns
+- ai-governance
+- apache-kafka
+- exactly-once-semantics
+- stateful-stream-processing
 - thinking-block-preservation
 - signature-encryption
 - thinking-streaming

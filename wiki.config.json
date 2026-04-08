@@ -1,11 +1,9 @@
 {
   "_comment": "WikiLoop domain configuration. Domain is config, not code.",
-
   "domain": "CCAF Exam Preparation",
-  "description": "Claude Certified Architect Foundations exam prep — all 5 domains",
+  "description": "Claude Certified Architect Foundations exam prep \u2014 all 5 domains",
   "llm_provider": "anthropic",
   "llm_model": "claude-sonnet-4-20250514",
-
   "canonical_concepts": [
     "agentic-loop",
     "tool-design",
@@ -27,21 +25,17 @@
     "slash-commands",
     "claude-code-memory"
   ],
-
   "scorer_weights": {
-    "coverage": 0.40,
+    "coverage": 0.4,
     "consistency": 0.35,
     "gap": 0.25
   },
-
   "curate_weights": {
-    "relevance": 0.40,
+    "relevance": 0.4,
     "novelty": 0.35,
     "quality": 0.25
   },
-
   "curate_threshold": 0.65,
-
   "test_queries": [
     "What is the agentic loop and how does it work in Claude?",
     "How do you design tools for Claude to use effectively?",
@@ -56,22 +50,19 @@
     "What is Constitutional AI and how does it shape Claude values?",
     "What are slash commands in Claude Code and how do you create them?"
   ],
-
   "schedules": {
     "loop_cron": "0 2 * * *",
     "heal_cron": "0 3 * * 0",
     "forget_cron": "0 4 * * 0"
   },
-
   "thresholds": {
     "archive_staleness": 0.75,
-    "review_staleness": 0.50,
+    "review_staleness": 0.5,
     "plateau_days": 7,
     "token_budget": 50000,
     "index_max_tokens": 4000,
-    "max_iterations": 10
+    "max_iterations": 20
   },
-
   "domain_routing": {
     "claude": "https://docs.anthropic.com/en/docs",
     "mcp": "https://docs.anthropic.com/en/docs/mcp",
@@ -80,21 +71,19 @@
     "kafka": "https://docs.confluent.io",
     "flink": "https://nightlies.apache.org/flink/flink-docs-stable"
   },
-
   "dry_run": false,
-
   "_build_order": [
-    "1. llm.py       — LLM interface (one function, swappable)",
-    "2. ingest.py    — file to markdown converter",
-    "3. compile.py   — LLM writes wiki article",
-    "4. index.py     — LLM maintains backlink graph",
-    "5. score.py     — locked independent judge",
-    "6. loop.py      — autoresearch orchestrator",
-    "7. cli.py       — shared tool layer",
-    "8. heal.py      — cross-reference healer",
-    "9. forget.py    — pruning engine",
-    "10. curate.py   — quality gate",
-    "11. output.py   — output renderer",
-    "12. question.py — research question generator"
+    "1. llm.py       \u2014 LLM interface (one function, swappable)",
+    "2. ingest.py    \u2014 file to markdown converter",
+    "3. compile.py   \u2014 LLM writes wiki article",
+    "4. index.py     \u2014 LLM maintains backlink graph",
+    "5. score.py     \u2014 locked independent judge",
+    "6. loop.py      \u2014 autoresearch orchestrator",
+    "7. cli.py       \u2014 shared tool layer",
+    "8. heal.py      \u2014 cross-reference healer",
+    "9. forget.py    \u2014 pruning engine",
+    "10. curate.py   \u2014 quality gate",
+    "11. output.py   \u2014 output renderer",
+    "12. question.py \u2014 research question generator"
   ]
 }
