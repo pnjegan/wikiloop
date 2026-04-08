@@ -11,6 +11,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -19,6 +21,12 @@
 
 
 ## Edges
+- claude-vertex-ai → claude-api [EXTENDS]
+- claude-vertex-ai → google-cloud-platform [REQUIRES]
+- claude-vertex-ai → global-vs-regional-endpoints [REQUIRES]
+- global-vs-regional-endpoints → cost-optimization [CONTRASTS]
+- claude-vertex-ai → enterprise-claude-deployment [EXTENDS]
+- claude-vertex-ai → compliance-frameworks [EXTENDS]
 - claude-amazon-bedrock → enterprise-claude-deployment [EXTENDS]
 - claude-amazon-bedrock → bedrock-authentication [REQUIRES]
 - claude-amazon-bedrock → global-vs-regional-endpoints [REQUIRES]
@@ -452,6 +460,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- vertex-ai-pricing-optimization
+- gcp-iam-claude-integration
+- vertex-ai-monitoring
 - bedrock-sdk-integration
 - aws-iam-claude-integration
 - bedrock-pricing-optimization

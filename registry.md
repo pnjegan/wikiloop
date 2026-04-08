@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-amazon-bedrock.md](wiki/concepts/claude-amazon-bedrock.md) — Claude models deployed through AWS Bedrock with enterprise authentication and regional data residency controls | concepts: claude-amazon-bedrock, enterprise-claude-deployment, bedrock-authentication, global-vs-regional-endpoints | confidence: 0.95
+- [wiki/concepts/claude-vertex-ai.md](wiki/concepts/claude-vertex-ai.md) — Claude deployment on Google Cloud's Vertex AI platform with global vs regional endpoint options | concepts: claude-vertex-ai, global-vs-regional-endpoints, google-cloud-platform, vertex-ai-deployment | confidence: 0.93
