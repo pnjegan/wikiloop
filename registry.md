@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/syntheses/effective-bottle-cleaning.md](wiki/syntheses/effective-bottle-cleaning.md) — Natural bottle cleaning method using rice, salt, and vinegar to remove soap residues | concepts: household-cleaning-hacks, natural-cleaning-methods, soap-residue-removal | confidence: 0.88
+- [wiki/people/bharuka-shraddha.md](wiki/people/bharuka-shraddha.md) — Twitter AI educator who curates structured learning resources and no-fluff educational content | concepts: ai-education, llm-introduction, agentic-ai | confidence: 0.88

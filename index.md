@@ -42,6 +42,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -81,6 +83,9 @@
 
 
 ## Edges
+- bharuka-shraddha → ai-education [EXTENDS]
+- bharuka-shraddha → llm-introduction [CITES]
+- bharuka-shraddha → agentic-ai [CITES]
 - natural-cleaning-methods → household-cleaning-hacks [EXTENDS]
 - soap-residue-removal → natural-cleaning-methods [REQUIRES]
 - synthetic-audience-feedback → prompt-engineering [REQUIRES]
@@ -663,6 +668,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- educational-content-curation
+- social-media-ai-education
+- twitter-content-strategy
 - food-safety-practices
 - container-hygiene-standards
 - content-optimization
