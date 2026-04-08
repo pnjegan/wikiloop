@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-p
 ingested_at: 2026-04-05T11:00:32.953729+00:00
 file_type: url
 word_count: 5678
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T02:02:18.949312+00:00
 ---
 
 # [no-title]

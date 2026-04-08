@@ -7,10 +7,18 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
 ## Edges
+- skill-authoring → claude-code [EXTENDS]
+- skill-authoring → prompt-engineering [REQUIRES]
+- skill-authoring → tool-design [EXTENDS]
+- progressive-disclosure → context-management [EXTENDS]
+- evaluation-driven-development → testing-validation [EXTENDS]
+- workflow-patterns → agentic-workflows [EXTENDS]
 - anthropic-api-data-retention → zero-data-retention [EXTENDS]
 - anthropic-api-data-retention → hipaa-readiness [EXTENDS]
 - anthropic-api-data-retention → compliance-frameworks [REQUIRES]
@@ -421,6 +429,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- skill-testing-frameworks
+- skill-version-management
+- cross-skill-dependencies
 - business-associate-agreement
 - phi-handling-guidelines
 - retention-policy-automation
