@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/embeddings.md](wiki/concepts/embeddings.md) — Text embeddings for semantic similarity using Voyage AI models | concepts: embeddings, voyage-ai, semantic-search, quantization, matryoshka-embeddings | confidence: 0.92
+- [wiki/concepts/enterprise-agent-skills-governance.md](wiki/concepts/enterprise-agent-skills-governance.md) — Framework for governing agent skills deployment in enterprise environments with security review, evaluation requirements, and lifecycle management | concepts: enterprise-agent-skills-governance, agent-skills-security-review, enterprise-evaluation-frameworks, skills-lifecycle-management, role-based-skill-organization | confidence: 0.95

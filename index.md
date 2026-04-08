@@ -23,6 +23,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -43,6 +45,13 @@
 
 
 ## Edges
+- enterprise-agent-skills-governance → agent-skills [EXTENDS]
+- enterprise-agent-skills-governance → enterprise-security-policies [REQUIRES]
+- enterprise-agent-skills-governance → evaluation-driven-development [EXTENDS]
+- agent-skills-security-review → security-protocols [EXTENDS]
+- agent-skills-security-review → code-execution-tool [REQUIRES]
+- skills-lifecycle-management → version-control [REQUIRES]
+- role-based-skill-organization → workspace-administration [EXTENDS]
 - embeddings → rag [ENABLES]
 - embeddings → semantic-search [ENABLES]
 - voyage-ai → embeddings [EXTENDS]
@@ -552,6 +561,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- enterprise-skills-api-management
+- skills-performance-monitoring
+- cross-surface-skills-synchronization
+- skills-usage-analytics
 - embedding-evaluation-metrics
 - vector-database-optimization
 - embedding-fine-tuning
