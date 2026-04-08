@@ -39,6 +39,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -75,6 +77,9 @@
 
 
 ## Edges
+- product-review-signal-extraction → consumer-sentiment [ENABLES]
+- product-review-signal-extraction → multilingual-content [REQUIRES]
+- product-review-signal-extraction → social-commerce [EXTENDS]
 - saas-exits → acquisition-process [REQUIRES]
 - founder-knowledge-transfer → saas-exits [ENABLES]
 - ai-job-displacement → enterprise-ai-adoption [REQUIRES]
@@ -649,6 +654,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- social-commerce-authenticity
+- cross-cultural-consumer-behavior
+- personal-care-product-marketing
 - buyer-evaluation-criteria
 - mid-market-saas-valuations
 - reskilling-initiatives

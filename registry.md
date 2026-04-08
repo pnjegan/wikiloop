@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/papers/reddit-saas-exit-goldmine.md](wiki/papers/reddit-saas-exit-goldmine.md) — Reddit thread analysis of $6M SaaS exit revealing buyer evaluation criteria from 30 conversations | concepts: saas-exits, acquisition-process, founder-knowledge-transfer | confidence: 0.85
+- [wiki/concepts/product-review-signal-extraction.md](wiki/concepts/product-review-signal-extraction.md) — Extracting consumer sentiment and product quality signals from social media reviews, handling multilingual content and authenticity assessment | concepts: product-review-signal-extraction, consumer-sentiment, multilingual-content, social-commerce | confidence: 0.85
