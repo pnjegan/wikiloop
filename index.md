@@ -10,6 +10,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -17,6 +19,13 @@
 
 
 ## Edges
+- claude-amazon-bedrock → enterprise-claude-deployment [EXTENDS]
+- claude-amazon-bedrock → bedrock-authentication [REQUIRES]
+- claude-amazon-bedrock → global-vs-regional-endpoints [REQUIRES]
+- claude-amazon-bedrock → cost-optimization [ENABLES]
+- claude-amazon-bedrock → compliance-frameworks [EXTENDS]
+- global-vs-regional-endpoints → cost-optimization [CONTRASTS]
+- bedrock-authentication → enterprise-security-policies [EXTENDS]
 - claude-code-analytics-api → administration-api [REQUIRES]
 - claude-code-analytics-api → claude-code [EXTENDS]
 - claude-code-analytics-api → productivity-metrics [ENABLES]
@@ -443,6 +452,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- bedrock-sdk-integration
+- aws-iam-claude-integration
+- bedrock-pricing-optimization
+- cris-compliance-patterns
 - executive-dashboards
 - developer-productivity-analysis
 - tool-acceptance-metrics

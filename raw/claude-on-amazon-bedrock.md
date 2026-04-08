@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-b
 ingested_at: 2026-04-05T11:01:00.913029+00:00
 file_type: url
 word_count: 2627
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T02:03:55.456352+00:00
 ---
 
 # [no-title]

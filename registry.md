@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-code-analytics-api.md](wiki/concepts/claude-code-analytics-api.md) — API for accessing Claude Code usage analytics and developer productivity metrics at organizational scale | concepts: claude-code-analytics-api, administration-api, claude-code, productivity-metrics, cost-optimization | confidence: 0.95
+- [wiki/concepts/claude-amazon-bedrock.md](wiki/concepts/claude-amazon-bedrock.md) — Claude models deployed through AWS Bedrock with enterprise authentication and regional data residency controls | concepts: claude-amazon-bedrock, enterprise-claude-deployment, bedrock-authentication, global-vs-regional-endpoints | confidence: 0.95
