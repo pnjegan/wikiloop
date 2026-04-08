@@ -44,6 +44,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -85,6 +87,8 @@
 
 
 ## Edges
+- video-pitch-hiring → direct-outreach-hiring [EXTENDS]
+- video-pitch-hiring → modern-hiring-strategies [EXTENDS]
 - gut-health-supplements → probiotics [EXTENDS]
 - gut-health-supplements → prebiotics [EXTENDS]
 - gut-health-supplements → digestive-enzymes [EXTENDS]
@@ -674,6 +678,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- hiring-differentiation
+- job-market-competition
+- employer-branding
+- recruitment-technology
+- candidate-experience
 - microbiome-testing
 - functional-medicine-approach
 - supplement-interactions

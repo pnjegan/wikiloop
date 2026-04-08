@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/gut-health-supplements.md](wiki/concepts/gut-health-supplements.md) — Strategic supplementation as complementary support for gut health alongside whole food nutrition | concepts: gut-health-supplements, probiotics, prebiotics, digestive-enzymes, gut-barrier-support | confidence: 0.95
+- [wiki/concepts/video-pitch-hiring.md](wiki/concepts/video-pitch-hiring.md) — Direct hiring strategy using personalized screen-recorded video pitches to bypass traditional application channels | concepts: video-pitch-hiring, direct-outreach-hiring, modern-hiring-strategies | confidence: 0.88

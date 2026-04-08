@@ -8,7 +8,8 @@ tags: [business]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:58:36.142972+00:00
 ---
 
 # If you want to get hired, open the screen recorder on your computer and create a
