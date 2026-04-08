@@ -8,7 +8,8 @@ tags: [ai, coding, info]
 signal_score: 4
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T10:55:26.367559+00:00
 ---
 
 # If you don't write good docs to power skills and sub agents then this is what yo

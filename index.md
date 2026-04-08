@@ -34,6 +34,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -65,6 +67,8 @@
 
 
 ## Edges
+- andrew-brown → skill-authoring [EXTENDS]
+- skill-authoring → agent-skills [REQUIRES]
 - andrew-brown → exampro [EXTENDS]
 - andrew-brown → claude-code-essentials [EXTENDS]
 - andrew-brown → claude-certified-architect [EXTENDS]
@@ -625,6 +629,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- documentation-quality
+- sub-agent-orchestration
+- claude-code-camp
 - ai-education-monetization
 - certification-program-design
 - professional-ai-credentials
