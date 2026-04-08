@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/build-with-claude/api-and-data-reten
 ingested_at: 2026-04-05T11:00:57.179304+00:00
 file_type: url
 word_count: 2508
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T02:01:22.046941+00:00
 ---
 
 # [no-title]

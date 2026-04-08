@@ -1,10 +1,10 @@
 {
-  "coverage": 0.4653,
+  "coverage": 0.531,
   "consistency": 0.9474,
   "gap": 0.8875,
-  "total": 0.7396,
+  "total": 0.7659,
   "details": {
-    "raw_files": 144,
+    "raw_files": 145,
     "canonical_concepts": 19,
     "test_queries": 12,
     "gap_details": [
@@ -25,7 +25,7 @@
       },
       {
         "query": "What are the five domains of the CCAF exam?",
-        "confidence": 0.9,
+        "confidence": 0.95,
         "snippets_found": 5
       },
       {
@@ -50,7 +50,7 @@
       },
       {
         "query": "What is CLAUDE.md and how does it control Claude Code behaviour?",
-        "confidence": 0.9,
+        "confidence": 0.95,
         "snippets_found": 5
       },
       {
@@ -60,7 +60,7 @@
       },
       {
         "query": "What is Constitutional AI and how does it shape Claude values?",
-        "confidence": 0.9,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
@@ -70,5 +70,5 @@
       }
     ]
   },
-  "scored_at": "2026-04-05T11:18:55.683524+00:00"
+  "scored_at": "2026-04-08T02:07:47.223966+00:00"
 }

@@ -5,8 +5,89 @@
 
 ## Entries
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
+
+
+
+
+
+
+
+
+
 
 ## Edges
+- server-side-compaction → context-management [EXTENDS]
+- server-side-compaction → token-budgeting [REQUIRES]
+- server-side-compaction → prompt-caching [ENABLES]
+- server-side-compaction → claude-opus [REQUIRES]
+- server-side-compaction → claude-sonnet [REQUIRES]
+- server-side-compaction → cost-optimization [ENABLES]
+- code-execution-tool → tool-design [EXTENDS]
+- code-execution-tool → web-search-tool [EXTENDS]
+- code-execution-tool → web-fetch-tool [EXTENDS]
+- code-execution-tool → files-api [REQUIRES]
+- sandboxed-execution → security-protocols [EXTENDS]
+- container-environment → resource-limiting [REQUIRES]
+- code-execution-tool → cost-optimization [ENABLES]
+- code-execution-tool → agent-skills [ENABLES]
+- claude-prompting-best-practices → prompt-engineering [EXTENDS]
+- claude-prompting-best-practices → xml-tags [EXTENDS]
+- claude-prompting-best-practices → adaptive-thinking [EXTENDS]
+- claude-prompting-best-practices → tool-use [EXTENDS]
+- claude-prompting-best-practices → agentic-workflows [EXTENDS]
+- claude-prompting-best-practices → context-management [EXTENDS]
+- claude-prompting-best-practices → subagent-orchestration [EXTENDS]
+- claude-prompting-best-practices → cost-optimization [EXTENDS]
+- claude-prompting-best-practices → claude-api [REQUIRES]
+- claude-vertex-ai → claude-api [EXTENDS]
+- claude-vertex-ai → google-cloud-platform [REQUIRES]
+- claude-vertex-ai → global-vs-regional-endpoints [REQUIRES]
+- global-vs-regional-endpoints → cost-optimization [CONTRASTS]
+- claude-vertex-ai → enterprise-claude-deployment [EXTENDS]
+- claude-vertex-ai → compliance-frameworks [EXTENDS]
+- claude-amazon-bedrock → enterprise-claude-deployment [EXTENDS]
+- claude-amazon-bedrock → bedrock-authentication [REQUIRES]
+- claude-amazon-bedrock → global-vs-regional-endpoints [REQUIRES]
+- claude-amazon-bedrock → cost-optimization [ENABLES]
+- claude-amazon-bedrock → compliance-frameworks [EXTENDS]
+- global-vs-regional-endpoints → cost-optimization [CONTRASTS]
+- bedrock-authentication → enterprise-security-policies [EXTENDS]
+- claude-code-analytics-api → administration-api [REQUIRES]
+- claude-code-analytics-api → claude-code [EXTENDS]
+- claude-code-analytics-api → productivity-metrics [ENABLES]
+- claude-code-analytics-api → cost-optimization [ENABLES]
+- citations → document-processing [REQUIRES]
+- citations → cost-optimization [ENABLES]
+- citations → prompt-caching [EXTENDS]
+- citations → zero-data-retention [EXTENDS]
+- citations → claude-api [REQUIRES]
+- citations → token-budgeting [EXTENDS]
+- skill-authoring → claude-code [EXTENDS]
+- skill-authoring → prompt-engineering [REQUIRES]
+- skill-authoring → tool-design [EXTENDS]
+- progressive-disclosure → context-management [EXTENDS]
+- evaluation-driven-development → testing-validation [EXTENDS]
+- workflow-patterns → agentic-workflows [EXTENDS]
+- anthropic-api-data-retention → zero-data-retention [EXTENDS]
+- anthropic-api-data-retention → hipaa-readiness [EXTENDS]
+- anthropic-api-data-retention → compliance-frameworks [REQUIRES]
+- hipaa-readiness → enterprise-security-policies [REQUIRES]
+- zero-data-retention → cost-optimization [ENABLES]
+- wikiloop → autonomous-systems [EXTENDS]
+- score-optimization → cost-optimization [ENABLES]
+- bm25-search → search-architecture [EXTENDS]
+- autonomous-scheduling → autonomous-systems [REQUIRES]
 - claude-microsoft-foundry → claude-api [EXTENDS]
 - claude-microsoft-foundry → azure-authentication [REQUIRES]
 - claude-microsoft-foundry → enterprise-deployment-patterns [EXTENDS]
@@ -408,6 +489,49 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- context-degradation-patterns
+- summarization-quality-metrics
+- compaction-testing-strategies
+- container-orchestration
+- execution-monitoring
+- resource-scaling
+- security-auditing
+- claude-opus-4-6
+- claude-sonnet-4-6
+- claude-haiku-4-5
+- frontend-design
+- structured-outputs
+- effort-parameter
+- prefilled-responses
+- latex-output-control
+- document-creation
+- vision-capabilities
+- migration-strategies
+- vertex-ai-pricing-optimization
+- gcp-iam-claude-integration
+- vertex-ai-monitoring
+- bedrock-sdk-integration
+- aws-iam-claude-integration
+- bedrock-pricing-optimization
+- cris-compliance-patterns
+- executive-dashboards
+- developer-productivity-analysis
+- tool-acceptance-metrics
+- organizational-claude-deployment
+- admin-api-key-management
+- structured-outputs-compatibility
+- image-citations
+- streaming-citation-handling
+- skill-testing-frameworks
+- skill-version-management
+- cross-skill-dependencies
+- business-associate-agreement
+- phi-handling-guidelines
+- retention-policy-automation
+- weekend-autonomous-operation
+- cached-gap-scoring
+- llms-txt-crawler
+- loop-crash-recovery
 - azure-ai-foundry
 - claude-deployment-patterns
 - azure-authentication

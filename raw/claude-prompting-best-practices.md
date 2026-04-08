@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering
 ingested_at: 2026-04-05T11:01:11.923334+00:00
 file_type: url
 word_count: 6325
-compiled: false
+compiled: true
+compiled_at: 2026-04-08T02:06:09.664193+00:00
 ---
 
 # [no-title]

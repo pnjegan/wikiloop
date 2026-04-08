@@ -1,181 +1,106 @@
 # Citations
 
-Claude's citations feature provides detailed source tracking when answering questions about documents, helping verify information sources in responses. Citations are supported by all active models except Haiku 3.
+Citations is a Claude API feature that enables automatic generation of detailed source references when Claude answers questions about documents, helping track and verify information sources in responses.
 
 ## Overview
 
-Citations offer significant advantages over prompt-based approaches:
-- **Cost savings**: `cited_text` doesn't count toward output tokens
-- **Better reliability**: Citations are parsed into structured formats with guaranteed valid document pointers
-- **Improved quality**: Evaluations show the feature is significantly more likely to cite the most relevant quotes compared to prompt-based approaches
+Citations provides structured, reliable source attribution for document-based queries. When enabled, Claude automatically identifies and references specific locations in source documents that support its claims, offering superior reliability compared to prompt-based citation approaches.
 
-## How Citations Work
+## Key Benefits
 
-### Document Integration
+### Cost Efficiency
+- `cited_text` fields do not count toward output tokens, reducing costs compared to prompt-based approaches that output direct quotes
+- When passed back in subsequent conversation turns, `cited_text` is also not counted toward input tokens
 
-1. **Include documents** in supported formats: PDFs, plain text, or custom content
-2. **Enable citations** by setting `citations.enabled=true` on documents (must be enabled on all or none)
-3. **Text-only support**: Only text citations are currently supported; image citations are not yet available
+### Reliability
+- Citations are parsed into structured response formats with guaranteed valid pointers to provided documents
+- Eliminates unreliable or hallucinated citations common in prompt-based approaches
 
-### Document Chunking
-
-Content is chunked to define citation granularity:
-- **PDFs**: Text extracted and chunked into sentences
-- **Plain text**: Content chunked into sentences
-- **Custom content**: Uses provided content blocks as-is without further chunking
-
-### Citation Formats
-
-Citations reference specific document locations:
-- **PDFs**: Page number ranges (1-indexed)
-- **Plain text**: Character index ranges (0-indexed)
-- **Custom content**: Content block index ranges (0-indexed)
-- **Document indices**: 0-indexed according to all documents in request
+### Quality
+- Evaluations show significantly higher likelihood of citing the most relevant quotes compared to purely prompt-based approaches
+- Automatic chunking ensures appropriate citation granularity
 
 ## Document Types
 
 ### Plain Text Documents
-
-Automatically chunked into sentences. Can be provided inline or by `file_id`:
-
-```python
-{
-  "type": "document",
-  "source": {
-    "type": "text",
-    "media_type": "text/plain",
-    "data": "Plain text content..."
-  },
-  "citations": {"enabled": True}
-}
-```
-
-Citations use character locations:
-
-```python
-{
-  "type": "char_location",
-  "cited_text": "The exact text being cited",
-  "document_index": 0,
-  "start_char_index": 0,
-  "end_char_index": 50
-}
-```
+- **Chunking**: Automatic sentence-level chunking
+- **Citation Format**: Character indices (0-indexed)
+- **Best For**: Simple text documents, prose content
 
 ### PDF Documents
-
-Text is extracted and chunked into sentences. Scanned PDFs without extractable text cannot be cited:
-
-```python
-{
-  "type": "document",
-  "source": {
-    "type": "base64",
-    "media_type": "application/pdf",
-    "data": base64_encoded_pdf_data
-  },
-  "citations": {"enabled": True}
-}
-```
-
-Citations use page locations:
-
-```python
-{
-  "type": "page_location",
-  "cited_text": "The exact text being cited",
-  "document_index": 0,
-  "start_page_number": 1,
-  "end_page_number": 2
-}
-```
+- **Chunking**: Text extraction followed by sentence-level chunking
+- **Citation Format**: Page numbers (1-indexed)
+- **Best For**: PDF files with extractable text content
+- **Limitation**: Image citations not supported; scanned PDFs without extractable text are not citable
 
 ### Custom Content Documents
+- **Chunking**: No additional chunking; uses provided content blocks as-is
+- **Citation Format**: Block indices (0-indexed)
+- **Best For**: Lists, transcripts, special formatting, granular citation control
 
-Provide control over citation granularity with no additional chunking:
+## How Citations Work
 
-```python
-{
-  "type": "document",
-  "source": {
-    "type": "content",
-    "content": [
-      {"type": "text", "text": "First chunk"},
-      {"type": "text", "text": "Second chunk"}
-    ]
-  },
-  "citations": {"enabled": True}
-}
-```
+### Implementation Steps
+1. Include documents in supported formats (PDF, plain text, or custom content)
+2. Set `citations.enabled=true` on each document (must be enabled on all or none)
+3. Document contents are chunked to define citation granularity
+4. Responses include multiple text blocks with claims and supporting citations
 
-Citations use content block locations:
+### Citation Structure
+Citations reference specific locations using format appropriate to document type:
+- **PDFs**: Page number ranges (1-indexed)
+- **Plain text**: Character index ranges (0-indexed)
+- **Custom content**: Content block index ranges (0-indexed)
 
-```python
-{
-  "type": "content_block_location",
-  "cited_text": "The exact text being cited",
-  "document_index": 0,
-  "start_block_index": 0,
-  "end_block_index": 1
-}
-```
+### Response Format
+Responses contain multiple text blocks where each block may include:
+- Text claim made by Claude
+- List of citations supporting the claim
+- Structured citation objects with document references
 
-## Response Structure
+## Citable vs Non-Citable Content
 
-Citation-enabled responses contain multiple text blocks with embedded citations:
+### Citable
+- Text found within a document's `source` content
+- Actual document body text that can be referenced
 
-```python
-{
-  "content": [
-    {"type": "text", "text": "According to the document, "},
-    {
-      "type": "text",
-      "text": "the grass is green",
-      "citations": [
-        {
-          "type": "char_location",
-          "cited_text": "The grass is green.",
-          "document_index": 0,
-          "start_char_index": 0,
-          "end_char_index": 20
-        }
-      ]
-    }
-  ]
-}
-```
+### Non-Citable
+- `title` field: Passed to model but not used for citations
+- `context` field: Provides document metadata as text or stringified JSON
 
-### Streaming Support
+## Feature Compatibility
 
-Streaming responses include `citations_delta` events that add citations to the current text block.
+### Compatible Features
+- **Prompt Caching**: Can cache source documents for performance optimization
+- **Token Counting**: Works with token counting API
+- **Batch Processing**: Supports batch request processing
+- **Zero Data Retention**: Eligible for ZDR arrangements
 
-## Technical Considerations
+### Incompatible Features
+- **Structured Outputs**: Cannot be used together due to citation block interleaving requirements
+- Returns 400 error if both citations and `output_config.format` are specified
 
-### Token Costs
-- Slight increase in input tokens due to system prompts and chunking
-- Efficient output tokens: `cited_text` doesn't count toward output tokens
-- `cited_text` also not counted when passed back in subsequent turns
+## Model Support
 
-### Feature Compatibility
-- **Compatible with**: Prompt caching, token counting, batch processing
-- **Incompatible with**: Structured Outputs (returns 400 error)
-- **Prompt caching**: Apply `cache_control` to document content blocks for optimization
+- **Supported**: All active Claude models
+- **Exception**: Haiku 3 does not support citations
 
-### Content Rules
-- **Citable content**: Text within document `source` content
-- **Non-citable content**: `title` and `context` fields (passed to model but not cited)
-- **File format limitations**: .csv, .xlsx, .docx, .md, .txt files not supported as document blocks
+## Token Costs
 
-## Use Cases
+### Input Tokens
+- Slight increase due to system prompt additions and document chunking
+- Document content can be cached for subsequent requests
 
-### RAG Optimization
-- For sentence-level citations from RAG chunks: use plain text documents
-- For custom chunking control: use custom content documents
-- For document analysis: combine with prompt caching for cost efficiency
+### Output Tokens
+- Highly efficient: `cited_text` does not count toward output tokens
+- Model outputs citations in standardized format that gets parsed into structured response
 
-### Document Analysis
-Ideal for applications requiring verified source tracking:
-- Research assistance
-- Legal document analysis
-- Technical documentation queries
-- Content verification workflows
+## Streaming Support
+
+For streaming responses, citations are delivered via `citations_delta` events that add individual citations to the current text content block's citations list.
+
+## File Format Limitations
+
+- **.csv, .xlsx, .docx, .md, .txt files**: Not supported as document blocks
+- **Workaround**: Convert to plain text and include directly in message content
+- **Alternative**: Upload via Files API and reference by `file_id`

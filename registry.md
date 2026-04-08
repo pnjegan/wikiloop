@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-microsoft-foundry.md](wiki/concepts/claude-microsoft-foundry.md) — Claude models deployed through Microsoft Azure Foundry with native Azure authentication and billing integration | concepts: claude-microsoft-foundry | confidence: 0.95
+- [wiki/concepts/server-side-compaction.md](wiki/concepts/server-side-compaction.md) — Claude's automatic context management through summarization when approaching token limits | concepts: server-side-compaction, context-management, token-budgeting, prompt-caching, claude-opus, claude-sonnet | confidence: 0.95
