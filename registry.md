@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/ai-training-monetization.md](wiki/concepts/ai-training-monetization.md) — Emerging platforms paying individuals up to $2K/month for AI training participation | concepts: ai-training-monetization, digital-labor, human-in-the-loop, rlhf | confidence: 0.85
+- [wiki/people/maheshcr.md](wiki/people/maheshcr.md) — AI researcher who trained a small language model on Sri Aurobindo's complete works using automated experimentation on consumer hardware | concepts: maheshcr, sri-aurobindo-language-model, automated-experimentation, domain-specific-training, philosophical-ai | confidence: 0.85

@@ -67,6 +67,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -131,6 +133,10 @@
 
 
 ## Edges
+- maheshcr → andrej-karpathy [CITES]
+- sri-aurobindo-language-model → automated-experimentation [REQUIRES]
+- domain-specific-training → philosophical-ai [ENABLES]
+- automated-experimentation → accessible-ai-research [ENABLES]
 - ai-training-monetization → digital-labor [EXTENDS]
 - ai-training-monetization → human-in-the-loop [REQUIRES]
 - ai-training-monetization → rlhf [ENABLES]
@@ -785,6 +791,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- sri-aurobindo
+- autoresearch-pattern
+- laptop-based-training
+- philosophical-knowledge-preservation
+- accessible-ai-research
 - platform-economics
 - ai-labor-standards
 - training-data-quality
