@@ -398,6 +398,15 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
     history_file.write_text(json.dumps(history, indent=2))
     _logger.info('score_history | appended | total=%.4f', final_score.total)
 
+    # Regenerate gap questions from current wiki state
+    if final_score.answer_quality < 0.8:
+        try:
+            from question import generate_questions
+            generate_questions()
+            _logger.info('gap questions regenerated')
+        except Exception as e:
+            _logger.warning('question.py failed: %s', e)
+
     # Merge back to main (C2 fix)
     if not _DRY_RUN:
         any_kept = any(r.action == 'keep' for r in results)
