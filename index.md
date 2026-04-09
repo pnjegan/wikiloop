@@ -81,6 +81,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -853,6 +855,16 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- film-criticism
+- content-ratings
+- streaming-distribution
+- censorship
+- artistic-freedom
+- erotic-romance-cinema
+- arthouse-cinema
+- mainstream-acceptance
+- platform-distribution
+- representation-concerns
 - fragrance-research
 - product-recommendations
 - value-alternatives

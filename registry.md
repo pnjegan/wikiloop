@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/people/praneeth1002.md](wiki/people/praneeth1002.md) — Twitter user sharing curated affordable fragrance research over two years | concepts:  | confidence: 0.85
+- [wiki/concepts/mature-audience-cinema.md](wiki/concepts/mature-audience-cinema.md) — films specifically created for adult viewers featuring explicit content, complex themes, or sophisticated narratives requiring emotional maturity | concepts: mature-audience-cinema | confidence: 0.88
