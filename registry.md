@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/multi-agent-bug-hunting.md](wiki/concepts/multi-agent-bug-hunting.md) — Systematic software bug discovery using Hunter, Skeptic, and Referee agents with adversarial collaboration | concepts: multi-agent-bug-hunting, adversarial-collaboration, systematic-testing | confidence: 0.95
+- [wiki/concepts/automated-content-generation-tools.md](wiki/concepts/automated-content-generation-tools.md) — MoneyPrinter and similar tools automate low-quality content generation for profit | concepts: automated-content-generation-tools, content-monetization, ai-generated-content | confidence: 0.85

@@ -47,6 +47,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -91,6 +93,9 @@
 
 
 ## Edges
+- automated-content-generation-tools → ai-generated-content [EXTENDS]
+- automated-content-generation-tools → content-monetization [ENABLES]
+- automated-content-generation-tools → prompt-engineering [REQUIRES]
 - multi-agent-bug-hunting → adversarial-collaboration [REQUIRES]
 - multi-agent-bug-hunting → systematic-testing [EXTENDS]
 - multi-agent-bug-hunting → prompt-engineering [REQUIRES]
@@ -689,6 +694,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- content-quality-metrics
+- platform-spam-detection
+- creator-economy-impacts
 - agent-role-design
 - adversarial-validation
 - context-reset-patterns
