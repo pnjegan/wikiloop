@@ -7,6 +7,7 @@ registry.md
 ratings.json
 score.json
 score_cache.json
+score_history.json
 gap_report.md
 heal_report.md
 forget_report.md
