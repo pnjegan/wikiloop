@@ -60,6 +60,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -117,6 +119,10 @@
 
 
 ## Edges
+- automatic-ai-skill-improvement → andrej-karpathy [CITES]
+- automatic-ai-skill-improvement → prompt-engineering [EXTENDS]
+- automatic-ai-skill-improvement → ai-education [EXTENDS]
+- automatic-ai-skill-improvement → evaluation-driven-development [REQUIRES]
 - shannon-autonomous-ai-hacker → autonomous-systems [EXTENDS]
 - shannon-autonomous-ai-hacker → security-protocols [CONTRASTS]
 - active-vulnerability-exploitation → vulnerability-scanning [CONTRASTS]
@@ -751,6 +757,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- prompt-reliability-metrics
+- systematic-failure-analysis
 - vulnerability-scanning
 - penetration-testing
 - dual-use-ai-tools

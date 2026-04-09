@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/tools/shannon-autonomous-ai-hacker.md](wiki/tools/shannon-autonomous-ai-hacker.md) — Shannon autonomous AI hacker performs active vulnerability exploitation rather than passive scanning | concepts: shannon-autonomous-ai-hacker, active-vulnerability-exploitation, autonomous-security-testing, ai-security-tools | confidence: 0.91
+- [wiki/concepts/automatic-ai-skill-improvement.md](wiki/concepts/automatic-ai-skill-improvement.md) — andrej karpathy's method for automatically improving ai skills without fine-tuning using evaluation-driven development | concepts: automatic-ai-skill-improvement, andrej-karpathy, prompt-engineering, ai-education, evaluation-driven-development | confidence: 0.88
