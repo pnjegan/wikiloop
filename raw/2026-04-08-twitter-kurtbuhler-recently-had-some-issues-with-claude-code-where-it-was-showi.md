@@ -8,7 +8,8 @@ tags: [ai, coding]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:00:15.807094+00:00
 ---
 
 # Recently had some issues with Claude Code where it was showing "Claude API" inst

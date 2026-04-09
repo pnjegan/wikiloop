@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/rag-observability.md](wiki/concepts/rag-observability.md) — Monitoring, tracing, and debugging practices for production RAG systems to understand behavior and maintain performance | concepts: rag, observability, debugging, monitoring, tracing | confidence: 0.95
+- [wiki/concepts/claude-code-subscription-troubleshooting.md](wiki/concepts/claude-code-subscription-troubleshooting.md) — troubleshooting subscription display and feature access issues in Claude Code | concepts: claude-code-subscription-troubleshooting, claude-code, subscription-management | confidence: 0.75

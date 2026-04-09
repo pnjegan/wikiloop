@@ -65,6 +65,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -127,6 +129,8 @@
 
 
 ## Edges
+- claude-code-subscription-troubleshooting → claude-code [EXTENDS]
+- claude-code-subscription-troubleshooting → subscription-management [REQUIRES]
 - rag-observability → rag [EXTENDS]
 - rag-observability → observability [EXTENDS]
 - rag-observability → debugging [REQUIRES]
@@ -776,6 +780,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- subscription-management
+- authentication-troubleshooting
+- claude-max-subscription
+- claude-api-authentication
 - data-drift
 - production-ai-systems
 - hallucination-detection
