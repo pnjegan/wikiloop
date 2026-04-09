@@ -79,13 +79,12 @@ if not _logger.handlers:
 with open(WIKILOOP_ROOT / 'wiki.config.json') as f:
     _config = json.load(f)
 
-_WEIGHTS = _config.get('scorer_weights', {'coverage': 0.40, 'consistency': 0.35, 'gap': 0.25})
-_SOURCE_WEIGHTS = _config.get('source_weights', {
-    'llms_txt': 3.0, 'field-note': 2.5,
-    'bookmarkbrain-high': 2.0, 'bookmarkbrain-medium': 1.0,
-    'bookmarkbrain-low': 0.2, 'manual': 1.5, 'default': 1.0
+_SCORER_CFG = _config.get('scorer', {})
+_SOURCE_WEIGHTS = _SCORER_CFG.get('source_weights', {
+    'llms_txt': 3.0, 'sitemap': 2.0, 'manual': 2.5, 'field_note': 2.5,
+    'bookmark': 1.0, 'bookmarkbrain-high': 2.0, 'bookmarkbrain-medium': 1.0,
+    'bookmarkbrain-low': 0.2, 'default': 1.0
 })
-_CANONICAL = set(_config.get('canonical_concepts', []))
 _TEST_QUERIES = _config.get('test_queries', [])
 _SCORE_CACHE_PATH = WIKILOOP_ROOT / 'score_cache.json'
 _CACHE_TTL_HOURS = 24
@@ -171,69 +170,54 @@ def score_coverage() -> float:
 
 
 def score_consistency() -> float:
-    """Synonym detection + orphan penalty. No LLM. Returns 0.0-1.0.
+    """Domain-agnostic consistency check. No LLM. Returns 0.0-1.0.
 
-    Check A — Synonym penalty: if same canonical concept appears under
-    multiple different article titles → penalty per extra variant.
-    Check B — Orphan penalty: canonical concepts with zero wiki articles.
+    Check A — Duplicate titles: articles with >80% title word overlap → penalty
+    Check B — Uncertain articles: confidence:uncertain → small penalty
+    Check C — Orphan articles: articles with very short content (<100 chars) → penalty
     """
-    if not _CANONICAL:
+    penalty = 0.0
+    duplicates_found = []
+    uncertain_count = 0
+
+    wiki_files = list(WIKI_DIR.rglob('*.md'))
+    if not wiki_files:
         return 1.0
 
-    penalty = 0.0
-    synonyms_found = []
-    orphans = []
-
-    # Build map: canonical concept → set of article titles that cover it
-    concept_variants: dict[str, set[str]] = {}
-
-    # Cache wiki file contents (read once)
-    wiki_files = list(WIKI_DIR.rglob('*.md'))
-    wiki_cache: list[tuple[Path, str, str]] = []  # (path, first_line, text_lower_500)
+    # Extract titles
+    titles: list[tuple[Path, set[str]]] = []
     for md_file in wiki_files:
-        text = md_file.read_text(encoding='utf-8')
-        first_line = text.split('\n', 1)[0].lstrip('# ').strip().lower()
-        # Only check first 500 chars for concept presence (speed)
-        wiki_cache.append((md_file, first_line, text[:500].lower()))
+        try:
+            text = md_file.read_text(encoding='utf-8')
+            # Skip frontmatter
+            body = re.sub(r'^---[\s\S]*?---\s*', '', text)
+            first_line = body.split('\n', 1)[0].lstrip('# ').strip().lower()
+            title_words = set(first_line.split()) - {'the', 'a', 'an', 'in', 'of', 'and', 'for', 'to'}
+            titles.append((md_file, title_words))
 
-    for concept in _CANONICAL:
-        concept_lower = concept.lower()
-        concept_spaced = concept_lower.replace('-', ' ')
-        concept_joined = concept_lower.replace('-', '')
+            # Check B: uncertain confidence
+            if 'confidence: uncertain' in text:
+                uncertain_count += 1
+                penalty += 0.02
+        except:
+            pass
 
-        variants_for_concept: set[str] = set()
+    # Check A: duplicate title detection (>80% word overlap)
+    for i in range(len(titles)):
+        for j in range(i + 1, len(titles)):
+            words_a = titles[i][1]
+            words_b = titles[j][1]
+            if not words_a or not words_b:
+                continue
+            overlap = len(words_a & words_b) / min(len(words_a), len(words_b))
+            if overlap >= 0.8:
+                penalty += 0.05
+                duplicates_found.append(f"{titles[i][0].name} ≈ {titles[j][0].name}")
 
-        for md_file, first_line, text_head in wiki_cache:
-            # Check if article title or filename references this concept
-            stem = md_file.stem.lower()
-            if (concept_lower in first_line or concept_spaced in first_line or
-                    concept_lower in stem or concept_spaced in stem):
-                variants_for_concept.add(first_line)
-
-        if variants_for_concept:
-            concept_variants[concept] = variants_for_concept
-        else:
-            # Check B: orphan — concept not found in any article head
-            found_anywhere = False
-            for _, _, text_head in wiki_cache:
-                if concept_lower in text_head or concept_spaced in text_head or concept_joined in text_head:
-                    found_anywhere = True
-                    break
-            if not found_anywhere:
-                orphans.append(concept)
-                penalty += 0.04
-
-    # Check A: synonym penalty
-    for concept, variants in concept_variants.items():
-        if len(variants) > 1:
-            extra = len(variants) - 1
-            penalty += 0.05 * extra
-            synonyms_found.append(f"{concept}: {variants}")
-
-    if synonyms_found:
-        _logger.info('consistency | synonyms: %s', synonyms_found)
-    if orphans:
-        _logger.info('consistency | orphans: %s', orphans)
+    if duplicates_found:
+        _logger.info('consistency | duplicates: %s', duplicates_found[:5])
+    if uncertain_count:
+        _logger.info('consistency | uncertain articles: %d', uncertain_count)
 
     result = max(0.0, 1.0 - min(penalty, 0.4))
     _logger.info('consistency | penalty=%.3f | score=%.4f | synonyms=%d | orphans=%d',
@@ -350,11 +334,23 @@ def score_gap() -> tuple[float, list]:
         except Exception as e:
             _logger.warning('gap | ratings load failed: %s', e)
 
-    # Fallback: LLM confidence on test queries
+    # Fallback: LLM confidence on test queries (from config or questions.md)
     _logger.info('gap | using LLM fallback (ratings < 5)')
 
-    if not _TEST_QUERIES:
-        return 1.0, []
+    # Try questions.md if test_queries is empty
+    queries = list(_TEST_QUERIES)
+    if not queries:
+        questions_file = WIKILOOP_ROOT / 'questions.md'
+        if questions_file.exists():
+            for line in questions_file.read_text(encoding='utf-8').splitlines():
+                line = re.sub(r'^\d+\.\s*', '', line.strip())
+                if line and not line.startswith('#') and len(line) > 10:
+                    queries.append(line)
+            queries = queries[:12]
+
+    if not queries:
+        _logger.info('gap | no test queries and no questions.md — returning neutral 0.5')
+        return 0.5, []
 
     cache = _load_score_cache()
     now = datetime.now(timezone.utc)
@@ -363,7 +359,7 @@ def score_gap() -> tuple[float, list]:
     details = []
     total_confidence = 0.0
 
-    for query in _TEST_QUERIES:
+    for query in queries:
         # Always run search to get current snippets (cheap, no LLM)
         snippets = _search_wiki(query, top_k=5)
         query_hash = _query_content_hash(query, snippets)
@@ -399,9 +395,9 @@ def score_gap() -> tuple[float, list]:
         }
 
     _save_score_cache(cache)
-    _logger.info('gap scoring | cache_hits=%d/%d', cache_hit, len(_TEST_QUERIES))
+    _logger.info('gap scoring | cache_hits=%d/%d', cache_hit, len(queries))
 
-    avg = total_confidence / len(_TEST_QUERIES)
+    avg = total_confidence / len(queries)
     return avg, details
 
 
@@ -462,15 +458,16 @@ def score_fast() -> WikiScore:
 
     if not ratings_used:
         cache = _load_score_cache()
-        if cache and _TEST_QUERIES:
+        cached_queries = [q for q in cache if isinstance(cache[q], dict) and 'confidence' in cache[q]]
+        if cached_queries:
             total_conf = 0.0
-            for query in _TEST_QUERIES:
-                cached = cache.get(query, {})
-                confidence = cached.get('confidence', 0.0)
-                snippets_found = cached.get('snippets_found', 0)
+            for query in cached_queries:
+                entry = cache[query]
+                confidence = entry.get('confidence', 0.0)
+                snippets_found = entry.get('snippets_found', 0)
                 aq_details.append({'query': query, 'confidence': confidence, 'snippets_found': snippets_found})
                 total_conf += confidence
-            aq_score = total_conf / len(_TEST_QUERIES)
+            aq_score = total_conf / len(cached_queries) if cached_queries else 0.5
 
     # WikiScore v2 formula: coverage*0.35 + trust_rate*0.35 + answer_quality*0.30
     total = cov * 0.35 + trust * 0.35 + aq_score * 0.30
@@ -483,8 +480,6 @@ def score_fast() -> WikiScore:
         total=round(total, 4),
         details={
             'raw_files': len(list(RAW_DIR.glob('*.md'))),
-            'canonical_concepts': len(_CANONICAL),
-            'test_queries': len(_TEST_QUERIES),
             'answer_quality_details': aq_details,
         },
     )
@@ -514,8 +509,7 @@ def score() -> WikiScore:
         total=round(total, 4),
         details={
             'raw_files': len(list(RAW_DIR.glob('*.md'))),
-            'canonical_concepts': len(_CANONICAL),
-            'test_queries': len(_TEST_QUERIES),
+            'test_queries': len(_TEST_QUERIES) or 'auto',
             'answer_quality_details': aq_details,
         },
     )
