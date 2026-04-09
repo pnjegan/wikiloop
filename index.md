@@ -56,6 +56,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -109,6 +111,9 @@
 
 
 ## Edges
+- prompt-master-skill → prompt-engineering [EXTENDS]
+- prompt-master-skill → claude-code [REQUIRES]
+- prompt-master-skill → cost-optimization [ENABLES]
 - hasantoxr-anthropic-curriculum-announcement → ai-education [EXTENDS]
 - claude-skills-development-guide → skill-authoring [EXTENDS]
 - claude-skills-development-guide → model-context-protocol [REQUIRES]
@@ -731,6 +736,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- meta-prompting
+- ai-tool-efficiency
+- cross-platform-optimization
 - anthropic-educational-initiatives
 - free-ai-learning
 - ai-education-democratization

@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/people/hasantoxr-anthropic-curriculum-announcement.md](wiki/people/hasantoxr-anthropic-curriculum-announcement.md) — Social media announcement of Anthropic's free AI curriculum release with no barriers to entry | concepts: ai-education | confidence: 0.75
+- [wiki/concepts/prompt-master-skill.md](wiki/concepts/prompt-master-skill.md) — Claude skill for writing optimal AI prompts on first attempt | concepts: prompt-master-skill | confidence: 0.85
