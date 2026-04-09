@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/video-pitch-hiring.md](wiki/concepts/video-pitch-hiring.md) — Direct hiring strategy using personalized screen-recorded video pitches to bypass traditional application channels | concepts: video-pitch-hiring, direct-outreach-hiring, modern-hiring-strategies | confidence: 0.88
+- [wiki/syntheses/claude-code-performance-optimization.md](wiki/syntheses/claude-code-performance-optimization.md) — Hidden Claude Code performance settings enable 600x speed improvements over default grep-based search | concepts: claude-code-performance-optimization, grep-based-search, semantic-search, code-indexing | confidence: 0.85

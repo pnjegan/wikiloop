@@ -45,6 +45,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -87,6 +89,10 @@
 
 
 ## Edges
+- claude-code-performance-optimization → claude-code [EXTENDS]
+- claude-code-performance-optimization → performance-benchmarking [REQUIRES]
+- grep-based-search → semantic-search [CONTRASTS]
+- claude-code-performance-optimization → code-indexing [REQUIRES]
 - video-pitch-hiring → direct-outreach-hiring [EXTENDS]
 - video-pitch-hiring → modern-hiring-strategies [EXTENDS]
 - gut-health-supplements → probiotics [EXTENDS]
@@ -678,6 +684,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- hidden-settings
+- performance-tuning
 - hiring-differentiation
 - job-market-competition
 - employer-branding
