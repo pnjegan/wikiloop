@@ -1,10 +1,10 @@
 # WikiLoop Memory
 
 ## CURRENT_STATE
-- WikiScore: 0.7872 (coverage=0.58, consistency=0.95, gap=0.89)
-- Articles: 135 (wiki/)
+- WikiScore: 0.8257 (coverage=0.67, consistency=0.95, gap=0.90)
+- Articles: 155 (wiki/)
 - Raw docs: 220 (raw/)
-- Last loop: 2026-04-09 02:06 UTC — 20 compiled, 0 errored, 0 discarded, 0.7519 → 0.7872
+- Last loop: 2026-04-09 04:06 UTC — 20 compiled, 0 errored, 0 discarded, 0.7872 → 0.8257
 - Cron: installed (loop daily 2am, heal Sun 3am, forget Sun 4am)
 - Known gaps: none
 
