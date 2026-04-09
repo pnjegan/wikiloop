@@ -1,0 +1,34 @@
+{
+  "ratings": [
+    {
+      "query": "how do hooks work in Claude Code",
+      "rating": 4,
+      "timestamp": "2026-04-09T06:48:57Z",
+      "top_article": "wiki/concepts/claude-hooks.md"
+    },
+    {
+      "query": "what is MCP",
+      "rating": 5,
+      "timestamp": "2026-04-09T06:49:00Z",
+      "top_article": "wiki/concepts/model-context-protocol.md"
+    },
+    {
+      "query": "what are CCAF domains",
+      "rating": 3,
+      "timestamp": "2026-04-09T06:49:10Z",
+      "top_article": "wiki/concepts/ccaf-domain1-agentic-loop-lifecycle.md"
+    },
+    {
+      "query": "how does prompt caching work",
+      "rating": 4,
+      "timestamp": "2026-04-09T06:49:20Z",
+      "top_article": "wiki/concepts/prompt-caching.md"
+    },
+    {
+      "query": "what is constitutional AI",
+      "rating": 4,
+      "timestamp": "2026-04-09T06:49:30Z",
+      "top_article": "wiki/concepts/constitutional-ai.md"
+    }
+  ]
+}

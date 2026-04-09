@@ -165,34 +165,74 @@ def score_coverage() -> float:
 
 
 def score_consistency() -> float:
-    """Compare wiki concepts against canonical list. No LLM. Returns 0.0-1.0."""
+    """Synonym detection + orphan penalty. No LLM. Returns 0.0-1.0.
+
+    Check A — Synonym penalty: if same canonical concept appears under
+    multiple different article titles → penalty per extra variant.
+    Check B — Orphan penalty: canonical concepts with zero wiki articles.
+    """
     if not _CANONICAL:
         return 1.0
 
-    # Extract concept names referenced in wiki articles
-    wiki_concepts = set()
-    for md_file in WIKI_DIR.rglob('*.md'):
-        text = md_file.read_text(encoding='utf-8').lower()
-        for concept in _CANONICAL:
-            # Check for concept name (with hyphens or spaces)
-            variants = [concept.lower(), concept.lower().replace('-', ' '), concept.lower().replace('-', '')]
-            for v in variants:
-                if v in text:
-                    wiki_concepts.add(concept)
+    penalty = 0.0
+    synonyms_found = []
+    orphans = []
+
+    # Build map: canonical concept → set of article titles that cover it
+    concept_variants: dict[str, set[str]] = {}
+
+    # Cache wiki file contents (read once)
+    wiki_files = list(WIKI_DIR.rglob('*.md'))
+    wiki_cache: list[tuple[Path, str, str]] = []  # (path, first_line, text_lower_500)
+    for md_file in wiki_files:
+        text = md_file.read_text(encoding='utf-8')
+        first_line = text.split('\n', 1)[0].lstrip('# ').strip().lower()
+        # Only check first 500 chars for concept presence (speed)
+        wiki_cache.append((md_file, first_line, text[:500].lower()))
+
+    for concept in _CANONICAL:
+        concept_lower = concept.lower()
+        concept_spaced = concept_lower.replace('-', ' ')
+        concept_joined = concept_lower.replace('-', '')
+
+        variants_for_concept: set[str] = set()
+
+        for md_file, first_line, text_head in wiki_cache:
+            # Check if article title or filename references this concept
+            stem = md_file.stem.lower()
+            if (concept_lower in first_line or concept_spaced in first_line or
+                    concept_lower in stem or concept_spaced in stem):
+                variants_for_concept.add(first_line)
+
+        if variants_for_concept:
+            concept_variants[concept] = variants_for_concept
+        else:
+            # Check B: orphan — concept not found in any article head
+            found_anywhere = False
+            for _, _, text_head in wiki_cache:
+                if concept_lower in text_head or concept_spaced in text_head or concept_joined in text_head:
+                    found_anywhere = True
                     break
+            if not found_anywhere:
+                orphans.append(concept)
+                penalty += 0.04
 
-    # Also scan index.md for concept references
-    index_path = WIKILOOP_ROOT / 'index.md'
-    if index_path.exists():
-        index_text = index_path.read_text(encoding='utf-8').lower()
-        for concept in _CANONICAL:
-            if concept.lower() in index_text:
-                wiki_concepts.add(concept)
+    # Check A: synonym penalty
+    for concept, variants in concept_variants.items():
+        if len(variants) > 1:
+            extra = len(variants) - 1
+            penalty += 0.05 * extra
+            synonyms_found.append(f"{concept}: {variants}")
 
-    # Consistency = fraction of canonical concepts found in wiki
-    # Orphans = concepts in wiki not in canonical (found via concept-like patterns)
-    covered = len(wiki_concepts & _CANONICAL)
-    return covered / len(_CANONICAL)
+    if synonyms_found:
+        _logger.info('consistency | synonyms: %s', synonyms_found)
+    if orphans:
+        _logger.info('consistency | orphans: %s', orphans)
+
+    result = max(0.0, 1.0 - min(penalty, 0.4))
+    _logger.info('consistency | penalty=%.3f | score=%.4f | synonyms=%d | orphans=%d',
+                 penalty, result, len(synonyms_found), len(orphans))
+    return result
 
 
 def _search_wiki(query: str, top_k: int = 3) -> list[str]:
@@ -234,8 +274,35 @@ def _query_content_hash(query: str, snippets: list[str]) -> str:
 
 
 def score_gap() -> tuple[float, list]:
-    """Test queries against wiki via search + llm.rate_confidence. Returns (score, details).
+    """Answer quality scorer. Prefers user ratings when available (>= 5 ratings),
+    falls back to LLM confidence on test queries otherwise.
     Uses score_cache.json with per-query content hashes to skip LLM calls."""
+
+    # Primary signal: user ratings from ratings.json
+    ratings_file = WIKILOOP_ROOT / 'ratings.json'
+    if ratings_file.exists():
+        try:
+            data = json.loads(ratings_file.read_text(encoding='utf-8'))
+            ratings = data.get('ratings', [])
+            if len(ratings) >= 5:
+                recent = ratings[-20:]
+                avg = sum(r['rating'] for r in recent) / len(recent)
+                quality = avg / 5.0  # normalize to 0.0-1.0
+                details = [{
+                    'query': r['query'],
+                    'confidence': r['rating'] / 5.0,
+                    'snippets_found': 1,
+                    'source': 'user_rating',
+                } for r in recent[-12:]]
+                _logger.info('gap | using %d user ratings | avg=%.2f | quality=%.4f',
+                             len(recent), avg, quality)
+                return quality, details
+        except Exception as e:
+            _logger.warning('gap | ratings load failed: %s', e)
+
+    # Fallback: LLM confidence on test queries
+    _logger.info('gap | using LLM fallback (ratings < 5)')
+
     if not _TEST_QUERIES:
         return 1.0, []
 
@@ -324,21 +391,37 @@ def score_fast() -> WikiScore:
     cov = score_coverage()
     con = score_consistency()
 
-    # Read cached gap score from score_cache.json — never call LLM
-    cache = _load_score_cache()
-    if cache and _TEST_QUERIES:
-        total_conf = 0.0
-        gap_details = []
-        for query in _TEST_QUERIES:
-            cached = cache.get(query, {})
-            confidence = cached.get('confidence', 0.0)
-            snippets_found = cached.get('snippets_found', 0)
-            gap_details.append({'query': query, 'confidence': confidence, 'snippets_found': snippets_found})
-            total_conf += confidence
-        gap_score = total_conf / len(_TEST_QUERIES)
-    else:
-        gap_score = 0.0
-        gap_details = []
+    # Try user ratings first (same logic as score_gap but no LLM fallback)
+    gap_score = 0.0
+    gap_details = []
+    ratings_file = WIKILOOP_ROOT / 'ratings.json'
+    ratings_used = False
+    if ratings_file.exists():
+        try:
+            data = json.loads(ratings_file.read_text(encoding='utf-8'))
+            ratings = data.get('ratings', [])
+            if len(ratings) >= 5:
+                recent = ratings[-20:]
+                avg = sum(r['rating'] for r in recent) / len(recent)
+                gap_score = avg / 5.0
+                gap_details = [{'query': r['query'], 'confidence': r['rating'] / 5.0,
+                                'snippets_found': 1, 'source': 'user_rating'} for r in recent[-12:]]
+                ratings_used = True
+        except Exception:
+            pass
+
+    # Fallback: cached LLM scores
+    if not ratings_used:
+        cache = _load_score_cache()
+        if cache and _TEST_QUERIES:
+            total_conf = 0.0
+            for query in _TEST_QUERIES:
+                cached = cache.get(query, {})
+                confidence = cached.get('confidence', 0.0)
+                snippets_found = cached.get('snippets_found', 0)
+                gap_details.append({'query': query, 'confidence': confidence, 'snippets_found': snippets_found})
+                total_conf += confidence
+            gap_score = total_conf / len(_TEST_QUERIES)
 
     total = (
         cov * _WEIGHTS['coverage'] +

@@ -42,6 +42,7 @@ import logging
 from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from dataclasses import dataclass
+from datetime import datetime, timezone
 
 from rank_bm25 import BM25Okapi
 
@@ -378,8 +379,31 @@ def _cmd_read(args: list[str]) -> None:
         print(f"Error: {e}")
 
 
+def _save_rating(query: str, rating: int, article_path: str) -> None:
+    """Save user rating of an answer to ratings.json. Keeps last 100."""
+    ratings_file = WIKILOOP_ROOT / 'ratings.json'
+    try:
+        if ratings_file.exists():
+            data = json.loads(ratings_file.read_text(encoding='utf-8'))
+        else:
+            data = {"ratings": []}
+
+        data["ratings"].append({
+            "query": query,
+            "rating": rating,
+            "timestamp": datetime.now(timezone.utc).isoformat(),
+            "top_article": article_path,
+        })
+
+        # Keep last 100 ratings only
+        data["ratings"] = data["ratings"][-100:]
+        ratings_file.write_text(json.dumps(data, indent=2), encoding='utf-8')
+    except Exception as e:
+        _logger.warning('rating save failed: %s', e)
+
+
 def _cmd_ask(args: list[str]) -> None:
-    """Handle: cli.py ask <question> — search + show best answer."""
+    """Handle: cli.py ask <question> — search + show best answer + rate."""
     if not args:
         print("Usage: python src/cli.py ask <question>")
         return
@@ -402,6 +426,20 @@ def _cmd_ask(args: list[str]) -> None:
         print(f"\n--- Related articles ---")
         for r in results[1:]:
             print(f"  - {r.path}")
+
+    # Prompt for rating
+    print("\n" + "-" * 50)
+    try:
+        rating_str = input("Rate this answer (1-5) or Enter to skip: ").strip()
+        if rating_str and rating_str.isdigit():
+            rating = int(rating_str)
+            if 1 <= rating <= 5:
+                _save_rating(query, rating, best.path)
+                print(f"  Saved. Helps WikiScore track answer quality.")
+            else:
+                print("  Rating must be 1-5. Skipped.")
+    except (EOFError, KeyboardInterrupt):
+        pass  # non-interactive mode — skip silently
 
 
 def _cmd_score(args: list[str]) -> None:
