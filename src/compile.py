@@ -138,9 +138,26 @@ def compile(raw_doc_path: Path) -> CompileResult:
         index_content = ' '.join(index_words[:MAX_INDEX_WORDS])
         index_content += '\n[Index truncated]'
 
+    # Extract domain context from raw doc frontmatter
+    domain_ctx = ''
+    if raw_content.startswith('---'):
+        try:
+            fm_end = raw_content.index('---', 3)
+            fm_block = raw_content[3:fm_end]
+            import re as _re
+            dm = _re.search(r'domain:\s*(.+)', fm_block)
+            su = _re.search(r'source_url:\s*(.+)', fm_block)
+            if dm:
+                domain_ctx += f"Domain: {dm.group(1).strip()}\n"
+            if su:
+                domain_ctx += f"Source: {su.group(1).strip()}\n"
+        except ValueError:
+            pass
+
     # Build the user prompt
     user_prompt = (
-        f"## Current Index\n{index_content}\n\n"
+        f"{domain_ctx}"
+        f"## Current Wiki Index\n{index_content}\n\n"
         f"## Raw Source Document\nPath: {raw_doc_path.name}\n\n{raw_content}"
     )
 
