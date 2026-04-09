@@ -7,6 +7,7 @@ When signalScore is 0 (AI not yet run), uses content length as fallback:
   200+ chars = signal 6, 100-199 = signal 4, <100 = signal 2
 """
 
+import os
 import sys
 import json
 import requests
@@ -15,9 +16,9 @@ from pathlib import Path
 WIKILOOP_ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = WIKILOOP_ROOT / 'raw'
 
-BB_API_URL = "http://localhost:3001/api/bookmarks"
-BB_EXPORT_URL = "http://localhost:3001/api/bookmarks/export"
-BB_API_KEY = "wikiloop-bridge-2026"
+BB_API_URL = os.getenv('BB_API_URL', 'http://localhost:3001/api/bookmarks')
+BB_EXPORT_URL = os.getenv('BB_EXPORT_URL', 'http://localhost:3001/api/bookmarks/export')
+BB_API_KEY = os.getenv('BOOKMARKBRAIN_API_KEY', '')
 
 
 def fetch_all_bookmarks(since: str = None, limit: int = 500) -> list:
