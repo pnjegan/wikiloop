@@ -84,6 +84,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -165,6 +167,10 @@
 
 
 ## Edges
+- autonomous-team-coordination → agentic-workflows [EXTENDS]
+- autonomous-team-coordination → evaluation-driven-development [REQUIRES]
+- autonomous-team-coordination → claude-code [REQUIRES]
+- multi-agent-development → autonomous-team-coordination [ENABLES]
 - evaluation-driven-development → ai-assisted-programming [EXTENDS]
 - evaluation-driven-development → specification-first-development [REQUIRES]
 - evaluation-driven-development → automated-code-generation [ENABLES]
@@ -866,6 +872,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- specification-quality-requirements
+- agent-human-communication-protocols
 - specification-languages
 - eval-frameworks
 - ai-human-collaboration-tools
