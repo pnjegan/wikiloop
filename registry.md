@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/dynamic-sip-optimization.md](wiki/concepts/dynamic-sip-optimization.md) — Strategy for regularly adjusting SIP amounts rather than maintaining fixed contributions throughout investment periods | concepts: dynamic-sip-optimization, systematic-investment-planning, wealth-creation-strategies, indian-investment-behavior | confidence: 0.89
+- [wiki/papers/sebi-inheritance-reforms-2026.md](wiki/papers/sebi-inheritance-reforms-2026.md) — SEBI 2026 reforms to streamline stock inheritance transfers for legal heirs | concepts: sebi-inheritance-reforms, stock-transfer-procedures, indian-capital-markets | confidence: 0.85

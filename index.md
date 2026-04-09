@@ -52,6 +52,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -101,6 +103,8 @@
 
 
 ## Edges
+- sebi-inheritance-reforms → indian-capital-markets [EXTENDS]
+- sebi-inheritance-reforms → stock-transfer-procedures [EXTENDS]
 - dynamic-sip-optimization → systematic-investment-planning [EXTENDS]
 - dynamic-sip-optimization → wealth-creation-strategies [EXTENDS]
 - dynamic-sip-optimization → indian-investment-behavior [CONTRASTS]
@@ -713,6 +717,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- estate-planning-india
+- retail-investor-protection
 - step-up-sips
 - rupee-cost-averaging
 - investment-behavioral-psychology
