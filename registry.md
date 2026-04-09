@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/gsd-get-shit-done.md](wiki/concepts/gsd-get-shit-done.md) — GSD methodology for managing context rot in Claude Code sessions | concepts: gsd-get-shit-done, context-rot, claude-code, context-management | confidence: 0.87
+- [wiki/papers/hstradeschool-claude-code-enrollment-announcement.md](wiki/papers/hstradeschool-claude-code-enrollment-announcement.md) — Tamil-language announcement for Claude Code practical training course targeting IT professionals | concepts: claude-code, ai-education, regional-ai-adoption | confidence: 0.85

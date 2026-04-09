@@ -62,6 +62,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -121,6 +123,8 @@
 
 
 ## Edges
+- regional-ai-adoption → claude-code [EXTENDS]
+- regional-ai-adoption → ai-education [REQUIRES]
 - gsd-get-shit-done → context-rot [CONTRASTS]
 - gsd-get-shit-done → claude-code [EXTENDS]
 - gsd-get-shit-done → context-management [REQUIRES]
@@ -762,6 +766,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- tamil-tech-education
+- localized-ai-training
 - enterprise-development-anti-patterns
 - prompt-reliability-metrics
 - systematic-failure-analysis
