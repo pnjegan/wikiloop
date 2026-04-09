@@ -76,6 +76,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -149,6 +151,10 @@
 
 
 ## Edges
+- adaptive-learning-with-ai → ai-education [EXTENDS]
+- adaptive-learning-with-ai → skill-authoring [REQUIRES]
+- personalized-curriculum → adaptive-learning-with-ai [REQUIRES]
+- assessment-driven-learning → adaptive-learning-with-ai [REQUIRES]
 - stock-picks → indian-equity-markets [REQUIRES]
 - stock-picks → sector-diversification [EXTENDS]
 - long-term-investing → stock-picks [REQUIRES]
@@ -830,6 +836,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- knowledge-base-construction
+- learning-assessment-tools
+- interactive-assessment-capabilities
 - market-cap-analysis
 - sector-rotation-strategies
 - social-media-investment-analysis

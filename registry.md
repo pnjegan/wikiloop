@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/people/moneyworks4u-fa-stock-picks.md](wiki/people/moneyworks4u-fa-stock-picks.md) — Financial analyst's four-stock long-term investment picks for Indian market growth | concepts: stock-picks, indian-equity-markets, sector-diversification, long-term-investing | confidence: 0.85
+- [wiki/concepts/adaptive-learning-with-ai.md](wiki/concepts/adaptive-learning-with-ai.md) — AI-powered approach to compress and personalize learning experiences through assessment-driven curriculum generation | concepts: adaptive-learning-with-ai, personalized-curriculum, skill-modularity, assessment-driven-learning | confidence: 0.85

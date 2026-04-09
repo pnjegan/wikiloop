@@ -8,7 +8,8 @@ tags: [learning, ideas, tools]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:03:35.855469+00:00
 ---
 
 # Hot Take: Ditch the 6 months and do this instead
