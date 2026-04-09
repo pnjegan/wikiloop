@@ -8,7 +8,8 @@ tags: [ai, coding]
 signal_score: 4
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:05:34.068660+00:00
 ---
 
 # Introducing Freebuff: the free coding agent

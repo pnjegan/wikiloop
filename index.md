@@ -63,6 +63,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -123,6 +125,7 @@
 
 
 ## Edges
+- freebuff → claude-code [CONTRASTS]
 - regional-ai-adoption → claude-code [EXTENDS]
 - regional-ai-adoption → ai-education [REQUIRES]
 - gsd-get-shit-done → context-rot [CONTRASTS]
@@ -766,6 +769,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- freebuff
+- ai-coding-assistants
+- performance-optimization
+- npm-global-packages
 - tamil-tech-education
 - localized-ai-training
 - enterprise-development-anti-patterns

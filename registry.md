@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/papers/hstradeschool-claude-code-enrollment-announcement.md](wiki/papers/hstradeschool-claude-code-enrollment-announcement.md) — Tamil-language announcement for Claude Code practical training course targeting IT professionals | concepts: claude-code, ai-education, regional-ai-adoption | confidence: 0.85
+- [wiki/papers/freebuff-coding-agent.md](wiki/papers/freebuff-coding-agent.md) — Free coding agent claiming 10x speed advantage over Claude Code, distributed via npm | concepts: claude-code | confidence: 0.75
