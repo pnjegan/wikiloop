@@ -100,6 +100,11 @@ class WikiScore:
     total: float
     details: dict
 
+    @property
+    def gap(self) -> float:
+        """Backward-compatible alias — loop.py and MEMORY.md reference .gap"""
+        return self.answer_quality
+
 
 def _classify_source(meta: dict) -> str:
     """Classify a raw doc into a source_weights key."""
@@ -324,6 +329,11 @@ def score_gap() -> tuple[float, list]:
         try:
             data = json.loads(ratings_file.read_text(encoding='utf-8'))
             ratings = data.get('ratings', [])
+            # Filter to valid ratings (must have query + rating 1-5)
+            ratings = [r for r in ratings
+                       if isinstance(r.get('rating'), (int, float))
+                       and 1 <= r['rating'] <= 5
+                       and r.get('query')]
             if len(ratings) >= 5:
                 recent = ratings[-20:]
                 avg = sum(r['rating'] for r in recent) / len(recent)

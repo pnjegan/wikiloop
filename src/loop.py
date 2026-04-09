@@ -66,7 +66,11 @@ import git
 from compile import compile as compile_doc, CompileError
 from index import update_index
 from score import score as run_score, score_fast as run_score_fast, WikiScore
-from output import promote_pending
+try:
+    from output import promote_pending
+except ImportError:
+    def promote_pending(*args, **kwargs):
+        return []  # no-op fallback if output.py missing
 
 WIKILOOP_ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = WIKILOOP_ROOT / 'raw'
