@@ -78,6 +78,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -153,6 +155,10 @@
 
 
 ## Edges
+- claude-skills-stock-analysis → skill-authoring [REQUIRES]
+- claude-skills-stock-analysis → stock-picks [EXTENDS]
+- claude-skills-stock-analysis → claude-code [REQUIRES]
+- claude-skills-stock-analysis → prompt-engineering [EXTENDS]
 - claude-usage-modes → claude-code [REQUIRES]
 - claude-usage-modes → prompt-engineering [EXTENDS]
 - claude-usage-modes → ai-assisted-programming [EXTENDS]
@@ -841,6 +847,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- financial-data-integration
+- automated-research-workflows
+- market-data-apis
 - mode-switching-strategies
 - task-classification
 - workflow-optimization
