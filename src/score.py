@@ -95,7 +95,8 @@ _CACHE_TTL_HOURS = 24
 class WikiScore:
     coverage: float
     consistency: float
-    gap: float
+    trust_rate: float
+    answer_quality: float
     total: float
     details: dict
 
@@ -233,6 +234,45 @@ def score_consistency() -> float:
     _logger.info('consistency | penalty=%.3f | score=%.4f | synonyms=%d | orphans=%d',
                  penalty, result, len(synonyms_found), len(orphans))
     return result
+
+
+def score_trust_rate() -> float:
+    """Trust Rate = (explored articles / total articles) x avg confidence.
+    Only counts wiki_role=article. No LLM. Returns 0.0-1.0.
+
+    explored=true AND high confidence → contributes 1.0
+    unexplored AND uncertain → contributes 0.1
+    """
+    conf_weights = {'high': 1.0, 'medium': 0.6, 'low': 0.3, 'uncertain': 0.1}
+
+    total_articles = 0
+    explored_weighted = 0.0
+    total_weighted = 0.0
+
+    for md_file in WIKI_DIR.rglob('*.md'):
+        try:
+            doc = fm_lib.load(md_file)
+            role = doc.get('wiki_role', 'article')
+            if role != 'article':
+                continue
+
+            total_articles += 1
+            conf = doc.get('confidence', 'medium')
+            weight = conf_weights.get(conf, 0.6)
+            total_weighted += weight
+
+            if doc.get('explored', False):
+                explored_weighted += weight
+        except:
+            pass
+
+    if total_weighted == 0:
+        return 0.0
+
+    rate = explored_weighted / total_weighted
+    _logger.info('trust_rate | articles=%d | explored=%.2f/%.2f | rate=%.4f',
+                 total_articles, explored_weighted, total_weighted, rate)
+    return rate
 
 
 def _search_wiki(query: str, top_k: int = 3) -> list[str]:
@@ -384,16 +424,17 @@ def write_gap_report(details: list) -> None:
 
 
 def score_fast() -> WikiScore:
-    """Fast scorer: coverage + consistency (no LLM) + cached gap score.
-    Never calls LLM. Used inside loop iterations for keep/discard decisions."""
+    """Fast scorer: all sub-scores without LLM calls.
+    Uses cached gap/ratings. Used inside loop iterations for keep/discard."""
     _logger.info('score_fast started')
 
     cov = score_coverage()
     con = score_consistency()
+    trust = score_trust_rate()
 
-    # Try user ratings first (same logic as score_gap but no LLM fallback)
-    gap_score = 0.0
-    gap_details = []
+    # Answer quality: try user ratings, fallback to cached LLM scores
+    aq_score = 0.0
+    aq_details = []
     ratings_file = WIKILOOP_ROOT / 'ratings.json'
     ratings_used = False
     if ratings_file.exists():
@@ -402,15 +443,13 @@ def score_fast() -> WikiScore:
             ratings = data.get('ratings', [])
             if len(ratings) >= 5:
                 recent = ratings[-20:]
-                avg = sum(r['rating'] for r in recent) / len(recent)
-                gap_score = avg / 5.0
-                gap_details = [{'query': r['query'], 'confidence': r['rating'] / 5.0,
-                                'snippets_found': 1, 'source': 'user_rating'} for r in recent[-12:]]
+                aq_score = sum(r['rating'] for r in recent) / len(recent) / 5.0
+                aq_details = [{'query': r['query'], 'confidence': r['rating'] / 5.0,
+                               'snippets_found': 1, 'source': 'user_rating'} for r in recent[-12:]]
                 ratings_used = True
         except Exception:
             pass
 
-    # Fallback: cached LLM scores
     if not ratings_used:
         cache = _load_score_cache()
         if cache and _TEST_QUERIES:
@@ -419,63 +458,60 @@ def score_fast() -> WikiScore:
                 cached = cache.get(query, {})
                 confidence = cached.get('confidence', 0.0)
                 snippets_found = cached.get('snippets_found', 0)
-                gap_details.append({'query': query, 'confidence': confidence, 'snippets_found': snippets_found})
+                aq_details.append({'query': query, 'confidence': confidence, 'snippets_found': snippets_found})
                 total_conf += confidence
-            gap_score = total_conf / len(_TEST_QUERIES)
+            aq_score = total_conf / len(_TEST_QUERIES)
 
-    total = (
-        cov * _WEIGHTS['coverage'] +
-        con * _WEIGHTS['consistency'] +
-        gap_score * _WEIGHTS['gap']
-    )
+    # WikiScore v2 formula: coverage*0.35 + trust_rate*0.35 + answer_quality*0.30
+    total = cov * 0.35 + trust * 0.35 + aq_score * 0.30
 
     ws = WikiScore(
         coverage=round(cov, 4),
         consistency=round(con, 4),
-        gap=round(gap_score, 4),
+        trust_rate=round(trust, 4),
+        answer_quality=round(aq_score, 4),
         total=round(total, 4),
         details={
             'raw_files': len(list(RAW_DIR.glob('*.md'))),
             'canonical_concepts': len(_CANONICAL),
             'test_queries': len(_TEST_QUERIES),
-            'gap_details': gap_details,
+            'answer_quality_details': aq_details,
         },
     )
 
-    _logger.info('score_fast | coverage=%.2f consistency=%.2f gap=%.2f(cached) total=%.2f',
-                 ws.coverage, ws.consistency, ws.gap, ws.total)
+    _logger.info('score_fast | cov=%.2f con=%.2f trust=%.2f aq=%.2f total=%.2f',
+                 ws.coverage, ws.consistency, ws.trust_rate, ws.answer_quality, ws.total)
     return ws
 
 
 def score() -> WikiScore:
-    """Run all three sub-scorers. Write score.json. Return WikiScore."""
+    """Run all sub-scorers. Write score.json. Return WikiScore."""
     _logger.info('scoring started')
 
     cov = score_coverage()
     con = score_consistency()
-    gap_score, gap_details = score_gap()
+    trust = score_trust_rate()
+    aq_score, aq_details = score_gap()
 
-    total = (
-        cov * _WEIGHTS['coverage'] +
-        con * _WEIGHTS['consistency'] +
-        gap_score * _WEIGHTS['gap']
-    )
+    # WikiScore v2 formula: coverage*0.35 + trust_rate*0.35 + answer_quality*0.30
+    total = cov * 0.35 + trust * 0.35 + aq_score * 0.30
 
     ws = WikiScore(
         coverage=round(cov, 4),
         consistency=round(con, 4),
-        gap=round(gap_score, 4),
+        trust_rate=round(trust, 4),
+        answer_quality=round(aq_score, 4),
         total=round(total, 4),
         details={
             'raw_files': len(list(RAW_DIR.glob('*.md'))),
             'canonical_concepts': len(_CANONICAL),
             'test_queries': len(_TEST_QUERIES),
-            'gap_details': gap_details,
+            'answer_quality_details': aq_details,
         },
     )
 
     write_score_json(ws)
-    write_gap_report(gap_details)
-    _logger.info('scored | coverage=%.2f consistency=%.2f gap=%.2f total=%.2f',
-                 ws.coverage, ws.consistency, ws.gap, ws.total)
+    write_gap_report(aq_details)
+    _logger.info('scored | cov=%.2f con=%.2f trust=%.2f aq=%.2f total=%.2f',
+                 ws.coverage, ws.consistency, ws.trust_rate, ws.answer_quality, ws.total)
     return ws

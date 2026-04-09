@@ -449,9 +449,10 @@ def _cmd_score(args: list[str]) -> None:
         print("No score.json found. Run: python src/score.py")
         return
     print(f"WikiScore: {s.get('total', 0):.4f}")
-    print(f"  Coverage:    {s.get('coverage', 0):.4f}")
-    print(f"  Consistency: {s.get('consistency', 0):.4f}")
-    print(f"  Gap:         {s.get('gap', 0):.4f}")
+    print(f"  Signal Coverage:  {s.get('coverage', 0):.4f}  (x0.35)")
+    print(f"  Consistency:      {s.get('consistency', 0):.4f}  (diagnostic)")
+    print(f"  Trust Rate:       {s.get('trust_rate', 0):.4f}  (x0.35)")
+    print(f"  Answer Quality:   {s.get('answer_quality', s.get('gap', 0)):.4f}  (x0.30)")
 
 
 if __name__ == "__main__":
