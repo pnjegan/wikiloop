@@ -1,10 +1,10 @@
-# Knowl — Idea File
+# WikiLoop — Idea File
 
 Paste this into Claude Code. You'll have a working personal knowledge system in an afternoon.
 
 ## What This Is
 
-A self-improving knowledge base. You drop documents — tweets, articles, docs, notes — into a `raw/` folder. An LLM compiles them into structured wiki articles. A scorer (WikiScore) measures if the wiki actually improved. If it did, the change is git committed. If it didn't, it's reset. The wiki only ever moves toward higher quality.
+A self-improving knowledge base that works for any domain. Point it at documentation (Databricks, Snowflake, AWS, whatever), and it compiles everything into a structured wiki. A scorer measures if the wiki is getting better. Articles that improve the score are git committed. Articles that don't are reset. The wiki only ever moves forward.
 
 The key insight: the same LLM that writes the wiki cannot judge it. The scorer is completely independent. This is Karpathy's autoresearch loop applied to knowledge instead of ML training code.
 
@@ -12,9 +12,9 @@ The key insight: the same LLM that writes the wiki cannot judge it. The scorer i
 
 1. **WikiLoop** — the engine. `compile.py` turns raw docs into wiki articles. `score.py` measures quality. `loop.py` orchestrates: compile, score, commit-or-reset. Runs nightly via cron.
 
-2. **BookmarkBrain** — the capture layer. Chrome extension that intercepts Twitter/LinkedIn/web bookmarks. Tags them with AI (signalScore 1-10, keyInsight, action). Auto-pushes to WikiLoop via API.
+2. **BookmarkBrain** (optional) — capture layer. Chrome extension that intercepts Twitter/LinkedIn/web bookmarks and pushes them to WikiLoop via API.
 
-3. **Knowl CLI** — the interface. `knowl status`, `knowl search`, `knowl ask`, `knowl brief`. One terminal command for everything.
+3. **Knowl CLI** (optional) — terminal commands: `knowl status`, `knowl search`, `knowl ask`, `knowl brief`.
 
 ## Architecture
 
@@ -28,52 +28,53 @@ raw/ ──── compile.py ──── wiki/
                   loop.py (commit if improved, reset if not)
 ```
 
-## WikiScore — The Key Idea
+## WikiScore — The Differentiator
 
 ```
 WikiScore = Signal Coverage(0.35) + Trust Rate(0.35) + Answer Quality(0.30)
 ```
 
-**Signal Coverage** — are high-value sources compiled? An Anthropic doc weighs 3x a random tweet.
+**Signal Coverage** — are high-value sources compiled? A Databricks doc weighs 3x a random tweet.
 **Trust Rate** — have you read and validated compiled articles? Only you can mark `explored: true`.
-**Answer Quality** — rate answers after `knowl ask`. Your 1-5 ratings feed the score directly.
+**Answer Quality** — rate answers after asking questions. Your 1-5 ratings feed the score.
 
-Trust Rate starts at 0. This is honest. The wiki isn't useful until you've verified it.
+Trust Rate starts at 0. The wiki isn't useful until you've verified it. That's honest.
 
 ## Quick Start
 
 ```bash
 git clone https://github.com/pnjegan/wikiloop
-cd wikiloop
-pip install -r requirements.txt
-cp .env.example .env       # add your API key
-mkdir -p raw wiki logs
-echo -e "---\ncompiled: false\n---\n# Test\nSomething to remember." > raw/test.md
-python src/loop.py --once  # compile, score, commit-or-reset
-python src/cli.py ask "what do I know?"
-python src/cli.py score    # see WikiScore
+cd wikiloop && bash setup.sh
+# Add GROQ_API_KEY to .env (free at console.groq.com)
+python src/init.py                    # wizard: name + domain + provider
+python src/loop.py --once             # compile first batch
+python src/cli.py ask "your question" # ask + rate
+```
+
+## Add Any Domain
+
+```bash
+python src/cli.py domain add --url https://docs.snowflake.com/llms.txt
+python src/crawl_sources.py snowflake
+python src/loop.py --once
 ```
 
 ## BYOAI — Change One Line
 
-```json
-{ "llm": { "provider": "groq" } }
-```
+`wiki.config.json`: `{ "llm": { "provider": "groq" } }`
 
-Supported: OpenRouter, Groq (free), AWS Bedrock, Google VertexAI, OpenAI.
+Supported: Groq (free) · OpenRouter · AWS Bedrock · VertexAI · OpenAI.
 
 ## What To Build Next
 
 Three open problems for contributors:
 
-1. **Retroactive triage** — 2,729 bookmarks with signalScore=0. Run the LLM tagger on existing bookmarks to separate gold from noise.
+1. **The outer loop** — `question.py` generates gap questions, `curate.py` searches the web for answers, then `compile.py` processes them. This makes the wiki self-expanding.
 
-2. **Autonomous gap filling** — `curate.py` and `question.py` exist but aren't wired into the loop. The system should discover its own gaps and search for sources to fill them.
+2. **Retroactive triage** — existing bookmarks have no quality score. Run the LLM tagger on them to separate gold from noise before compilation.
 
-3. **Weekly recommendation engine** — use WikiScore gaps + unread bookmarks + SM-2 review history to generate one specific learning recommendation every Sunday.
+3. **Weekly recommendation engine** — use WikiScore gaps + unread bookmarks to generate one specific learning recommendation every week.
 
 ## Credits
 
-Inspired by [@karpathy](https://x.com/karpathy)'s autoresearch and LLM wiki ideas.
-[FieldTheory](https://fieldtheory.ai) by Andrew Farah for bookmark sync.
-[Arivu](https://github.com/glnarayanan/arivu) for spaced repetition inspiration.
+[@karpathy](https://x.com/karpathy) for the autoresearch idea. [FieldTheory](https://fieldtheory.ai) for bookmark sync. [Arivu](https://github.com/glnarayanan/arivu) for spaced repetition.
