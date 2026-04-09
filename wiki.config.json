@@ -1,17 +1,29 @@
 {
-  "_comment": "WikiLoop domain configuration. Domain is config, not code.",
-  "domain": "CCAF Exam Preparation",
-  "description": "Claude Certified Architect Foundations exam prep \u2014 all 5 domains",
+  "_comment": "WikiLoop configuration. Domain is config, not code.",
+  "wiki_name": "My Knowledge Base",
+  "wiki_description": "A self-improving wiki compiled from your docs and bookmarks",
+
+  "domains": [
+    {
+      "id": "anthropic",
+      "name": "Anthropic / Claude",
+      "enabled": true,
+      "source_type": "llms_txt",
+      "source_url": "https://platform.claude.com/llms.txt",
+      "url_filters": ["/build-with-claude/", "/claude-code/", "/agents-and-tools/", "/agent-sdk/"],
+      "weight": 3.0,
+      "description": "Official Anthropic docs"
+    }
+  ],
+
   "llm": {
     "provider": "openrouter",
     "model": "anthropic/claude-sonnet-4-5",
     "api_key_env": "OPENROUTER_API_KEY",
     "base_url": "https://openrouter.ai/api/v1",
-
     "fallback_provider": "groq",
     "fallback_model": "llama-3.3-70b-versatile",
     "fallback_api_key_env": "GROQ_API_KEY",
-
     "providers": {
       "openrouter": {
         "base_url": "https://openrouter.ai/api/v1",
@@ -41,67 +53,34 @@
       }
     }
   },
-  "canonical_concepts": [
-    "agentic-loop",
-    "tool-design",
-    "MCP",
-    "prompt-engineering",
-    "context-management",
-    "multi-agent",
-    "hooks",
-    "subagents",
-    "prompt-caching",
-    "streaming",
-    "constitutional-ai",
-    "RAG",
-    "fine-tuning",
-    "evaluations",
-    "model-spec",
-    "chain-of-thought",
-    "xml-prompting",
-    "slash-commands",
-    "claude-code-memory"
-  ],
-  "scorer_weights_v2": {
-    "_note": "WikiScore v2 formula — hardcoded in score.py for safety",
-    "signal_coverage": 0.35,
-    "trust_rate": 0.35,
-    "answer_quality": 0.30
+
+  "scorer": {
+    "weights": {
+      "signal_coverage": 0.35,
+      "trust_rate": 0.35,
+      "answer_quality": 0.30
+    },
+    "source_weights": {
+      "llms_txt": 3.0,
+      "sitemap": 2.0,
+      "manual": 2.5,
+      "field_note": 2.5,
+      "bookmark": 1.0,
+      "bookmarkbrain-high": 2.0,
+      "bookmarkbrain-medium": 1.0,
+      "bookmarkbrain-low": 0.2,
+      "default": 1.0
+    }
   },
-  "source_weights": {
-    "llms_txt": 3.0,
-    "field-note": 2.5,
-    "bookmarkbrain-high": 2.0,
-    "bookmarkbrain-medium": 1.0,
-    "bookmarkbrain-low": 0.2,
-    "manual": 1.5,
-    "default": 1.0
-  },
-  "curate_weights": {
-    "relevance": 0.4,
-    "novelty": 0.35,
-    "quality": 0.25
-  },
-  "curate_threshold": 0.65,
-  "test_queries": [
-    "What is the agentic loop and how does it work in Claude?",
-    "How do you design tools for Claude to use effectively?",
-    "What is MCP and how does it differ from regular tool use?",
-    "What are the five domains of the CCAF exam?",
-    "How does prompt caching reduce costs in production systems?",
-    "What is the difference between subagents and orchestrators?",
-    "How do hooks work in Claude Code?",
-    "What is context management and why does it matter at scale?",
-    "What is CLAUDE.md and how does it control Claude Code behaviour?",
-    "How does chain of thought prompting improve Claude reasoning?",
-    "What is Constitutional AI and how does it shape Claude values?",
-    "What are slash commands in Claude Code and how do you create them?"
-  ],
+
+  "test_queries": [],
+
   "schedules": {
     "loop_cron": "0 2 * * *",
     "heal_cron": "0 3 * * 0",
     "forget_cron": "0 4 * * 0"
   },
+
   "thresholds": {
     "archive_staleness": 0.75,
     "review_staleness": 0.5,
@@ -110,27 +89,6 @@
     "index_max_tokens": 4000,
     "max_iterations": 20
   },
-  "domain_routing": {
-    "claude": "https://docs.anthropic.com/en/docs",
-    "mcp": "https://docs.anthropic.com/en/docs/mcp",
-    "slash command": "https://docs.anthropic.com/en/docs/claude-code/slash-commands",
-    "constitutional": "https://www.anthropic.com/research/constitutional-ai",
-    "kafka": "https://docs.confluent.io",
-    "flink": "https://nightlies.apache.org/flink/flink-docs-stable"
-  },
-  "dry_run": false,
-  "_build_order": [
-    "1. llm.py       \u2014 LLM interface (one function, swappable)",
-    "2. ingest.py    \u2014 file to markdown converter",
-    "3. compile.py   \u2014 LLM writes wiki article",
-    "4. index.py     \u2014 LLM maintains backlink graph",
-    "5. score.py     \u2014 locked independent judge",
-    "6. loop.py      \u2014 autoresearch orchestrator",
-    "7. cli.py       \u2014 shared tool layer",
-    "8. heal.py      \u2014 cross-reference healer",
-    "9. forget.py    \u2014 pruning engine",
-    "10. curate.py   \u2014 quality gate",
-    "11. output.py   \u2014 output renderer",
-    "12. question.py \u2014 research question generator"
-  ]
+
+  "dry_run": false
 }
