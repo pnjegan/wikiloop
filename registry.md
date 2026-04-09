@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/people/matt-claude-skills.md](wiki/people/matt-claude-skills.md) — Community-created collection of practical Claude skills by Matt that gained social media attention | concepts: skill-authoring, agent-skills, claude-code | confidence: 0.78
+- [wiki/concepts/invit-dividend-income-strategy.md](wiki/concepts/invit-dividend-income-strategy.md) — InvIT dividend income strategy as alternative to fixed deposits for higher yield income generation | concepts: invit-dividend-income-strategy | confidence: 0.85

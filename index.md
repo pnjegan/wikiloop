@@ -50,6 +50,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -97,6 +99,9 @@
 
 
 ## Edges
+- invit-dividend-income-strategy → infrastructure-investment-trusts [REQUIRES]
+- invit-dividend-income-strategy → dividend-income-investing [EXTENDS]
+- invit-dividend-income-strategy → fixed-deposit-alternatives [EXTENDS]
 - skill-authoring → agent-skills [REQUIRES]
 - skill-authoring → claude-code [EXTENDS]
 - mattress-selection-for-back-pain → spinal-alignment [REQUIRES]
@@ -703,6 +708,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- infrastructure-investment-trusts
+- dividend-income-investing
+- fixed-deposit-alternatives
+- reit-vs-invit-comparison
+- infrastructure-asset-valuation
 - community-skills
 - practical-ai-applications
 - video-based-ai-education
