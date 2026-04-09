@@ -82,6 +82,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -161,6 +163,9 @@
 
 
 ## Edges
+- flexi-cap-funds → indian-equity-markets [REQUIRES]
+- portfolio-overlap → risk-management [ENABLES]
+- fund-manager-consensus → stock-selection [INDICATES]
 - educational-content-length-challenge → ai-education [CONTRASTS]
 - educational-content-length-challenge → habit-formation [REQUIRES]
 - claude-skills-stock-analysis → skill-authoring [REQUIRES]
@@ -855,6 +860,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- mutual-fund-overlap-analysis
+- fund-categorization-norms
 - film-criticism
 - content-ratings
 - streaming-distribution

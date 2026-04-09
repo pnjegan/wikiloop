@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/mature-audience-cinema.md](wiki/concepts/mature-audience-cinema.md) — films specifically created for adult viewers featuring explicit content, complex themes, or sophisticated narratives requiring emotional maturity | concepts: mature-audience-cinema | confidence: 0.88
+- [wiki/papers/flexi-cap-fund-common-holdings-analysis.md](wiki/papers/flexi-cap-fund-common-holdings-analysis.md) — Analysis of overlapping stock holdings across India's top flexi cap mutual funds revealing fund manager consensus patterns | concepts: flexi-cap-funds, portfolio-overlap, fund-manager-consensus, indian-mutual-funds | confidence: 0.85
