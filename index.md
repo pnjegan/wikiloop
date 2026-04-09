@@ -49,6 +49,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -95,6 +97,8 @@
 
 
 ## Edges
+- skill-authoring → agent-skills [REQUIRES]
+- skill-authoring → claude-code [EXTENDS]
 - mattress-selection-for-back-pain → spinal-alignment [REQUIRES]
 - mattress-selection-for-back-pain → back-pain-management [EXTENDS]
 - orthopedic-sleep-medicine → mattress-selection-for-back-pain [EXTENDS]
@@ -699,6 +703,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- community-skills
+- practical-ai-applications
+- video-based-ai-education
+- social-media-amplification
+- user-generated-content
 - sleep-ergonomics
 - chronic-pain-management
 - tamil-medical-practices
