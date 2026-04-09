@@ -64,6 +64,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -125,6 +127,11 @@
 
 
 ## Edges
+- rag-observability → rag [EXTENDS]
+- rag-observability → observability [EXTENDS]
+- rag-observability → debugging [REQUIRES]
+- rag-observability → monitoring [EXTENDS]
+- rag-observability → tracing [EXTENDS]
 - freebuff → claude-code [CONTRASTS]
 - regional-ai-adoption → claude-code [EXTENDS]
 - regional-ai-adoption → ai-education [REQUIRES]
@@ -769,6 +776,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- data-drift
+- production-ai-systems
+- hallucination-detection
+- embedding-model-monitoring
 - freebuff
 - ai-coding-assistants
 - performance-optimization

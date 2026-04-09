@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/papers/freebuff-coding-agent.md](wiki/papers/freebuff-coding-agent.md) — Free coding agent claiming 10x speed advantage over Claude Code, distributed via npm | concepts: claude-code | confidence: 0.75
+- [wiki/concepts/rag-observability.md](wiki/concepts/rag-observability.md) — Monitoring, tracing, and debugging practices for production RAG systems to understand behavior and maintain performance | concepts: rag, observability, debugging, monitoring, tracing | confidence: 0.95

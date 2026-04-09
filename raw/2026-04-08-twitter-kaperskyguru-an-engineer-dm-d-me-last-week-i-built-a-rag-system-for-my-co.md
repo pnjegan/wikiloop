@@ -8,7 +8,8 @@ tags: [ai, coding, business]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:05:55.764508+00:00
 ---
 
 # An engineer DM'd me last week.
