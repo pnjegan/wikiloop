@@ -55,6 +55,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -107,6 +109,7 @@
 
 
 ## Edges
+- hasantoxr-anthropic-curriculum-announcement → ai-education [EXTENDS]
 - claude-skills-development-guide → skill-authoring [EXTENDS]
 - claude-skills-development-guide → model-context-protocol [REQUIRES]
 - claude-skills-development-guide → prompt-engineering [CONTRASTS]
@@ -728,6 +731,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- anthropic-educational-initiatives
+- free-ai-learning
+- ai-education-democratization
 - skill-architecture
 - instruction-design-patterns
 - meditation-techniques

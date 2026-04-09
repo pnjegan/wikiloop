@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-skills-development-guide.md](wiki/concepts/claude-skills-development-guide.md) — Anthropic's 32-page guide for building Claude Skills - reusable AI capabilities | concepts: claude-skills-development-guide, skill-authoring, model-context-protocol, prompt-engineering, tool-design | confidence: 0.85
+- [wiki/people/hasantoxr-anthropic-curriculum-announcement.md](wiki/people/hasantoxr-anthropic-curriculum-announcement.md) — Social media announcement of Anthropic's free AI curriculum release with no barriers to entry | concepts: ai-education | confidence: 0.75

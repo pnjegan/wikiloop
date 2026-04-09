@@ -8,7 +8,8 @@ tags: [ai, news]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:03:19.333902+00:00
 ---
 
 # BREAKING: Anthropic just quietly built the most complete free AI curriculum in t
