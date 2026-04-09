@@ -66,6 +66,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -129,6 +131,9 @@
 
 
 ## Edges
+- ai-training-monetization → digital-labor [EXTENDS]
+- ai-training-monetization → human-in-the-loop [REQUIRES]
+- ai-training-monetization → rlhf [ENABLES]
 - claude-code-subscription-troubleshooting → claude-code [EXTENDS]
 - claude-code-subscription-troubleshooting → subscription-management [REQUIRES]
 - rag-observability → rag [EXTENDS]
@@ -780,6 +785,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- platform-economics
+- ai-labor-standards
+- training-data-quality
 - subscription-management
 - authentication-troubleshooting
 - claude-max-subscription

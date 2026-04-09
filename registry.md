@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-code-subscription-troubleshooting.md](wiki/concepts/claude-code-subscription-troubleshooting.md) — troubleshooting subscription display and feature access issues in Claude Code | concepts: claude-code-subscription-troubleshooting, claude-code, subscription-management | confidence: 0.75
+- [wiki/concepts/ai-training-monetization.md](wiki/concepts/ai-training-monetization.md) — Emerging platforms paying individuals up to $2K/month for AI training participation | concepts: ai-training-monetization, digital-labor, human-in-the-loop, rlhf | confidence: 0.85
