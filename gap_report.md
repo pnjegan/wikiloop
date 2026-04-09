@@ -1,11 +1,11 @@
 # Gap Report
-Generated: 2026-04-09T02:00:03.246433+00:00
+Generated: 2026-04-09T02:06:06.233985+00:00
 ## Unanswered or Weak Queries
 All test queries are well-covered.
 
 ## All Queries
 - ✓ 0.95 — What is the agentic loop and how does it work in Claude?
-- ✓ 0.85 — How do you design tools for Claude to use effectively?
+- ✓ 0.80 — How do you design tools for Claude to use effectively?
 - ✓ 0.90 — What is MCP and how does it differ from regular tool use?
 - ✓ 0.95 — What are the five domains of the CCAF exam?
 - ✓ 0.90 — How does prompt caching reduce costs in production systems?
