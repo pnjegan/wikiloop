@@ -1,10 +1,31 @@
-# WikiLoop .gitignore
-results.tsv
+# Personal data (regenerated per user)
+wiki/
+raw/
+.data/
+index.md
+registry.md
+ratings.json
+score.json
 score_cache.json
+gap_report.md
+heal_report.md
+forget_report.md
+questions.md
+questions_history.md
+results.tsv
+crawl_report.md
+curate_rejected.md
+MEMORY.md
+
+# Secrets
 .env
+
+# Runtime
+logs/
 __pycache__/
 *.pyc
-logs/*.log
-logs/*.log.*
-crawl_report.md
 .DS_Store
+
+# IDE
+.vscode/
+.idea/
