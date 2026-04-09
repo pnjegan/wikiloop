@@ -51,6 +51,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -99,6 +101,9 @@
 
 
 ## Edges
+- dynamic-sip-optimization → systematic-investment-planning [EXTENDS]
+- dynamic-sip-optimization → wealth-creation-strategies [EXTENDS]
+- dynamic-sip-optimization → indian-investment-behavior [CONTRASTS]
 - invit-dividend-income-strategy → infrastructure-investment-trusts [REQUIRES]
 - invit-dividend-income-strategy → dividend-income-investing [EXTENDS]
 - invit-dividend-income-strategy → fixed-deposit-alternatives [EXTENDS]
@@ -708,6 +713,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- step-up-sips
+- rupee-cost-averaging
+- investment-behavioral-psychology
+- inflation-protection-investing
 - infrastructure-investment-trusts
 - dividend-income-investing
 - fixed-deposit-alternatives
