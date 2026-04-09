@@ -62,10 +62,11 @@
     "slash-commands",
     "claude-code-memory"
   ],
-  "scorer_weights": {
-    "coverage": 0.4,
-    "consistency": 0.35,
-    "gap": 0.25
+  "scorer_weights_v2": {
+    "_note": "WikiScore v2 formula — hardcoded in score.py for safety",
+    "signal_coverage": 0.35,
+    "trust_rate": 0.35,
+    "answer_quality": 0.30
   },
   "source_weights": {
     "llms_txt": 3.0,
