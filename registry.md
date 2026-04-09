@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/people/maheshcr.md](wiki/people/maheshcr.md) — AI researcher who trained a small language model on Sri Aurobindo's complete works using automated experimentation on consumer hardware | concepts: maheshcr, sri-aurobindo-language-model, automated-experimentation, domain-specific-training, philosophical-ai | confidence: 0.85
+- [wiki/concepts/chronic-stress-body-signals.md](wiki/concepts/chronic-stress-body-signals.md) — Physical manifestations indicating need for stress reset, starting with unconscious jaw clenching | concepts: chronic-stress-body-signals, jaw-clenching, stress-management, somatic-stress-responses | confidence: 0.75

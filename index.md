@@ -68,6 +68,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -133,6 +135,9 @@
 
 
 ## Edges
+- chronic-stress-body-signals → stress-management [REQUIRES]
+- jaw-clenching → chronic-stress-body-signals [EXTENDS]
+- chronic-stress-body-signals → somatic-stress-responses [EXTENDS]
 - maheshcr → andrej-karpathy [CITES]
 - sri-aurobindo-language-model → automated-experimentation [REQUIRES]
 - domain-specific-training → philosophical-ai [ENABLES]
@@ -791,6 +796,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- body-awareness-practices
+- nervous-system-regulation
+- tmj-disorders
+- sympathetic-nervous-system
+- hypervigilance
 - sri-aurobindo
 - autoresearch-pattern
 - laptop-based-training
