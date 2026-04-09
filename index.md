@@ -73,6 +73,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -143,6 +145,10 @@
 
 
 ## Edges
+- minimal-daily-fitness → bodyweight-exercises [REQUIRES]
+- minimal-daily-fitness → breath-work [EXTENDS]
+- minimal-daily-fitness → habit-formation [REQUIRES]
+- time-efficient-fitness → minimal-daily-fitness [EXTENDS]
 - meta-prompts → prompt-engineering [EXTENDS]
 - meta-prompts → claude-code [ENABLES]
 - meta-prompts → skill-authoring [ENABLES]
@@ -814,6 +820,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- bodyweight-exercises
+- time-efficient-fitness
+- habit-formation
 - recursive-ai-workflows
 - prompt-template-design
 - convex
