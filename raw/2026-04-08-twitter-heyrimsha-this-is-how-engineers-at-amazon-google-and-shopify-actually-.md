@@ -8,7 +8,8 @@ tags: [ai, coding]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:05:02.544695+00:00
 ---
 
 #  This is how engineers at Amazon, Google, and Shopify actually use Claude Code.

@@ -61,6 +61,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -119,6 +121,9 @@
 
 
 ## Edges
+- gsd-get-shit-done → context-rot [CONTRASTS]
+- gsd-get-shit-done → claude-code [EXTENDS]
+- gsd-get-shit-done → context-management [REQUIRES]
 - automatic-ai-skill-improvement → andrej-karpathy [CITES]
 - automatic-ai-skill-improvement → prompt-engineering [EXTENDS]
 - automatic-ai-skill-improvement → ai-education [EXTENDS]
@@ -757,6 +762,7 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- enterprise-development-anti-patterns
 - prompt-reliability-metrics
 - systematic-failure-analysis
 - vulnerability-scanning
