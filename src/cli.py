@@ -548,6 +548,100 @@ def _cmd_config(args: list[str]) -> None:
             print("Config saved but provider may not work. Check your API key.")
 
 
+def _cmd_domain(args: list[str]) -> None:
+    """Handle: cli.py domain list|add|remove|enable|disable"""
+    config_path = WIKILOOP_ROOT / 'wiki.config.json'
+    with open(config_path) as f:
+        cfg = json.load(f)
+    domains = cfg.get('domains', [])
+
+    if not args or args[0] == 'list':
+        print("Domains in wiki.config.json:\n")
+        for d in domains:
+            enabled = 'Y' if d.get('enabled', True) else 'N'
+            marker = 'on' if enabled == 'Y' else 'off'
+            print(f"  [{marker:3s}] {d['id']:15s} {d.get('source_type','?'):10s} "
+                  f"{d.get('source_url','(manual)'):50s} weight:{d.get('weight',1.0)}")
+        if not domains:
+            print("  (no domains configured)")
+            print("\n  Add one: python src/cli.py domain add --url https://docs.example.com/llms.txt")
+        return
+
+    action = args[0]
+
+    if action == 'add':
+        url = None
+        for i, a in enumerate(args):
+            if a == '--url' and i + 1 < len(args):
+                url = args[i + 1]
+
+        if url:
+            # Auto-detect from URL
+            from urllib.parse import urlparse
+            parsed = urlparse(url)
+            domain_id = parsed.netloc.replace('www.', '').split('.')[0]
+            if 'llms.txt' in url:
+                source_type = 'llms_txt'
+            elif 'sitemap' in url:
+                source_type = 'sitemap'
+            else:
+                source_type = 'manual'
+
+            # Check URL
+            print(f"Checking {url}...")
+            try:
+                import requests
+                resp = requests.get(url, timeout=15)
+                resp.raise_for_status()
+                import re as _re
+                url_count = len(_re.findall(r'https?://[^\s)<]+', resp.text))
+                print(f"Found {url_count} URLs at {parsed.netloc}")
+            except Exception as e:
+                print(f"Warning: could not fetch {url} — {e}")
+                url_count = 0
+
+            new_domain = {
+                'id': domain_id,
+                'name': parsed.netloc,
+                'enabled': True,
+                'source_type': source_type,
+                'source_url': url,
+                'url_filters': [],
+                'weight': 2.0,
+                'description': f'Docs from {parsed.netloc}',
+            }
+            cfg['domains'].append(new_domain)
+            with open(config_path, 'w') as f:
+                json.dump(cfg, f, indent=2)
+            print(f"\nDomain added: {domain_id}")
+            print(f"Run: python src/crawl_sources.py {domain_id} --dry-run")
+        else:
+            print("Usage: python src/cli.py domain add --url https://docs.example.com/llms.txt")
+        return
+
+    if action == 'remove' and len(args) > 1:
+        target = args[1]
+        cfg['domains'] = [d for d in domains if d['id'] != target]
+        with open(config_path, 'w') as f:
+            json.dump(cfg, f, indent=2)
+        print(f"Removed domain: {target}")
+        return
+
+    if action in ('enable', 'disable') and len(args) > 1:
+        target = args[1]
+        for d in cfg['domains']:
+            if d['id'] == target:
+                d['enabled'] = (action == 'enable')
+                with open(config_path, 'w') as f:
+                    json.dump(cfg, f, indent=2)
+                print(f"Domain {target}: {action}d")
+                return
+        print(f"Domain not found: {target}")
+        return
+
+    print("Usage: cli.py domain list|add|remove|enable|disable")
+
+
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Usage: python src/cli.py <command> [args]")
@@ -558,6 +652,8 @@ if __name__ == "__main__":
         print("  score             Show current WikiScore")
         print("  config --show     Show LLM provider configuration")
         print("  config --provider <name>  Switch LLM provider")
+        print("  domain list       Show configured domains")
+        print("  domain add --url <URL>  Add a documentation domain")
         sys.exit(0)
 
     cmd = sys.argv[1].lower()
@@ -573,6 +669,8 @@ if __name__ == "__main__":
         _cmd_score(cmd_args)
     elif cmd == 'config':
         _cmd_config(cmd_args)
+    elif cmd == 'domain':
+        _cmd_domain(cmd_args)
     else:
         print(f"Unknown command: {cmd}")
-        print("Available: search, ask, read, score")
+        print("Available: search, ask, read, score, config, domain")
