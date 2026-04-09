@@ -70,6 +70,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -137,6 +139,8 @@
 
 
 ## Edges
+- open-source-alternatives → cost-optimization [ENABLES]
+- open-source-alternatives → vendor-independence [ENABLES]
 - ai-data-science-career-path → rag [REQUIRES]
 - ai-data-science-career-path → agentic-workflows [REQUIRES]
 - chronic-stress-body-signals → stress-management [REQUIRES]
@@ -800,6 +804,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- software-evaluation-frameworks
+- total-cost-of-ownership
 - langraph
 - portfolio-development
 - body-awareness-practices
