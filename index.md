@@ -72,6 +72,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -141,6 +143,10 @@
 
 
 ## Edges
+- meta-prompts → prompt-engineering [EXTENDS]
+- meta-prompts → claude-code [ENABLES]
+- meta-prompts → skill-authoring [ENABLES]
+- meta-prompts → recursive-ai-workflows [REQUIRES]
 - modern-tech-stack-recommendations → cost-optimization [REQUIRES]
 - modern-tech-stack-recommendations → vendor-independence [ENABLES]
 - open-source-alternatives → cost-optimization [ENABLES]
@@ -808,6 +814,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- recursive-ai-workflows
+- prompt-template-design
 - convex
 - neon-database
 - better-auth

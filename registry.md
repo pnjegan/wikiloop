@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/modern-tech-stack-recommendations.md](wiki/concepts/modern-tech-stack-recommendations.md) — Opinionated guide prioritizing cost-effective alternatives to established tech solutions like Supabase, Clerk, and AWS S3 | concepts: modern-tech-stack-recommendations, cost-optimization, vendor-independence | confidence: 0.85
+- [wiki/concepts/meta-prompts.md](wiki/concepts/meta-prompts.md) — Prompts that instruct AI systems to create other prompts, skills, commands, or agents recursively | concepts: meta-prompts, prompt-engineering, claude-code, skill-authoring | confidence: 0.95
