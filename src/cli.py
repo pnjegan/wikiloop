@@ -407,11 +407,19 @@ def _save_rating(query: str, rating: int, article_path: str) -> None:
 
 
 def _cmd_ask(args: list[str]) -> None:
-    """Handle: cli.py ask <question> — search + show best answer + rate."""
-    if not args:
+    """Handle: cli.py ask <question> — search + show best answer + rate.
+    Supports --stdin flag to read question from stdin (for safe subprocess calls)."""
+    if '--stdin' in args:
+        import sys as _sys
+        query = _sys.stdin.read().strip()
+        if not query:
+            print("No question received on stdin")
+            return
+    elif not args:
         print("Usage: python src/cli.py ask <question>")
         return
-    query = ' '.join(args)
+    else:
+        query = ' '.join(args)
     results = search(query, top_k=3)
     if not results:
         print(f"No articles found for: \"{query}\"")
