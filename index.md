@@ -58,6 +58,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -113,6 +115,8 @@
 
 
 ## Edges
+- context-engineering → prompt-engineering [EXTENDS]
+- context-engineering → context-management [REQUIRES]
 - computer-use-tool → autonomous-desktop-interaction [ENABLES]
 - computer-use-tool → tool-design [EXTENDS]
 - autonomous-desktop-interaction → autonomous-systems [EXTENDS]
@@ -741,6 +745,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- context-stack-architecture
+- conversation-design
+- system-architecture
 - anthropic
 - chatbot-evolution
 - ui-automation
