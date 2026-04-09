@@ -46,6 +46,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -89,6 +91,9 @@
 
 
 ## Edges
+- multi-agent-bug-hunting → adversarial-collaboration [REQUIRES]
+- multi-agent-bug-hunting → systematic-testing [EXTENDS]
+- multi-agent-bug-hunting → prompt-engineering [REQUIRES]
 - claude-code-performance-optimization → claude-code [EXTENDS]
 - claude-code-performance-optimization → performance-benchmarking [REQUIRES]
 - grep-based-search → semantic-search [CONTRASTS]
@@ -684,6 +689,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- agent-role-design
+- adversarial-validation
+- context-reset-patterns
+- multi-agent-workflows
 - hidden-settings
 - performance-tuning
 - hiring-differentiation

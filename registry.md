@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/syntheses/claude-code-performance-optimization.md](wiki/syntheses/claude-code-performance-optimization.md) — Hidden Claude Code performance settings enable 600x speed improvements over default grep-based search | concepts: claude-code-performance-optimization, grep-based-search, semantic-search, code-indexing | confidence: 0.85
+- [wiki/concepts/multi-agent-bug-hunting.md](wiki/concepts/multi-agent-bug-hunting.md) — Systematic software bug discovery using Hunter, Skeptic, and Referee agents with adversarial collaboration | concepts: multi-agent-bug-hunting, adversarial-collaboration, systematic-testing | confidence: 0.95

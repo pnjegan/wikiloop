@@ -8,7 +8,8 @@ tags: [ai, fitness]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:00:33.428475+00:00
 ---
 
 # I applied @systematicls's method to find bugs using 3 different agents (Hunter A
