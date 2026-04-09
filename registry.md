@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/breath-work.md](wiki/concepts/breath-work.md) — Conscious breathing practices for mental, emotional, and physical well-being through intentional manipulation of breathing patterns | concepts: breath-work, stress-management, wellness-practices, mindfulness | confidence: 0.85
+- [wiki/concepts/claude-skills-development-guide.md](wiki/concepts/claude-skills-development-guide.md) — Anthropic's 32-page guide for building Claude Skills - reusable AI capabilities | concepts: claude-skills-development-guide, skill-authoring, model-context-protocol, prompt-engineering, tool-design | confidence: 0.85

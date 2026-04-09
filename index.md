@@ -54,6 +54,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -105,6 +107,10 @@
 
 
 ## Edges
+- claude-skills-development-guide → skill-authoring [EXTENDS]
+- claude-skills-development-guide → model-context-protocol [REQUIRES]
+- claude-skills-development-guide → prompt-engineering [CONTRASTS]
+- claude-skills-development-guide → tool-design [EXTENDS]
 - breath-work → stress-management [ENABLES]
 - breath-work → wellness-practices [EXTENDS]
 - breath-work → mindfulness [EXTENDS]
@@ -722,6 +728,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- skill-architecture
+- instruction-design-patterns
 - meditation-techniques
 - anxiety-management
 - yoga-practices
