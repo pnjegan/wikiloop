@@ -83,6 +83,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -163,6 +165,10 @@
 
 
 ## Edges
+- evaluation-driven-development → ai-assisted-programming [EXTENDS]
+- evaluation-driven-development → specification-first-development [REQUIRES]
+- evaluation-driven-development → automated-code-generation [ENABLES]
+- evaluation-driven-development → testing-validation [EXTENDS]
 - flexi-cap-funds → indian-equity-markets [REQUIRES]
 - portfolio-overlap → risk-management [ENABLES]
 - fund-manager-consensus → stock-selection [INDICATES]
@@ -860,6 +866,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- specification-languages
+- eval-frameworks
+- ai-human-collaboration-tools
+- declarative-programming
+- developer-experience-optimization
 - mutual-fund-overlap-analysis
 - fund-categorization-norms
 - film-criticism

@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/papers/flexi-cap-fund-common-holdings-analysis.md](wiki/papers/flexi-cap-fund-common-holdings-analysis.md) — Analysis of overlapping stock holdings across India's top flexi cap mutual funds revealing fund manager consensus patterns | concepts: flexi-cap-funds, portfolio-overlap, fund-manager-consensus, indian-mutual-funds | confidence: 0.85
+- [wiki/concepts/evaluation-driven-development.md](wiki/concepts/evaluation-driven-development.md) — Paradigm where programmers write specs, tests, and evals while AI generates implementation code | concepts: evaluation-driven-development, ai-assisted-programming, specification-first-development, automated-code-generation | confidence: 0.94
