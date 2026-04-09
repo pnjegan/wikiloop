@@ -74,6 +74,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -145,6 +147,9 @@
 
 
 ## Edges
+- constipation-management → gut-health-supplements [REQUIRES]
+- constipation-management → probiotics [REQUIRES]
+- constipation-management → digestive-health [EXTENDS]
 - minimal-daily-fitness → bodyweight-exercises [REQUIRES]
 - minimal-daily-fitness → breath-work [EXTENDS]
 - minimal-daily-fitness → habit-formation [REQUIRES]
@@ -820,6 +825,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- low-fodmap-diet
+- digestive-health
+- microbiome-testing
+- functional-medicine-approach
 - bodyweight-exercises
 - time-efficient-fitness
 - habit-formation
