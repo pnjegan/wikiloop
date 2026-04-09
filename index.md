@@ -80,6 +80,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -851,6 +853,12 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- fragrance-research
+- product-recommendations
+- value-alternatives
+- consumer-product-research
+- fragrance-market-analysis
+- personal-care-recommendations
 - attention-span
 - tutorial-completion-rates
 - cognitive-load-management

@@ -8,7 +8,8 @@ tags: []
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:04:43.032255+00:00
 ---
 
 # Okay intha costly manam eda kontam bhai
