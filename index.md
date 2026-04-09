@@ -75,6 +75,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -147,6 +149,9 @@
 
 
 ## Edges
+- stock-picks → indian-equity-markets [REQUIRES]
+- stock-picks → sector-diversification [EXTENDS]
+- long-term-investing → stock-picks [REQUIRES]
 - constipation-management → gut-health-supplements [REQUIRES]
 - constipation-management → probiotics [REQUIRES]
 - constipation-management → digestive-health [EXTENDS]
@@ -825,6 +830,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- market-cap-analysis
+- sector-rotation-strategies
+- social-media-investment-analysis
 - low-fodmap-diet
 - digestive-health
 - microbiome-testing

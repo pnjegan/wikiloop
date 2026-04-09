@@ -8,7 +8,8 @@ tags: [finance, stocks]
 signal_score: 4
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:03:18.152950+00:00
 ---
 
 # My bets are on 
