@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/context-engineering.md](wiki/concepts/context-engineering.md) — Advanced technique for managing AI model context stacks used by major AI companies | concepts: context-engineering, prompt-engineering, context-management | confidence: 0.85
+- [wiki/tools/shannon-autonomous-ai-hacker.md](wiki/tools/shannon-autonomous-ai-hacker.md) — Shannon autonomous AI hacker performs active vulnerability exploitation rather than passive scanning | concepts: shannon-autonomous-ai-hacker, active-vulnerability-exploitation, autonomous-security-testing, ai-security-tools | confidence: 0.91

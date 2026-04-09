@@ -59,6 +59,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -115,6 +117,10 @@
 
 
 ## Edges
+- shannon-autonomous-ai-hacker → autonomous-systems [EXTENDS]
+- shannon-autonomous-ai-hacker → security-protocols [CONTRASTS]
+- active-vulnerability-exploitation → vulnerability-scanning [CONTRASTS]
+- autonomous-security-testing → penetration-testing [EXTENDS]
 - context-engineering → prompt-engineering [EXTENDS]
 - context-engineering → context-management [REQUIRES]
 - computer-use-tool → autonomous-desktop-interaction [ENABLES]
@@ -745,6 +751,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- vulnerability-scanning
+- penetration-testing
+- dual-use-ai-tools
 - context-stack-architecture
 - conversation-design
 - system-architecture

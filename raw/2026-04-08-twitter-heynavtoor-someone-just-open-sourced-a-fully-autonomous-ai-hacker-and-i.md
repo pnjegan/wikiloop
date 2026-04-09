@@ -8,7 +8,8 @@ tags: [ai, tools]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:04:26.122846+00:00
 ---
 
 #  Someone just open sourced a fully autonomous AI hacker and it's terrifying.
