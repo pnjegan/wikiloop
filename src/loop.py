@@ -380,6 +380,24 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
         final_score = run_score_fast()
     update_memory(final_score, baseline.total, results)
 
+    # Append to score_history.json for trend sparkline
+    history_file = WIKILOOP_ROOT / 'score_history.json'
+    try:
+        history = json.loads(history_file.read_text()) if history_file.exists() else []
+    except Exception:
+        history = []
+    from datetime import date as _date
+    history.append({
+        'date': _date.today().isoformat(),
+        'total': round(final_score.total, 4),
+        'coverage': round(final_score.coverage, 4),
+        'trust_rate': round(final_score.trust_rate, 4),
+        'answer_quality': round(final_score.answer_quality, 4),
+    })
+    history = history[-90:]  # keep last 90 days
+    history_file.write_text(json.dumps(history, indent=2))
+    _logger.info('score_history | appended | total=%.4f', final_score.total)
+
     # Merge back to main (C2 fix)
     if not _DRY_RUN:
         any_kept = any(r.action == 'keep' for r in results)
