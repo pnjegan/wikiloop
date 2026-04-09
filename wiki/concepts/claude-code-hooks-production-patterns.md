@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Code Hooks: Production Patterns
 
 Claude Code hooks are user-defined commands that fire automatically at specific lifecycle points, transforming prompt-based suggestions into guaranteed execution patterns. They provide deterministic control over probabilistic AI behavior in production environments.

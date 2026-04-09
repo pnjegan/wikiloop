@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Claude Code Subscription Troubleshooting
 
 This article documents common issues and solutions for Claude Code subscription and feature access problems.

@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Adaptive Thinking
 
 Adaptive thinking is a feature that allows Claude to dynamically determine when and how much to use extended thinking based on the complexity of each request, without requiring manual token budget configuration.

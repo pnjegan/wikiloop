@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Adaptive Learning with AI
 
 A modern approach to accelerated learning that leverages AI tools to create personalized, compressed learning experiences instead of traditional lengthy courses.

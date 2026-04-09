@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Data Residency
 
 Data residency controls let you manage where your Claude API data is processed and stored through geographic controls. This is a key feature for organizations with compliance requirements around data sovereignty and geographic restrictions.

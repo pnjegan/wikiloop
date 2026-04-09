@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Anthropic Computer Use Feature Analysis
 
 Anthropic has introduced a significant new capability that allows Claude to interact directly with computer interfaces — seeing screens, clicking buttons, and sending messages without requiring plugins or extensions.

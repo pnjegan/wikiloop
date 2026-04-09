@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Minimal Daily Fitness
 
 A fitness philosophy that emphasizes short, consistent daily exercise sessions over intensive gym workouts. This approach focuses on sustainable habits that can be maintained long-term using minimal time and equipment.

@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Enterprise Agent Skills Governance
 
 Enterprise deployment of agent skills requires systematic governance, security review, and lifecycle management to ensure safe and effective organizational adoption. This framework addresses the unique challenges of deploying autonomous capabilities at organizational scale.

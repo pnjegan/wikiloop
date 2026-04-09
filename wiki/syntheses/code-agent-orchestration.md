@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Code Agent Orchestration: From Conductor to Orchestra
 
 ## Overview

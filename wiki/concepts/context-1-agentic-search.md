@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Context-1 Agentic Search Model
 
 Context-1 is a 20B parameter specialized agentic search model released by Chroma that operates as a retrieval subagent for multi-hop reasoning tasks. Rather than expanding context windows indefinitely, Context-1 represents a surgical approach to retrieval-augmented generation through specialized subagent architecture.

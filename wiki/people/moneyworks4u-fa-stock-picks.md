@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: source_summary
+---
+
 # MoneyWorks4U FA Stock Picks
 
 ## Overview

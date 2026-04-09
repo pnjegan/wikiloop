@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: source_summary
+---
+
 # Praneeth1002
 
 Twitter user who shares personal research and product recommendations, particularly in the fragrance/perfume space.

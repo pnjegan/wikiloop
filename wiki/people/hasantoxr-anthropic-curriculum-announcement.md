@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: source_summary
+---
+
 # HasanToxr Anthropic Curriculum Announcement
 
 HashanToxr announced via Twitter that Anthropic has released a comprehensive free AI curriculum without tuition, waitlists, or subscription requirements. The announcement highlights 10 free Anthropic courses designed to help users master AI in 2026.

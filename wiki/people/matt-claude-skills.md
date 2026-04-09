@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: source_summary
+---
+
 # Matt's Claude Skills Collection
 
 A collection of practical Claude skills shared by Matt, highlighted by eng_khairallah1 on Twitter for their everyday utility.

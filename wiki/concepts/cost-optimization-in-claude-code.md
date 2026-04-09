@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Cost Optimization in Claude Code
 
 Claude Code consumes tokens for each interaction, with costs varying based on codebase size, query complexity, and conversation length. The average cost is $6 per developer per day, with daily costs remaining below $12 for 90% of users. For team usage, Claude Code typically costs ~$100-200/developer per month with Sonnet 4.6, though there is large variance depending on usage patterns and automation.

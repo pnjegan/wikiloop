@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Tool Use
 
 Tool use is a fundamental capability in Claude that allows the AI to call functions defined by developers or provided by Anthropic. Claude autonomously decides when to call tools based on user requests and tool descriptions, enabling sophisticated agent behaviors.

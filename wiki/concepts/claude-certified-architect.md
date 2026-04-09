@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Certified Architect (CCA)
 
 The Claude Certified Architect (CCA) Foundations is Anthropic's first official technical certification program, launched on March 12, 2026. Unlike conceptual AI literacy badges, this is a proctored, architecture-level examination designed to verify that engineers can design and deploy production-grade Claude AI applications at enterprise scale.

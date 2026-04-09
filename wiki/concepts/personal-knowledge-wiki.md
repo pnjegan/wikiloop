@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Personal Knowledge Wiki
 
 A personal knowledge wiki is a structured compilation of an individual's entire inner and outer world into interconnected articles. Unlike traditional wikis that cover broad topics, a personal knowledge wiki focuses on one life and mind, creating what the creator describes as "a map of a mind."

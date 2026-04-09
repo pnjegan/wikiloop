@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: medium
+wiki_role: article
+---
+
 # CCAF Domain 5: Context Management
 
 CCAF exam domain covering context window resource management, prompt caching optimization, and strategic information disclosure patterns for efficient Claude usage at scale.

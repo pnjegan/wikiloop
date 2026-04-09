@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Token Limits and Context Windows
 
 Context windows represent both a technical constraint and a fundamental design parameter for LLM applications. Unlike traditional software where memory is essentially unlimited, LLMs have fixed-size attention mechanisms that can only process a specific number of tokens per interaction.

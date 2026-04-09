@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Prompt Caching
 
 Prompt caching optimizes API usage by allowing resuming from specific prefixes in prompts, significantly reducing processing time and costs for repetitive tasks or prompts with consistent elements.

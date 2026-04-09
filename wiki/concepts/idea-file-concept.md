@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: medium
+wiki_role: article
+---
+
 # Idea File Concept
 
 Andrej Karpathy introduced the concept of the "idea file" — a markdown document that describes what was built, why it was built, and how it works at a conceptual level, without being tied to any specific implementation. The idea file replaces the traditional repository as the primary unit of software distribution in the age of AI agents.

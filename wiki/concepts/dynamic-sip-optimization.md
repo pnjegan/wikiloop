@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Dynamic SIP Optimization
 
 Dynamic SIP (Systematic Investment Plan) optimization refers to the practice of regularly adjusting SIP amounts rather than maintaining a fixed contribution throughout the investment period. This approach contrasts with the common investor behavior of "set and forget" SIP investing.

@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: medium
+wiki_role: article
+---
+
 # CCAF Domain 2: Tool Design and MCP
 
 CCAF exam domain covering tool design principles, Model Context Protocol (MCP), and best practices for enabling reliable Claude-tool interactions. Represents 18% of the CCAF certification exam.

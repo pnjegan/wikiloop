@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Prompt Master Skill
 
 A Claude skill designed to write optimal prompts for AI tools on the first attempt, eliminating the need for iterative refinement and reducing wasted credits.

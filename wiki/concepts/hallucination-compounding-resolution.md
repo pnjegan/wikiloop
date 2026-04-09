@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: medium
+wiki_role: article
+---
+
 # Hallucination Compounding Resolution
 
 Any system where an LLM reads its own output and produces corrections faces a fundamental risk: hallucination compounding. If the correction process operates only on generated content without ground truth anchors, corrections to hallucinated content may introduce new hallucinations, and over many iterations, errors compound rather than diminish.

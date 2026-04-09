@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Context Engineering
 
 Context engineering is an advanced prompt engineering technique that involves managing and structuring the full context stack that an AI model uses, rather than focusing solely on individual prompts. This approach is reportedly used by engineers at major AI companies like OpenAI, Anthropic, and Google to achieve better results from language models.

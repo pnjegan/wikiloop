@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Autonomous Team Coordination
 
 A synthesis of AI-driven project management where AI agents independently manage tickets, coordinate work, and communicate with human team members.

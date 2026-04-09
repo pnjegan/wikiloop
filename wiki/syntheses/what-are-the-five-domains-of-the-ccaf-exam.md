@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # CCAF Exam Domains
 
 The Claude Certified Architect Foundations (CCAF) exam consists of five distinct domains that test comprehensive knowledge of Claude architecture and implementation. Each domain carries a specific weight and covers essential competencies for Claude architects.

@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: medium
+wiki_role: article
+---
+
 # Claude Agentic Loop
 
 The Claude agentic loop is the core iterative mechanism that enables autonomous tool use and multi-step problem solving in Claude's architecture. This loop represents a fundamental pattern in agentic AI systems where the agent continuously reads, decides, executes, and evaluates until a task is complete.

@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Model Selection
 
 Selecting the optimal Claude model for your application involves balancing three key considerations: capabilities, speed, and cost. This strategic decision affects both development efficiency and production performance.

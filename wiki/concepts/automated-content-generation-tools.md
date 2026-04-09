@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Automated Content Generation Tools
 
 Automated content generation tools are software applications designed to create digital content at scale with minimal human intervention. These tools have gained popularity as creators and businesses seek to maximize content output while minimizing production costs.

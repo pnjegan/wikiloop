@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Code Skills
 
 Claude Code Skills are custom commands that extend Claude's capabilities by providing specialized instructions and workflows. Skills follow the [Agent Skills](https://agentskills.io) open standard and can be invoked manually with slash commands (e.g., `/deploy`) or triggered automatically by Claude when relevant to the conversation.

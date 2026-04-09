@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: source_summary
+---
+
 # Boris Cherny
 
 Boris Cherny is the Head of Claude Code at Anthropic. He leads the team responsible for Claude's code generation and programming capabilities.

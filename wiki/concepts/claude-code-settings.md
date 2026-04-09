@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Code Settings
 
 Claude Code provides extensive configuration capabilities through a hierarchical settings system that allows for user, project, and enterprise-managed customization. Settings control everything from model selection and authentication to security policies and user experience preferences.

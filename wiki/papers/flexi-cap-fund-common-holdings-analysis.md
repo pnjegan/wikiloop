@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Common Stocks Held by Top Flexi Cap Mutual Funds
 
 ## Overview

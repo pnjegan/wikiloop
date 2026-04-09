@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude in Microsoft Foundry
 
 Claude models are available through Microsoft Foundry, Azure's AI model deployment platform. This integration provides Azure-native endpoints, authentication, and billing for Claude models.

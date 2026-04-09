@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: source_summary
+---
+
 # Maheshcr
 
 Maheshcr is an AI researcher who conducted a notable experiment training a small language model on the complete works of Sri Aurobindo, a prominent Indian philosopher and spiritual teacher.

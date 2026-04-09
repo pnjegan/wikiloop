@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Evaluation-Driven Development
 
 Evaluation-driven development represents a paradigm shift in software engineering where programmers focus on writing specifications, tests, and evaluations rather than implementation code. The AI system handles the actual code generation based on these higher-level artifacts.

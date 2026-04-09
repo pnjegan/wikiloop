@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Administration API
 
 The Administration API is Claude's programmatic interface for managing organizational resources, including members, workspaces, and API keys. This API requires special admin privileges and provides automation capabilities for enterprise Claude deployments.

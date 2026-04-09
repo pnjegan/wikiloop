@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Video Pitch Hiring Strategy
 
 A direct hiring approach that leverages personalized video content to stand out in competitive job markets.

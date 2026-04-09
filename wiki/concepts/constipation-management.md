@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Constipation Management
 
 Constipation is a common digestive issue that can be effectively managed through targeted nutritional and supplemental interventions. Evidence-based approaches focus on specific types of fiber, probiotic strains, and dietary modifications.

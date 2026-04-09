@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Synthetic Audience Feedback
 
 Synthetic audience feedback is a content validation technique where creators use large language models (LLMs) to generate simulated audience responses to their work before publication. This practice helps authors anticipate reader reactions and identify potential issues or opportunities in their content.

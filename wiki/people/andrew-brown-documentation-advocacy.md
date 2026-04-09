@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: source_summary
+---
+
 # Andrew Brown - Documentation Advocacy
 
 Andrew Brown has been a strong advocate for the critical role of documentation in AI-powered development workflows, particularly in the context of agent skills and sub-agent systems.

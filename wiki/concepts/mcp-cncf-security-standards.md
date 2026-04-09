@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # MCP CNCF Security Standards
 
 A Cloud Native Computing Foundation (CNCF) initiative to develop authentication and authorization standards for Model Context Protocol (MCP) servers in cloud-native environments.

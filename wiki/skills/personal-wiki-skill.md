@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Personal Wiki Skill
 
 A Claude skill for compiling personal data into a structured knowledge wiki. This skill transforms raw personal data (journals, notes, messages) into a coherent map of understanding organized around patterns, relationships, and meaning.

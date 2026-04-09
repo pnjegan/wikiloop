@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Code 1M Context Window
 
 Claude Code's 1M token context window represents a 5x expansion over the previous 200K standard window, fundamentally changing how developers can work with large codebases. Available on Opus 4.6 and Sonnet 4.6, this capability enables full repository ingestion and cross-file reasoning without manual context management.

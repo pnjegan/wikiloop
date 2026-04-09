@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Hooks
 
 Claude Hooks are user-defined event handlers that execute automatically at specific points in Claude Code's lifecycle. They enable automation and customization through shell commands, HTTP endpoints, LLM prompts, or agentic verification.

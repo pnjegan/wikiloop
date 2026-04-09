@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Writing Tools for Agents
 
 A comprehensive guide to designing and optimizing tools for AI agents, particularly focusing on Model Context Protocol (MCP) implementations and agentic systems.

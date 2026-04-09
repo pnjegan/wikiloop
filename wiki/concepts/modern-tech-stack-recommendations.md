@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Modern Tech Stack Recommendations
 
 An opinionated guide to technology stack choices for new applications, focusing on cost optimization and developer experience.

@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # MCP Production Deployment
 
 Deploying Model Context Protocol (MCP) in production environments requires careful consideration of reliability, security, scalability, monitoring, and maintainability. This guide covers proven architectural patterns and practices for taking MCP from development to mission-critical production systems.

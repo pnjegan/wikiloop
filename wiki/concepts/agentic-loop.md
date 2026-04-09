@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Agentic Loop
 
 The **agentic loop** (also called the **agent loop** or **AI agent loop**) is the iterative execution architecture at the core of every autonomous AI system. It transforms language models from text generation systems into action-taking agents capable of completing complex, multi-step tasks.

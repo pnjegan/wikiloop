@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: medium
+wiki_role: article
+---
+
 # WikiLoop Session Learnings
 
 Key insights from WikiLoop development and operation, distilled from production session notes.

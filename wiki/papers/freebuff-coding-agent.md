@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Freebuff: The Free Coding Agent
 
 ## Overview

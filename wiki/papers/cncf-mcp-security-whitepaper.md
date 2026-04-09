@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # CNCF MCP Security Whitepaper Initiative
 
 A Cloud Native Computing Foundation (CNCF) initiative to develop comprehensive authentication and authorization standards for Model Control Protocol (MCP) servers in cloud-native environments.

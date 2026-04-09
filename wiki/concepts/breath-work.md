@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Breath Work
 
 Breath work refers to conscious breathing practices designed to influence mental, emotional, and physical well-being through intentional manipulation of breathing patterns.

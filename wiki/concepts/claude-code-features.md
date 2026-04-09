@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Code Features in SDK
 
 A comprehensive guide to enabling and using Claude Code's filesystem-based features (CLAUDE.md, skills, hooks) in Agent SDK applications.

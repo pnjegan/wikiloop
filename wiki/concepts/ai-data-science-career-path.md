@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # AI Data Science Career Path
 
 A structured 5-part methodology for building a high-value career in AI and data science, targeting $200,000+ compensation levels.

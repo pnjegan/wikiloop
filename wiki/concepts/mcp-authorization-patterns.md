@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # MCP Authorization Patterns
 
 Model Context Protocol (MCP) server authorization for downstream access addresses the critical security challenge of how MCP servers should authenticate and authorize requests to backend systems on behalf of users in enterprise environments.

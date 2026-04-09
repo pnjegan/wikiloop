@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Code Subagents
 
 Specialized AI assistants that handle specific types of tasks within Claude Code. Each subagent runs in its own context window with a custom system prompt, specific tool access, and independent permissions.

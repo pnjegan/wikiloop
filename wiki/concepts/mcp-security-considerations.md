@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # MCP Security Considerations
 
 Model Context Protocol (MCP) introduces significant security challenges alongside its integration benefits. While MCP standardizes AI-tool communication, it also expands the attack surface by creating new vectors for exploitation. Organizations adopting MCP must understand and mitigate these risks to maintain secure AI workflows.

@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Smol AI News Newsletter Format
 
 The Smol AI News newsletter represents a comprehensive approach to AI news aggregation, providing structured summaries across multiple information sources and time periods.

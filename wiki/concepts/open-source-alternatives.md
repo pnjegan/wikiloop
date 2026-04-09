@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Open Source Alternatives
 
 The practice of identifying and using open source software alternatives to paid commercial tools. This represents a broader philosophy of cost optimization and technological independence in software selection.

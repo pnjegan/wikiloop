@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Effective Bottle Cleaning
 
 A simple but overlooked aspect of daily hygiene involves properly cleaning water bottles and other containers. Traditional washing methods may leave hidden residues.

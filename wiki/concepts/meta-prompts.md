@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Meta-Prompts
 
 Meta-prompts are prompts that instruct AI systems to create other prompts, skills, commands, or agents. This creates a recursive AI workflow where AI is used to generate prompts for other AI interactions.

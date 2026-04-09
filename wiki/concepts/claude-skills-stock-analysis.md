@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Claude Skills for Stock Analysis
 
 Claude Skills can transform the AI assistant from a general-purpose chatbot into a specialized stock analyst. This approach demonstrates how structured AI interactions through skills development can create domain-specific expertise.

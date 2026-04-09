@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # MCP Server Authentication and Authorization Standards - CNCF Initiative
 
 ## Overview

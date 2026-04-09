@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Building Effective AI Agents
 
 A comprehensive guide to building production-ready AI agents, covering the spectrum from simple workflows to autonomous systems. Based on Anthropic's experience working with dozens of teams building LLM agents across industries.

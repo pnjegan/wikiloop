@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude on Vertex AI
 
 Claude models are available through Google Cloud's Vertex AI platform, providing an alternative deployment option to Anthropic's direct API.

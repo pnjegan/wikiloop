@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: medium
+wiki_role: article
+---
+
 # CCAF Domain 1: Agentic Loop Lifecycle
 
 The agentic loop lifecycle represents the largest domain (27%) of the Claude Certified Agent Framework (CCAF) exam, focusing on the core execution patterns that enable autonomous AI agent operation.

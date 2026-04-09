@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Kafka Streams
 
 Kafka Streams is a client library for building applications and microservices where the input and output data are stored in Kafka clusters. It enables stream processing without requiring a separate processing cluster.

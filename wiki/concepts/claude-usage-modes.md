@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Claude Usage Modes
 
 Claude AI can be used in three distinct modes, each optimized for different types of tasks. Understanding when to use each mode is crucial for maximizing productivity and getting the right type of assistance.

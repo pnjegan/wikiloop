@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # SEBI Stock Inheritance Reforms 2026
 
 The Securities and Exchange Board of India (SEBI) has announced new reforms aimed at simplifying the process of transferring stocks to legal heirs following an investor's death.

@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Educational Content Length Challenge
 
 A phenomenon in technical education where extremely long-form content (such as 63-hour programming tutorials) creates significant completion barriers despite potentially high-quality instruction.

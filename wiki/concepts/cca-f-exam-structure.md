@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # CCA-F Exam Structure
 
 The Claude Certified Architect - Foundations (CCA-F) exam is Anthropic's first production-level architecture certification, designed to validate expertise in designing enterprise-scale Claude systems.

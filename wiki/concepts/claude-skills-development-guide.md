@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Claude Skills Development Guide
 
 Anthropic has released a comprehensive 32-page guide on building Claude Skills, providing developers with detailed instructions for creating reusable AI capabilities.

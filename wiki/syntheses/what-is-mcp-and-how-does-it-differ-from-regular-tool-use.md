@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Model Context Protocol (MCP)
 
 ## Overview

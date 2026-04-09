@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Tool-Use Tutorial
 
 A comprehensive tutorial for building tool-using agents with Claude, from simple single-turn interactions to production-ready agentic loops with error handling.

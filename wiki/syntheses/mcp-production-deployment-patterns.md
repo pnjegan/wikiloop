@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # MCP Production Deployment Patterns
 
 Taking the Model Context Protocol from experimental usage to production-ready deployments requires careful consideration of architecture, security, monitoring, and scalability. This synthesis examines proven patterns for deploying MCP in mission-critical environments.

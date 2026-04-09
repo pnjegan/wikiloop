@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: medium
+wiki_role: source_summary
+---
+
 # Andrej Karpathy
 
 Andrej Karpathy is a prominent AI researcher and educator known for his contributions to deep learning, computer vision, and natural language processing.

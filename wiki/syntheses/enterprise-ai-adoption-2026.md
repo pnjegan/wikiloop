@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: medium
+wiki_role: article
+---
+
 # Enterprise AI Adoption 2026
 
 Based on insights from Satya Nadella's LinkedIn post on the future of AI in enterprise, highlighting three critical shifts every CTO should prepare for in 2026.

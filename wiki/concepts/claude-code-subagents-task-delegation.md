@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Code Subagents and Task Delegation
 
 Subagents in Claude Code are specialized AI assistants that operate in separate contexts with focused expertise to handle complex development tasks autonomously. They enable delegation of systematic analysis work while preserving the main conversation's context and allowing developers to focus on high-level decisions.

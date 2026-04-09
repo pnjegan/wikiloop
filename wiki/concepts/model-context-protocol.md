@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Model Context Protocol
 
 The **Model Context Protocol** (MCP) is an open standard and framework introduced by Anthropic in November 2024 that standardizes how AI systems like large language models integrate with external tools, systems, and data sources. MCP addresses the "N×M integration problem" where each AI system previously required custom connectors for each data source.

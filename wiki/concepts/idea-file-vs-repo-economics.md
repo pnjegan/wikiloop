@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: medium
+wiki_role: article
+---
+
 # Idea File vs Repository: The New Economics of Software Distribution
 
 The traditional unit of software sharing — the repository — is being displaced by a lighter, more powerful artifact: the idea file. This shift fundamentally changes the economics of how software knowledge propagates through the developer community.

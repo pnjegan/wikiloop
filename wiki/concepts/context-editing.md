@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Context Editing
 
 Context editing is a suite of features that automatically manages conversation context as it grows, allowing for selective clearing of specific content from conversation history. This approach goes beyond simple cost optimization—it's about actively curating what Claude sees to maintain model focus, as context is a finite resource with diminishing returns.

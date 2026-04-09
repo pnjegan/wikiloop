@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # AI Job Displacement in India
 
 A synthesis of current trends in AI-driven job displacement and job security within the Indian employment market, based on analysis of actual layoff data from major Indian companies.

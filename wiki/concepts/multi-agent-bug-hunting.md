@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Multi-Agent Bug Hunting
 
 A systematic approach to software bug discovery using multiple AI agents with distinct roles and perspectives. This method, originally developed by @systematicls and demonstrated by @danpeguine, leverages the principle of adversarial collaboration to improve bug detection rates.

@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Minimal GPT Implementation (180 Lines)
 
 ## Overview

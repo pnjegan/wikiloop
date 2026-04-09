@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Automatic AI Skill Improvement
 
 A method developed by Andrej Karpathy for automatically improving AI skills without fine-tuning, retraining, or labeled data. This approach addresses the common issue where Claude prompts fail approximately 30% of the time.

@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Code Memory
 
 Claude Code provides two complementary memory systems that carry knowledge across sessions:

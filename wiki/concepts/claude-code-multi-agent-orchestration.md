@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Code Multi-Agent Orchestration
 
 Claude Code's multi-agent orchestration enables spawning multiple specialized Claude instances working in parallel through subagents. Instead of sequential processing, complex development tasks can be parallelized across multiple isolated Claude instances, each handling different aspects simultaneously.

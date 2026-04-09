@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Constitutional AI
 
 Constitutional AI (CAI) is a training technique developed by Anthropic to improve ethical and legal compliance in large language models, particularly Claude. This approach aims to achieve AI alignment by teaching models to be harmless and helpful without relying on extensive or expensive human feedback.

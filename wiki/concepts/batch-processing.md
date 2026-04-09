@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Batch Processing
 
 Batch processing is a powerful approach for handling large volumes of requests efficiently by submitting multiple requests together for asynchronous processing, rather than processing them one at a time with immediate responses.

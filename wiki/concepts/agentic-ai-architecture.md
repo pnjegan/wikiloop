@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Agentic AI Architecture
 
 Agentic AI architecture refers to the systematic design of AI systems that can autonomously plan, act, and learn to achieve user goals across multiple tools, data sources, and systems. Unlike conversational AI, agentic systems transform high-level user intentions into concrete actions through a structured workflow of reasoning, planning, execution, and feedback.

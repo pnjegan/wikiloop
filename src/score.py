@@ -59,6 +59,7 @@ from pathlib import Path
 from dataclasses import dataclass, asdict
 from datetime import datetime, timezone
 
+import frontmatter as fm_lib
 from llm import rate_confidence
 
 WIKILOOP_ROOT = Path(__file__).resolve().parent.parent
@@ -79,6 +80,11 @@ with open(WIKILOOP_ROOT / 'wiki.config.json') as f:
     _config = json.load(f)
 
 _WEIGHTS = _config.get('scorer_weights', {'coverage': 0.40, 'consistency': 0.35, 'gap': 0.25})
+_SOURCE_WEIGHTS = _config.get('source_weights', {
+    'llms_txt': 3.0, 'field-note': 2.5,
+    'bookmarkbrain-high': 2.0, 'bookmarkbrain-medium': 1.0,
+    'bookmarkbrain-low': 0.2, 'manual': 1.5, 'default': 1.0
+})
 _CANONICAL = set(_config.get('canonical_concepts', []))
 _TEST_QUERIES = _config.get('test_queries', [])
 _SCORE_CACHE_PATH = WIKILOOP_ROOT / 'score_cache.json'
@@ -94,22 +100,68 @@ class WikiScore:
     details: dict
 
 
+def _classify_source(meta: dict) -> str:
+    """Classify a raw doc into a source_weights key."""
+    source = meta.get('source', '')
+    signal = meta.get('signal_score', 0)
+    file_type = meta.get('file_type', '')
+
+    # Official docs (llms.txt crawl)
+    if source and source.startswith('http') and any(d in source for d in [
+        'anthropic.com', 'docs.confluent', 'apache.org', 'openai.com',
+        'docs.aws', 'developer.mozilla', 'platform.claude'
+    ]):
+        return 'llms_txt'
+
+    # Field notes
+    if file_type in ('manual', 'field-note') or source in ('field-note', 'manual'):
+        return 'field-note'
+
+    # BookmarkBrain with signal tiers
+    if source == 'bookmarkbrain':
+        if isinstance(signal, (int, float)) and signal >= 7:
+            return 'bookmarkbrain-high'
+        elif isinstance(signal, (int, float)) and signal >= 4:
+            return 'bookmarkbrain-medium'
+        else:
+            return 'bookmarkbrain-low'
+
+    return 'default'
+
+
 def score_coverage() -> float:
-    """Count raw/ docs with compiled:false vs total. No LLM. Returns 0.0-1.0."""
+    """Signal-weighted coverage: high-value docs count more than low-signal tweets.
+    No LLM. Returns 0.0-1.0."""
     raw_files = list(RAW_DIR.glob('*.md'))
     if not raw_files:
-        return 1.0  # nothing to compile = perfect coverage
+        return 1.0
 
-    compiled = 0
+    weighted_total = 0.0
+    weighted_compiled = 0.0
+
     for f in raw_files:
-        text = f.read_text(encoding='utf-8')
-        # Check frontmatter for compiled: true
-        if text.startswith('---'):
-            parts = text.split('---', 2)
-            if len(parts) >= 3 and 'compiled: true' in parts[1]:
-                compiled += 1
+        try:
+            doc = fm_lib.load(f)
+            meta = dict(doc.metadata)
+        except:
+            meta = {}
 
-    return compiled / len(raw_files)
+        source_key = _classify_source(meta)
+        weight = _SOURCE_WEIGHTS.get(source_key, _SOURCE_WEIGHTS.get('default', 1.0))
+
+        weighted_total += weight
+
+        is_compiled = meta.get('compiled', False)
+        if is_compiled:
+            weighted_compiled += weight
+
+    if weighted_total == 0:
+        return 1.0
+
+    score = weighted_compiled / weighted_total
+    _logger.info('coverage(weighted) | compiled=%.1f/%.1f | score=%.4f',
+                 weighted_compiled, weighted_total, score)
+    return score
 
 
 def score_consistency() -> float:

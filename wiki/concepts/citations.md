@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Citations
 
 Citations is a Claude API feature that enables automatic generation of detailed source references when Claude answers questions about documents, helping track and verify information sources in responses.

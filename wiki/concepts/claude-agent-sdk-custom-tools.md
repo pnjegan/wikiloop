@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Agent SDK Custom Tools
 
 Custom tools extend Claude's capabilities by letting developers define functions that Claude can call during conversations. Using the Agent SDK's in-process MCP (Model Context Protocol) server, developers can give Claude access to databases, external APIs, domain-specific logic, or any other functionality their application requires.

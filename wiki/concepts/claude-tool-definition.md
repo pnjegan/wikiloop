@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Tool Definition
 
 Defining effective tools for Claude requires careful attention to schema design, descriptions, and output control. Tools enable Claude to interact with external systems and APIs in a structured, predictable way.

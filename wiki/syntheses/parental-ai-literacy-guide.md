@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Parental AI Literacy Guide
 
 A comprehensive framework for parents navigating their children's AI use during critical developmental windows. This guide addresses the unique challenges of raising children who are forming relationships with artificial intelligence during teenage years when their brains are learning fundamental patterns about relationships, thinking, and decision-making.

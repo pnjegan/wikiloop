@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: source_summary
+---
+
 # Andrew Brown
 
 Andrew Brown is an educator and entrepreneur in the AI and cloud computing space, known for creating technical training courses and certification programs.

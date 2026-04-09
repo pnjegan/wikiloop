@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Embeddings
 
 Text embeddings are numerical representations of text that enable measuring semantic similarity. They transform text into vectors that can be used for search, recommendations, anomaly detection, and other AI applications.

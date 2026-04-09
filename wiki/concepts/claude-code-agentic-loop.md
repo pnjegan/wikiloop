@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Code Agentic Loop
 
 The Claude Code agentic loop is the core execution model that powers autonomous AI agents using the Claude Agent SDK. It implements a continuous cycle where Claude evaluates prompts, executes tools, processes results, and repeats until tasks are complete.

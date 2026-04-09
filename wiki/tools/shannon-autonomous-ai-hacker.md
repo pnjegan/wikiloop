@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Shannon Autonomous AI Hacker
 
 Shannon is an open-source autonomous AI security testing tool that performs actual exploitation of vulnerabilities rather than just identification.

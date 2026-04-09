@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Constitutional AI: Harmlessness from AI Feedback
 
 **Constitutional AI** (CAI) is a training methodology developed by Anthropic for creating safer AI systems that can improve their harmlessness without requiring human labels to identify harmful outputs.

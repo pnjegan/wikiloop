@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: medium
+wiki_role: article
+---
+
 # Spec-First Development
 
 Spec-first development is a paradigm shift in software engineering where articulation becomes the primary bottleneck rather than implementation. With AI coding agents capable of generating working code from specifications, the competitive advantage moves from "can you code it?" to "can you specify it precisely?"

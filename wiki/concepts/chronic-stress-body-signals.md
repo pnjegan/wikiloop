@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Chronic Stress Body Signals
 
 Physical manifestations that indicate the body requires a stress reset, often unrecognized by individuals experiencing chronic stress.

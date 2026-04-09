@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Bash Tool
 
 The bash tool enables Claude to execute shell commands in a persistent bash session, providing direct system access for automation, development workflows, and command-line operations.

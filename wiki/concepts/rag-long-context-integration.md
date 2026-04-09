@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # RAG-Long Context Integration
 
 The integration of Retrieval-Augmented Generation (RAG) with long context models represents a hybrid approach that combines intelligent retrieval with expanded context windows to achieve optimal precision, efficiency, and cost-effectiveness in enterprise AI systems.

@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Negative Prompting
 
 Negative prompting is a prompt engineering technique that significantly improves prompt quality by explicitly instructing the AI on what NOT to do or include in its response. This approach contrasts with traditional positive prompting, which focuses solely on desired behaviors and outputs.

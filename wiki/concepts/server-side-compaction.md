@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Server-Side Compaction
 
 Server-side compaction is Claude's built-in feature for automatically managing context in long-running conversations and agentic workflows by summarizing older content when approaching context window limits.

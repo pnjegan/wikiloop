@@ -30,6 +30,15 @@
     "consistency": 0.35,
     "gap": 0.25
   },
+  "source_weights": {
+    "llms_txt": 3.0,
+    "field-note": 2.5,
+    "bookmarkbrain-high": 2.0,
+    "bookmarkbrain-medium": 1.0,
+    "bookmarkbrain-low": 0.2,
+    "manual": 1.5,
+    "default": 1.0
+  },
   "curate_weights": {
     "relevance": 0.4,
     "novelty": 0.35,

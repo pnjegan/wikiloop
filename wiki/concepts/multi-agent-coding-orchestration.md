@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Multi-Agent Coding Orchestration
 
 Multi-agent coding orchestration represents a fundamental shift from single AI assistant interactions to coordinating multiple AI coding agents working asynchronously on different aspects of a software project. This approach transforms the developer from a conductor (managing one agent synchronously) to an orchestrator (coordinating an ensemble of specialized agents).

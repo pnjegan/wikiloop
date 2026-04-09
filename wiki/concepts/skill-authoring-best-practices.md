@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Skill Authoring Best Practices
 
 Guidelines for writing effective Skills that Claude can discover and use successfully.

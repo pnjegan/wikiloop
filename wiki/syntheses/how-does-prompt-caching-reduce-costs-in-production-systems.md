@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Prompt Caching for Cost Optimization
 
 Prompt caching is a server-side optimization technique that significantly reduces computational costs and latency in production AI systems by storing and reusing processed prompt components.

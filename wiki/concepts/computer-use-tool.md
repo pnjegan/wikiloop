@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Computer Use Tool
 
 The computer use tool is Claude's beta capability for autonomous desktop interaction through screenshot analysis and direct control of mouse and keyboard actions.

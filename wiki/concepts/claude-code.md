@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Code
 
 Claude Code is Anthropic's official CLI tool designed to help developers build, maintain, and understand complex codebases with powerful AI assistance. It provides intelligent code generation, refactoring, debugging, and documentation capabilities directly in the terminal.

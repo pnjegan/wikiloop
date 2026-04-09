@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # AI PM Evolution
 
 The product manager role is undergoing fundamental transformation at leading AI companies. Analysis of job postings from OpenAI, Anthropic, and Google DeepMind reveals a convergence toward technical product leadership that challenges traditional PM boundaries.

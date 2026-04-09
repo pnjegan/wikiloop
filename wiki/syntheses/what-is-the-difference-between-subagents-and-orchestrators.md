@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Agent Coordination Patterns: Subagents vs Orchestrators
 
 ## Overview

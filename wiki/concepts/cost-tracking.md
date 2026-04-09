@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Cost Tracking
 
 Cost tracking in the Claude Agent SDK enables developers to monitor token usage, calculate costs, and understand resource consumption across single queries and multi-step conversations.

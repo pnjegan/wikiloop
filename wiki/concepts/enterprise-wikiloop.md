@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: medium
+wiki_role: article
+---
+
 # Enterprise WikiLoop
 
 Enterprising WikiLoop architectures extend the personal knowledge compilation pattern to teams and organizations, addressing institutional knowledge decay and redundancy through automated knowledge synthesis.

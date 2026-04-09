@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # BrowseSafe: Understanding and Preventing Prompt Injection Within AI Browser Agents
 
 ## Overview

@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Product Review Signal Extraction
 
 Product reviews on social media represent a significant source of consumer sentiment and product quality signals, but require careful analysis to extract meaningful insights from personal testimonials.

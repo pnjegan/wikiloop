@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # AI Training Monetization
 
 AI training monetization refers to the emerging opportunity for individuals to earn money by participating in AI model training processes. This represents a new form of digital labor where people get compensated for providing training data, feedback, or human preferences to improve AI systems.

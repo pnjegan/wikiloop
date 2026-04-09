@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude on Amazon Bedrock
 
 Claude models are available through Amazon Bedrock, AWS's fully managed foundation model service. This integration provides enterprise-grade access to Claude with AWS security, compliance, and billing infrastructure.

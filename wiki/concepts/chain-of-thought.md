@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Chain-of-Thought Prompting
 
 Chain-of-thought (CoT) prompting is a technique where language models are explicitly instructed to show their step-by-step reasoning process. This approach improves performance on complex reasoning tasks by breaking down multi-step problems into intermediate steps that can be followed and verified.

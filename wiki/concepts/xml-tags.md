@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # XML Tags
 
 XML tags are a prompt engineering technique that helps Claude parse complex prompts unambiguously. By wrapping different types of content (instructions, context, examples, inputs) in distinct XML tags, users can reduce misinterpretation and improve response quality.

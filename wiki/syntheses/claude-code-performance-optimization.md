@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Claude Code Performance Optimization
 
 Claude Code contains performance optimization settings that can dramatically improve response times, with reports of up to 600x speed improvements through configuration changes.

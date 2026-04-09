@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # InvIT Dividend Income Strategy
 
 Infrastructure Investment Trusts (InvITs) represent a compelling alternative to traditional fixed deposits for investors seeking regular income with potentially higher yields.

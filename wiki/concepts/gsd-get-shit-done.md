@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # GSD (Get Shit Done)
 
 GSD (Get Shit Done) is a methodology used by engineers at major tech companies including Amazon, Google, and Shopify for effectively working with Claude Code while avoiding common productivity pitfalls.

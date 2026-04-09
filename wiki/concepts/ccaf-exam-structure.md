@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Certified Architect Foundations (CCAF) Exam Structure
 
 The Claude Certified Architect Foundations (CCAF) exam is a 60-question, proctored certification that tests production-level architecture skills for building Claude AI systems at enterprise scale. Launched March 12, 2026, it represents Anthropic's first technical certification and serves as the entry point to a broader credentialing ecosystem.

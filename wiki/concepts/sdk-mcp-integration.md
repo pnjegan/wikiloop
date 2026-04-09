@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # SDK MCP Integration
 
 The Claude SDK provides native support for Model Context Protocol (MCP) integration, allowing AI agents to connect to external tools and data sources through standardized protocol interfaces. This integration enables querying databases, integrating with APIs like Slack and GitHub, and connecting to other services without custom tool implementations.

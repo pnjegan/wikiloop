@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Claude Code Safety Patterns
 
 Claude Code implements a comprehensive 4-layer security model for controlling AI tool execution through defense-in-depth mechanisms. This framework addresses dangerous pattern detection, production safety, and enterprise governance requirements.

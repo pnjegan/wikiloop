@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Anthropic API Data Retention
 
 Anthropic provides two primary data handling arrangements for the Claude API: Zero Data Retention (ZDR) and HIPAA readiness, each designed for different compliance and privacy requirements.

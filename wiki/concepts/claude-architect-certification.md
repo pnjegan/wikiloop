@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Claude Architect Certification
 
 The Claude Architect Certification is a professional certification program launched by Anthropic to validate expertise in building with Claude AI systems.

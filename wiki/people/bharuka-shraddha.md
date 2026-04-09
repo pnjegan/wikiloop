@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: source_summary
+---
+
 # Bharuka Shraddha
 
 Twitter/X content creator focused on AI education and learning resources. Known for curating structured AI learning paths and educational content.

@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Mattress Selection for Back Pain
 
 Mattress selection is a critical factor in managing and preventing back pain, requiring careful consideration of firmness, support, and individual body characteristics.

@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Model Context Protocol Anthropic Announcement
 
 This is Anthropic's official announcement of the Model Context Protocol (MCP), introducing a new open standard for connecting AI assistants to data sources. The announcement marks a significant shift toward standardized AI-data integration.

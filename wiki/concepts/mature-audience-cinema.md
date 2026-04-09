@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Mature Audience Cinema
 
 Mature audience cinema refers to films specifically created for adult viewers, often featuring explicit content, complex themes, or sophisticated narratives that require emotional and intellectual maturity to fully appreciate.

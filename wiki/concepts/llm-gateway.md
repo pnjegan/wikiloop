@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # LLM Gateway
 
 An LLM gateway is a centralized proxy layer that sits between AI applications (like Claude Code) and model providers, offering unified access control, monitoring, and routing capabilities for language model interactions.

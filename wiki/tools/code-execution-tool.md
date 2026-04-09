@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Code Execution Tool
 
 The code execution tool allows Claude to run Python code and bash commands in a secure, sandboxed container environment. This enables Claude to analyze data, create visualizations, perform calculations, manipulate files, and process uploaded documents directly within API conversations.

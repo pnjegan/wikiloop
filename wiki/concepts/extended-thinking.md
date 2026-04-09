@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Extended Thinking
 
 Extended thinking gives Claude enhanced reasoning capabilities for complex tasks, providing varying levels of transparency into its step-by-step thought process before delivering a final answer. It allows Claude to create internal reasoning blocks that are then incorporated into the final response.

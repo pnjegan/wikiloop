@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Context Window Management
 
 Context window management is the practice of optimizing how AI models handle their working memory during extended conversations or coding sessions. This becomes critical for maintaining consistent performance as conversations grow longer.

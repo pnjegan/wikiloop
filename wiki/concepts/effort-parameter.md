@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: high
+wiki_role: article
+---
+
 # Effort Parameter
 
 The effort parameter is a control mechanism in Claude that allows you to trade off between response thoroughness and token efficiency. It controls how eager Claude is about spending tokens when responding to requests, providing granular control over the balance between quality and cost.

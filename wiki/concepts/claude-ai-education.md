@@ -1,3 +1,9 @@
+---
+explored: false
+confidence: low
+wiki_role: article
+---
+
 # Claude AI Education
 
 Claude has emerged as a powerful educational tool capable of providing personalized coding instruction at the level of a senior staff engineer, potentially replacing traditional coding bootcamps.
