@@ -71,6 +71,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -139,6 +141,8 @@
 
 
 ## Edges
+- modern-tech-stack-recommendations → cost-optimization [REQUIRES]
+- modern-tech-stack-recommendations → vendor-independence [ENABLES]
 - open-source-alternatives → cost-optimization [ENABLES]
 - open-source-alternatives → vendor-independence [ENABLES]
 - ai-data-science-career-path → rag [REQUIRES]
@@ -804,6 +808,13 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- convex
+- neon-database
+- better-auth
+- cloudflare-r2
+- supabase-alternatives
+- clerk-alternatives
+- aws-s3-alternatives
 - software-evaluation-frameworks
 - total-cost-of-ownership
 - langraph
