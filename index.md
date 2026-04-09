@@ -65,6 +65,46 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -127,6 +167,62 @@
 
 
 ## Edges
+- autonomous-team-coordination → agentic-workflows [EXTENDS]
+- autonomous-team-coordination → evaluation-driven-development [REQUIRES]
+- autonomous-team-coordination → claude-code [REQUIRES]
+- multi-agent-development → autonomous-team-coordination [ENABLES]
+- evaluation-driven-development → ai-assisted-programming [EXTENDS]
+- evaluation-driven-development → specification-first-development [REQUIRES]
+- evaluation-driven-development → automated-code-generation [ENABLES]
+- evaluation-driven-development → testing-validation [EXTENDS]
+- flexi-cap-funds → indian-equity-markets [REQUIRES]
+- portfolio-overlap → risk-management [ENABLES]
+- fund-manager-consensus → stock-selection [INDICATES]
+- educational-content-length-challenge → ai-education [CONTRASTS]
+- educational-content-length-challenge → habit-formation [REQUIRES]
+- claude-skills-stock-analysis → skill-authoring [REQUIRES]
+- claude-skills-stock-analysis → stock-picks [EXTENDS]
+- claude-skills-stock-analysis → claude-code [REQUIRES]
+- claude-skills-stock-analysis → prompt-engineering [EXTENDS]
+- claude-usage-modes → claude-code [REQUIRES]
+- claude-usage-modes → prompt-engineering [EXTENDS]
+- claude-usage-modes → ai-assisted-programming [EXTENDS]
+- adaptive-learning-with-ai → ai-education [EXTENDS]
+- adaptive-learning-with-ai → skill-authoring [REQUIRES]
+- personalized-curriculum → adaptive-learning-with-ai [REQUIRES]
+- assessment-driven-learning → adaptive-learning-with-ai [REQUIRES]
+- stock-picks → indian-equity-markets [REQUIRES]
+- stock-picks → sector-diversification [EXTENDS]
+- long-term-investing → stock-picks [REQUIRES]
+- constipation-management → gut-health-supplements [REQUIRES]
+- constipation-management → probiotics [REQUIRES]
+- constipation-management → digestive-health [EXTENDS]
+- minimal-daily-fitness → bodyweight-exercises [REQUIRES]
+- minimal-daily-fitness → breath-work [EXTENDS]
+- minimal-daily-fitness → habit-formation [REQUIRES]
+- time-efficient-fitness → minimal-daily-fitness [EXTENDS]
+- meta-prompts → prompt-engineering [EXTENDS]
+- meta-prompts → claude-code [ENABLES]
+- meta-prompts → skill-authoring [ENABLES]
+- meta-prompts → recursive-ai-workflows [REQUIRES]
+- modern-tech-stack-recommendations → cost-optimization [REQUIRES]
+- modern-tech-stack-recommendations → vendor-independence [ENABLES]
+- open-source-alternatives → cost-optimization [ENABLES]
+- open-source-alternatives → vendor-independence [ENABLES]
+- ai-data-science-career-path → rag [REQUIRES]
+- ai-data-science-career-path → agentic-workflows [REQUIRES]
+- chronic-stress-body-signals → stress-management [REQUIRES]
+- jaw-clenching → chronic-stress-body-signals [EXTENDS]
+- chronic-stress-body-signals → somatic-stress-responses [EXTENDS]
+- maheshcr → andrej-karpathy [CITES]
+- sri-aurobindo-language-model → automated-experimentation [REQUIRES]
+- domain-specific-training → philosophical-ai [ENABLES]
+- automated-experimentation → accessible-ai-research [ENABLES]
+- ai-training-monetization → digital-labor [EXTENDS]
+- ai-training-monetization → human-in-the-loop [REQUIRES]
+- ai-training-monetization → rlhf [ENABLES]
+- claude-code-subscription-troubleshooting → claude-code [EXTENDS]
+- claude-code-subscription-troubleshooting → subscription-management [REQUIRES]
 - rag-observability → rag [EXTENDS]
 - rag-observability → observability [EXTENDS]
 - rag-observability → debugging [REQUIRES]
@@ -776,6 +872,85 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- specification-quality-requirements
+- agent-human-communication-protocols
+- specification-languages
+- eval-frameworks
+- ai-human-collaboration-tools
+- declarative-programming
+- developer-experience-optimization
+- mutual-fund-overlap-analysis
+- fund-categorization-norms
+- film-criticism
+- content-ratings
+- streaming-distribution
+- censorship
+- artistic-freedom
+- erotic-romance-cinema
+- arthouse-cinema
+- mainstream-acceptance
+- platform-distribution
+- representation-concerns
+- fragrance-research
+- product-recommendations
+- value-alternatives
+- consumer-product-research
+- fragrance-market-analysis
+- personal-care-recommendations
+- attention-span
+- tutorial-completion-rates
+- cognitive-load-management
+- spaced-repetition
+- moocs
+- financial-data-integration
+- automated-research-workflows
+- market-data-apis
+- mode-switching-strategies
+- task-classification
+- workflow-optimization
+- knowledge-base-construction
+- learning-assessment-tools
+- interactive-assessment-capabilities
+- market-cap-analysis
+- sector-rotation-strategies
+- social-media-investment-analysis
+- low-fodmap-diet
+- digestive-health
+- microbiome-testing
+- functional-medicine-approach
+- bodyweight-exercises
+- time-efficient-fitness
+- habit-formation
+- recursive-ai-workflows
+- prompt-template-design
+- convex
+- neon-database
+- better-auth
+- cloudflare-r2
+- supabase-alternatives
+- clerk-alternatives
+- aws-s3-alternatives
+- software-evaluation-frameworks
+- total-cost-of-ownership
+- langraph
+- portfolio-development
+- body-awareness-practices
+- nervous-system-regulation
+- tmj-disorders
+- sympathetic-nervous-system
+- hypervigilance
+- sri-aurobindo
+- autoresearch-pattern
+- laptop-based-training
+- philosophical-knowledge-preservation
+- accessible-ai-research
+- platform-economics
+- ai-labor-standards
+- training-data-quality
+- subscription-management
+- authentication-troubleshooting
+- claude-max-subscription
+- claude-api-authentication
 - data-drift
 - production-ai-systems
 - hallucination-detection

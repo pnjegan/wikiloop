@@ -8,7 +8,8 @@ tags: [tools]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:02:01.869167+00:00
 ---
 
 # If you start an app now, please don't use:

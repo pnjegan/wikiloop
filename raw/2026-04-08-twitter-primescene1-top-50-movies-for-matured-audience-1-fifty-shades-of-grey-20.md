@@ -8,7 +8,8 @@ tags: [design]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:04:59.741084+00:00
 ---
 
 #  Top 50 Movies For Matured Audience 

@@ -8,7 +8,8 @@ tags: [fitness]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:02:43.542329+00:00
 ---
 
 # 10 minutes a day. That’s all you need.

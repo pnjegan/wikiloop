@@ -8,7 +8,8 @@ tags: [ai, stocks]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:04:10.281231+00:00
 ---
 
 # Stop Asking Claude Random Questions. Install This Skill and It Becomes Your Pers

@@ -8,7 +8,8 @@ tags: [ai, coding]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:06:05.603660+00:00
 ---
 
 # An engineer at Anthropic wrote a spec, pointed Claude at an Asana board, and wen

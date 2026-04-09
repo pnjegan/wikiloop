@@ -8,7 +8,8 @@ tags: [ai, fitness]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:00:52.644761+00:00
 ---
 
 # 1/ I'm training a small language model on Sri Aurobindo's collected works. 6.7M 

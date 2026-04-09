@@ -8,7 +8,8 @@ tags: [coding, tools]
 signal_score: 4
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:01:43.702070+00:00
 ---
 
 # bro, literally the same software is free and open source (not $10 nor $14/m)

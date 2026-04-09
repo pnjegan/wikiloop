@@ -8,7 +8,8 @@ tags: [ai, ideas, health]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:00:36.567199+00:00
 ---
 
 # do you know that people are getting paid weekly on some platforms (up to $2K/mon
