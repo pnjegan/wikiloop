@@ -36,6 +36,7 @@ BUILD NOTES FOR CLAUDE CODE:
 ═══════════════════════════════════════════════════════════════════════════════
 """
 
+import os
 import re
 import json
 import logging
@@ -43,6 +44,9 @@ from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from dataclasses import dataclass
 from datetime import datetime, timezone
+from dotenv import load_dotenv
+
+load_dotenv(Path(__file__).resolve().parent.parent / '.env')
 
 from rank_bm25 import BM25Okapi
 
@@ -455,6 +459,87 @@ def _cmd_score(args: list[str]) -> None:
     print(f"  Answer Quality:   {s.get('answer_quality', s.get('gap', 0)):.4f}  (x0.30)")
 
 
+def _cmd_config(args: list[str]) -> None:
+    """Handle: cli.py config --provider <name> | --show"""
+    config_path = WIKILOOP_ROOT / 'wiki.config.json'
+    with open(config_path) as f:
+        cfg = json.load(f)
+
+    llm_cfg = cfg.get('llm', {})
+
+    if not args or '--show' in args:
+        provider = llm_cfg.get('provider', 'unknown')
+        model = llm_cfg.get('model', 'unknown')
+        fb = llm_cfg.get('fallback_provider', 'none')
+        fb_model = llm_cfg.get('fallback_model', '')
+        print(f"LLM Provider:   {provider}")
+        print(f"Model:          {model}")
+        print(f"Fallback:       {fb} ({fb_model})" if fb else "Fallback:       none")
+
+        # Check key availability
+        providers_cfg = llm_cfg.get('providers', {})
+        print(f"\nAvailable providers:")
+        for name, pcfg in providers_cfg.items():
+            key_env = pcfg.get('api_key_env', '')
+            if key_env:
+                has_key = bool(os.getenv(key_env, ''))
+                status = 'ready' if has_key else f'missing {key_env}'
+            elif name == 'bedrock':
+                try:
+                    import boto3
+                    boto3.client('sts').get_caller_identity()
+                    status = 'ready (AWS credentials found)'
+                except Exception:
+                    status = 'missing AWS credentials'
+            elif name == 'vertexai':
+                proj = os.getenv(pcfg.get('project_env', ''), '')
+                status = 'ready' if proj else f"missing {pcfg.get('project_env', 'GCP_PROJECT_ID')}"
+            else:
+                status = 'unknown'
+            marker = '*' if name == provider else ' '
+            print(f"  {marker} {name:12s}  {pcfg.get('default_model', ''):40s}  [{status}]")
+        return
+
+    if '--provider' in args:
+        idx = args.index('--provider')
+        if idx + 1 >= len(args):
+            print("Usage: cli.py config --provider <name>")
+            return
+        new_provider = args[idx + 1]
+        providers_cfg = llm_cfg.get('providers', {})
+        if new_provider not in providers_cfg:
+            print(f"Unknown provider: {new_provider}")
+            print(f"Available: {', '.join(providers_cfg.keys())}")
+            return
+
+        pcfg = providers_cfg[new_provider]
+        new_model = pcfg.get('default_model', '')
+
+        # Update config
+        cfg['llm']['provider'] = new_provider
+        cfg['llm']['model'] = new_model
+        cfg['llm']['api_key_env'] = pcfg.get('api_key_env', '')
+        cfg['llm']['base_url'] = pcfg.get('base_url', '')
+        with open(config_path, 'w') as f:
+            json.dump(cfg, f, indent=2)
+
+        print(f"Switched to {new_provider} ({new_model})")
+
+        # Test the provider
+        print("Testing connection...")
+        try:
+            # Force reload
+            import importlib
+            import llm as llm_mod
+            llm_mod._primary = None  # reset cached provider
+            importlib.reload(llm_mod)
+            result = llm_mod.complete("say the word ok", max_tokens=10)
+            print(f"Test passed: {result.strip()}")
+        except Exception as e:
+            print(f"Test FAILED: {e}")
+            print("Config saved but provider may not work. Check your API key.")
+
+
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Usage: python src/cli.py <command> [args]")
@@ -463,6 +548,8 @@ if __name__ == "__main__":
         print("  ask <question>    Search + show best article content")
         print("  read <path>       Read a specific wiki article")
         print("  score             Show current WikiScore")
+        print("  config --show     Show LLM provider configuration")
+        print("  config --provider <name>  Switch LLM provider")
         sys.exit(0)
 
     cmd = sys.argv[1].lower()
@@ -476,6 +563,8 @@ if __name__ == "__main__":
         _cmd_read(cmd_args)
     elif cmd == 'score':
         _cmd_score(cmd_args)
+    elif cmd == 'config':
+        _cmd_config(cmd_args)
     else:
         print(f"Unknown command: {cmd}")
         print("Available: search, ask, read, score")

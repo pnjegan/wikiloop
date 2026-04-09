@@ -2,8 +2,45 @@
   "_comment": "WikiLoop domain configuration. Domain is config, not code.",
   "domain": "CCAF Exam Preparation",
   "description": "Claude Certified Architect Foundations exam prep \u2014 all 5 domains",
-  "llm_provider": "anthropic",
-  "llm_model": "claude-sonnet-4-20250514",
+  "llm": {
+    "provider": "openrouter",
+    "model": "anthropic/claude-sonnet-4-5",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "base_url": "https://openrouter.ai/api/v1",
+
+    "fallback_provider": "groq",
+    "fallback_model": "llama-3.3-70b-versatile",
+    "fallback_api_key_env": "GROQ_API_KEY",
+
+    "providers": {
+      "openrouter": {
+        "base_url": "https://openrouter.ai/api/v1",
+        "default_model": "anthropic/claude-sonnet-4-5",
+        "api_key_env": "OPENROUTER_API_KEY"
+      },
+      "groq": {
+        "base_url": "https://api.groq.com/openai/v1",
+        "default_model": "llama-3.3-70b-versatile",
+        "api_key_env": "GROQ_API_KEY"
+      },
+      "openai": {
+        "base_url": "https://api.openai.com/v1",
+        "default_model": "gpt-4o-mini",
+        "api_key_env": "OPENAI_API_KEY"
+      },
+      "bedrock": {
+        "default_model": "anthropic.claude-3-5-sonnet-20241022-v2:0",
+        "region_env": "AWS_REGION",
+        "default_region": "us-east-1"
+      },
+      "vertexai": {
+        "default_model": "claude-3-5-sonnet@20241022",
+        "project_env": "GCP_PROJECT_ID",
+        "location_env": "GCP_LOCATION",
+        "default_location": "us-east5"
+      }
+    }
+  },
   "canonical_concepts": [
     "agentic-loop",
     "tool-design",
