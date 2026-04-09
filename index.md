@@ -48,6 +48,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -93,6 +95,9 @@
 
 
 ## Edges
+- mattress-selection-for-back-pain → spinal-alignment [REQUIRES]
+- mattress-selection-for-back-pain → back-pain-management [EXTENDS]
+- orthopedic-sleep-medicine → mattress-selection-for-back-pain [EXTENDS]
 - automated-content-generation-tools → ai-generated-content [EXTENDS]
 - automated-content-generation-tools → content-monetization [ENABLES]
 - automated-content-generation-tools → prompt-engineering [REQUIRES]
@@ -694,6 +699,14 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- sleep-ergonomics
+- chronic-pain-management
+- tamil-medical-practices
+- sleep-hygiene
+- memory-foam-properties
+- innerspring-technology
+- latex-materials
+- hybrid-mattress-design
 - content-quality-metrics
 - platform-spam-detection
 - creator-economy-impacts

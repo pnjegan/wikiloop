@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/automated-content-generation-tools.md](wiki/concepts/automated-content-generation-tools.md) — MoneyPrinter and similar tools automate low-quality content generation for profit | concepts: automated-content-generation-tools, content-monetization, ai-generated-content | confidence: 0.85
+- [wiki/concepts/mattress-selection-for-back-pain.md](wiki/concepts/mattress-selection-for-back-pain.md) — Medical guidance on mattress selection for back pain management from orthopedic perspective | concepts: mattress-selection-for-back-pain, orthopedic-sleep-medicine, spinal-alignment, back-pain-management | confidence: 0.85
