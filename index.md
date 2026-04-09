@@ -79,6 +79,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -155,6 +157,8 @@
 
 
 ## Edges
+- educational-content-length-challenge → ai-education [CONTRASTS]
+- educational-content-length-challenge → habit-formation [REQUIRES]
 - claude-skills-stock-analysis → skill-authoring [REQUIRES]
 - claude-skills-stock-analysis → stock-picks [EXTENDS]
 - claude-skills-stock-analysis → claude-code [REQUIRES]
@@ -847,6 +851,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- attention-span
+- tutorial-completion-rates
+- cognitive-load-management
+- spaced-repetition
+- moocs
 - financial-data-integration
 - automated-research-workflows
 - market-data-apis

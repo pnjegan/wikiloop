@@ -8,7 +8,8 @@ tags: [coding]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:04:29.300509+00:00
 ---
 
 # This video is nearly 63 hours long.

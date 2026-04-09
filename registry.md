@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/claude-skills-stock-analysis.md](wiki/concepts/claude-skills-stock-analysis.md) — Using Claude Skills to create structured stock analysis workflows vs random chat questions | concepts: claude-skills-stock-analysis | confidence: 0.95
+- [wiki/concepts/educational-content-length-challenge.md](wiki/concepts/educational-content-length-challenge.md) — Phenomenon where extremely long educational content creates completion barriers despite quality instruction | concepts: educational-content-length-challenge | confidence: 0.88
