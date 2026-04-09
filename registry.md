@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/prompt-master-skill.md](wiki/concepts/prompt-master-skill.md) — Claude skill for writing optimal AI prompts on first attempt | concepts: prompt-master-skill | confidence: 0.85
+- [wiki/papers/anthropic-computer-use-feature-analysis.md](wiki/papers/anthropic-computer-use-feature-analysis.md) — Anthropic shipped computer use capability allowing Claude to see screens and click buttons without setup | concepts: computer-use-tool, autonomous-desktop-interaction | confidence: 0.85

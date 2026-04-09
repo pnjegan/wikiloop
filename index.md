@@ -57,6 +57,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -111,6 +113,9 @@
 
 
 ## Edges
+- computer-use-tool → autonomous-desktop-interaction [ENABLES]
+- computer-use-tool → tool-design [EXTENDS]
+- autonomous-desktop-interaction → autonomous-systems [EXTENDS]
 - prompt-master-skill → prompt-engineering [EXTENDS]
 - prompt-master-skill → claude-code [REQUIRES]
 - prompt-master-skill → cost-optimization [ENABLES]
@@ -736,6 +741,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- anthropic
+- chatbot-evolution
+- ui-automation
+- screen-reading-technology
+- zero-setup-deployment
 - meta-prompting
 - ai-tool-efficiency
 - cross-platform-optimization
