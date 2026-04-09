@@ -77,6 +77,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -151,6 +153,9 @@
 
 
 ## Edges
+- claude-usage-modes → claude-code [REQUIRES]
+- claude-usage-modes → prompt-engineering [EXTENDS]
+- claude-usage-modes → ai-assisted-programming [EXTENDS]
 - adaptive-learning-with-ai → ai-education [EXTENDS]
 - adaptive-learning-with-ai → skill-authoring [REQUIRES]
 - personalized-curriculum → adaptive-learning-with-ai [REQUIRES]
@@ -836,6 +841,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- mode-switching-strategies
+- task-classification
+- workflow-optimization
 - knowledge-base-construction
 - learning-assessment-tools
 - interactive-assessment-capabilities

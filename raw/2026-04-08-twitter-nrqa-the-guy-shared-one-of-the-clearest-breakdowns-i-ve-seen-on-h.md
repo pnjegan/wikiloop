@@ -8,7 +8,8 @@ tags: [ai, coding]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:03:52.998866+00:00
 ---
 
 # The guy shared one of the clearest breakdowns I’ve seen on how people actually u

@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/adaptive-learning-with-ai.md](wiki/concepts/adaptive-learning-with-ai.md) — AI-powered approach to compress and personalize learning experiences through assessment-driven curriculum generation | concepts: adaptive-learning-with-ai, personalized-curriculum, skill-modularity, assessment-driven-learning | confidence: 0.85
+- [wiki/concepts/claude-usage-modes.md](wiki/concepts/claude-usage-modes.md) — Three distinct modes for using Claude AI (Code, Standard, Advanced) each optimized for different task types and complexity levels | concepts: claude-usage-modes | confidence: 0.95
