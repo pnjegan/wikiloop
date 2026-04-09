@@ -53,6 +53,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -103,6 +105,9 @@
 
 
 ## Edges
+- breath-work → stress-management [ENABLES]
+- breath-work → wellness-practices [EXTENDS]
+- breath-work → mindfulness [EXTENDS]
 - sebi-inheritance-reforms → indian-capital-markets [EXTENDS]
 - sebi-inheritance-reforms → stock-transfer-procedures [EXTENDS]
 - dynamic-sip-optimization → systematic-investment-planning [EXTENDS]
@@ -717,6 +722,10 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- meditation-techniques
+- anxiety-management
+- yoga-practices
+- self-regulation-techniques
 - estate-planning-india
 - retail-investor-protection
 - step-up-sips

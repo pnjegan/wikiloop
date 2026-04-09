@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/papers/sebi-inheritance-reforms-2026.md](wiki/papers/sebi-inheritance-reforms-2026.md) — SEBI 2026 reforms to streamline stock inheritance transfers for legal heirs | concepts: sebi-inheritance-reforms, stock-transfer-procedures, indian-capital-markets | confidence: 0.85
+- [wiki/concepts/breath-work.md](wiki/concepts/breath-work.md) — Conscious breathing practices for mental, emotional, and physical well-being through intentional manipulation of breathing patterns | concepts: breath-work, stress-management, wellness-practices, mindfulness | confidence: 0.85
