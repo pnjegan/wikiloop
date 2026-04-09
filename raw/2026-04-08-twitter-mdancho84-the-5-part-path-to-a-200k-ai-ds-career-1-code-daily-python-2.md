@@ -8,7 +8,8 @@ tags: [ai, coding, business, tools, stocks, info]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T04:01:27.284057+00:00
 ---
 
 # The 5-part path to a $200k AI DS career:

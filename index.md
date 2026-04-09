@@ -69,6 +69,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -135,6 +137,8 @@
 
 
 ## Edges
+- ai-data-science-career-path → rag [REQUIRES]
+- ai-data-science-career-path → agentic-workflows [REQUIRES]
 - chronic-stress-body-signals → stress-management [REQUIRES]
 - jaw-clenching → chronic-stress-body-signals [EXTENDS]
 - chronic-stress-body-signals → somatic-stress-responses [EXTENDS]
@@ -796,6 +800,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- langraph
+- portfolio-development
 - body-awareness-practices
 - nervous-system-regulation
 - tmj-disorders

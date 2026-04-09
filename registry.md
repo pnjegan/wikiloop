@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/chronic-stress-body-signals.md](wiki/concepts/chronic-stress-body-signals.md) — Physical manifestations indicating need for stress reset, starting with unconscious jaw clenching | concepts: chronic-stress-body-signals, jaw-clenching, stress-management, somatic-stress-responses | confidence: 0.75
+- [wiki/concepts/ai-data-science-career-path.md](wiki/concepts/ai-data-science-career-path.md) — 5-part career path to $200k+ AI data science roles through daily coding, real data analysis, ML portfolio, LLM/RAG skills, and agent development | concepts: ai-data-science-career-path, rag, agentic-workflows | confidence: 0.88
