@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/video-pitch-hiring.md](wiki/concepts/video-pitch-hiring.md) — Direct hiring strategy using personalized screen-recorded video pitches to bypass traditional application channels | concepts: video-pitch-hiring, direct-outreach-hiring, modern-hiring-strategies | confidence: 0.88
+- [wiki/concepts/rag-observability.md](wiki/concepts/rag-observability.md) — Monitoring, tracing, and debugging practices for production RAG systems to understand behavior and maintain performance | concepts: rag, observability, debugging, monitoring, tracing | confidence: 0.95

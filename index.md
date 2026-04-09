@@ -45,6 +45,46 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -87,6 +127,64 @@
 
 
 ## Edges
+- rag-observability → rag [EXTENDS]
+- rag-observability → observability [EXTENDS]
+- rag-observability → debugging [REQUIRES]
+- rag-observability → monitoring [EXTENDS]
+- rag-observability → tracing [EXTENDS]
+- freebuff → claude-code [CONTRASTS]
+- regional-ai-adoption → claude-code [EXTENDS]
+- regional-ai-adoption → ai-education [REQUIRES]
+- gsd-get-shit-done → context-rot [CONTRASTS]
+- gsd-get-shit-done → claude-code [EXTENDS]
+- gsd-get-shit-done → context-management [REQUIRES]
+- automatic-ai-skill-improvement → andrej-karpathy [CITES]
+- automatic-ai-skill-improvement → prompt-engineering [EXTENDS]
+- automatic-ai-skill-improvement → ai-education [EXTENDS]
+- automatic-ai-skill-improvement → evaluation-driven-development [REQUIRES]
+- shannon-autonomous-ai-hacker → autonomous-systems [EXTENDS]
+- shannon-autonomous-ai-hacker → security-protocols [CONTRASTS]
+- active-vulnerability-exploitation → vulnerability-scanning [CONTRASTS]
+- autonomous-security-testing → penetration-testing [EXTENDS]
+- context-engineering → prompt-engineering [EXTENDS]
+- context-engineering → context-management [REQUIRES]
+- computer-use-tool → autonomous-desktop-interaction [ENABLES]
+- computer-use-tool → tool-design [EXTENDS]
+- autonomous-desktop-interaction → autonomous-systems [EXTENDS]
+- prompt-master-skill → prompt-engineering [EXTENDS]
+- prompt-master-skill → claude-code [REQUIRES]
+- prompt-master-skill → cost-optimization [ENABLES]
+- hasantoxr-anthropic-curriculum-announcement → ai-education [EXTENDS]
+- claude-skills-development-guide → skill-authoring [EXTENDS]
+- claude-skills-development-guide → model-context-protocol [REQUIRES]
+- claude-skills-development-guide → prompt-engineering [CONTRASTS]
+- claude-skills-development-guide → tool-design [EXTENDS]
+- breath-work → stress-management [ENABLES]
+- breath-work → wellness-practices [EXTENDS]
+- breath-work → mindfulness [EXTENDS]
+- sebi-inheritance-reforms → indian-capital-markets [EXTENDS]
+- sebi-inheritance-reforms → stock-transfer-procedures [EXTENDS]
+- dynamic-sip-optimization → systematic-investment-planning [EXTENDS]
+- dynamic-sip-optimization → wealth-creation-strategies [EXTENDS]
+- dynamic-sip-optimization → indian-investment-behavior [CONTRASTS]
+- invit-dividend-income-strategy → infrastructure-investment-trusts [REQUIRES]
+- invit-dividend-income-strategy → dividend-income-investing [EXTENDS]
+- invit-dividend-income-strategy → fixed-deposit-alternatives [EXTENDS]
+- skill-authoring → agent-skills [REQUIRES]
+- skill-authoring → claude-code [EXTENDS]
+- mattress-selection-for-back-pain → spinal-alignment [REQUIRES]
+- mattress-selection-for-back-pain → back-pain-management [EXTENDS]
+- orthopedic-sleep-medicine → mattress-selection-for-back-pain [EXTENDS]
+- automated-content-generation-tools → ai-generated-content [EXTENDS]
+- automated-content-generation-tools → content-monetization [ENABLES]
+- automated-content-generation-tools → prompt-engineering [REQUIRES]
+- multi-agent-bug-hunting → adversarial-collaboration [REQUIRES]
+- multi-agent-bug-hunting → systematic-testing [EXTENDS]
+- multi-agent-bug-hunting → prompt-engineering [REQUIRES]
+- claude-code-performance-optimization → claude-code [EXTENDS]
+- claude-code-performance-optimization → performance-benchmarking [REQUIRES]
+- grep-based-search → semantic-search [CONTRASTS]
+- claude-code-performance-optimization → code-indexing [REQUIRES]
 - video-pitch-hiring → direct-outreach-hiring [EXTENDS]
 - video-pitch-hiring → modern-hiring-strategies [EXTENDS]
 - gut-health-supplements → probiotics [EXTENDS]
@@ -678,6 +776,75 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- data-drift
+- production-ai-systems
+- hallucination-detection
+- embedding-model-monitoring
+- freebuff
+- ai-coding-assistants
+- performance-optimization
+- npm-global-packages
+- tamil-tech-education
+- localized-ai-training
+- enterprise-development-anti-patterns
+- prompt-reliability-metrics
+- systematic-failure-analysis
+- vulnerability-scanning
+- penetration-testing
+- dual-use-ai-tools
+- context-stack-architecture
+- conversation-design
+- system-architecture
+- anthropic
+- chatbot-evolution
+- ui-automation
+- screen-reading-technology
+- zero-setup-deployment
+- meta-prompting
+- ai-tool-efficiency
+- cross-platform-optimization
+- anthropic-educational-initiatives
+- free-ai-learning
+- ai-education-democratization
+- skill-architecture
+- instruction-design-patterns
+- meditation-techniques
+- anxiety-management
+- yoga-practices
+- self-regulation-techniques
+- estate-planning-india
+- retail-investor-protection
+- step-up-sips
+- rupee-cost-averaging
+- investment-behavioral-psychology
+- inflation-protection-investing
+- infrastructure-investment-trusts
+- dividend-income-investing
+- fixed-deposit-alternatives
+- reit-vs-invit-comparison
+- infrastructure-asset-valuation
+- community-skills
+- practical-ai-applications
+- video-based-ai-education
+- social-media-amplification
+- user-generated-content
+- sleep-ergonomics
+- chronic-pain-management
+- tamil-medical-practices
+- sleep-hygiene
+- memory-foam-properties
+- innerspring-technology
+- latex-materials
+- hybrid-mattress-design
+- content-quality-metrics
+- platform-spam-detection
+- creator-economy-impacts
+- agent-role-design
+- adversarial-validation
+- context-reset-patterns
+- multi-agent-workflows
+- hidden-settings
+- performance-tuning
 - hiring-differentiation
 - job-market-competition
 - employer-branding

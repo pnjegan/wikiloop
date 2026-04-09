@@ -8,7 +8,8 @@ tags: [coding, business]
 signal_score: 4
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:00:57.617033+00:00
 ---
 
 # There’s a GitHub repo called MoneyPrinter with 20k+ stars. Its entire purpose is

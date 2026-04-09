@@ -8,7 +8,8 @@ tags: []
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:01:16.202611+00:00
 ---
 
 # எந்த மெத்தை முதுகு வலிக்கு நல்லது? மருத்துவரின் பதில்! 

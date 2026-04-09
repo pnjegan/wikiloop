@@ -8,7 +8,8 @@ tags: []
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:02:29.862744+00:00
 ---
 
 # SEBI-யின் புதிய திட்டம் – வாரிசுகளுக்கு பங்குகள் மாற்றம் இனி எளிதாகும்!

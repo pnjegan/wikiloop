@@ -8,7 +8,8 @@ tags: [learning, entertainment]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:02:45.107482+00:00
 ---
 
 # Anon, if you've never done it, do breath work. 

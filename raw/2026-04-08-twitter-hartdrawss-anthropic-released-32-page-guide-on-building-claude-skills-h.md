@@ -8,7 +8,8 @@ tags: [ai, news, info]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:03:01.697991+00:00
 ---
 
 # Anthropic released 32-page guide on building Claude Skills

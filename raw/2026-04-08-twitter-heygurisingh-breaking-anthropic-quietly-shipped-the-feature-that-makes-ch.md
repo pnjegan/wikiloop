@@ -8,7 +8,8 @@ tags: [ai, news]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:03:51.966578+00:00
 ---
 
 # BREAKING: Anthropic quietly shipped the feature that makes ChatGPT look like a c

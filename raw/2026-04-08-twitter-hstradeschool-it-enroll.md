@@ -8,7 +8,8 @@ tags: [ai, coding, tools]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:05:18.917233+00:00
 ---
 
 # IT துறையில் இருந்தால், இந்த வாரம் உங்களுக்கு நேரம்  இருந்தால் இதில் enroll செய்த

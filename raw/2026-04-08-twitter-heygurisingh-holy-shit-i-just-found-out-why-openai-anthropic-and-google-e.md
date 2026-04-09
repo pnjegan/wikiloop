@@ -8,7 +8,8 @@ tags: [ai, info]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:04:10.443250+00:00
 ---
 
 # Holy shit… I just found out why OpenAI, Anthropic, and Google engineers never wo

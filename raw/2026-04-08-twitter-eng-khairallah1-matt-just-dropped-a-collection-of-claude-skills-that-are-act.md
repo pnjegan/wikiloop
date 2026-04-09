@@ -8,7 +8,8 @@ tags: [ai, useful]
 signal_score: 4
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:01:34.310095+00:00
 ---
 
 # Matt just dropped a collection of Claude skills that are actually useful for eve

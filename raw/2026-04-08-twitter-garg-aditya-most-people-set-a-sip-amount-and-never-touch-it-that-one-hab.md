@@ -8,7 +8,8 @@ tags: [business]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:02:13.724943+00:00
 ---
 
 # Most people set a SIP amount and never touch it.

@@ -8,7 +8,8 @@ tags: [ai, news, info]
 signal_score: 6
 key_insight: ""
 action: read_later
-compiled: false
+compiled: true
+compiled_at: 2026-04-09T02:04:44.762602+00:00
 ---
 
 # BREAKING: Andrej Karpathy just built a method that improves AI skills automatica
