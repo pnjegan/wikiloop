@@ -1,0 +1,27 @@
+# Questions History
+
+- [2026-04-04] resolved:true runs:1 What are the five domains of the CCAF (Certified Claude AI Foundation) exam and what topics does each domain cover?
+- [2026-04-04] resolved:true runs:1 What is MCP (Model Context Protocol) and how does it enable more sophisticated tool integration compared to basic function calling?
+- [2026-04-04] resolved:true runs:1 How does context management work at scale in production AI systems and what are the key strategies for maintaining coherent conversations?
+- [2026-04-04] resolved:true runs:1 What is the architectural difference between subagents and orchestrators in multi-agent systems and when should each pattern be used?
+- [2026-04-04] resolved:true runs:1 How do you design effective tools for Claude that follow best practices for reliability, error handling, and user experience?
+- [2026-04-04] resolved:true runs:1 What are the architectural differences between subagents and orchestrators in Claude systems, and how do they coordinate task delegation?
+- [2026-04-04] resolved:false runs:4 [ESCALATED] How does context management scale across multi-session workflows and what are the key patterns for context recovery and editing?
+- [2026-04-04] resolved:true runs:1 What is the Model Context Protocol specification and how does it differ from traditional tool use in terms of transport mechanisms, security, and schema design?
+- [2026-04-04] resolved:false runs:4 [ESCALATED] What are the complete five domains of the CCAF certification exam and how do they structure agent development competencies?
+- [2026-04-04] resolved:false runs:4 [ESCALATED] How does Claude's agentic loop implement decision-theory principles and what are the specific read-decide-execute-evaluate-continue mechanisms in production?
+- [2026-04-04] resolved:false runs:3 [ESCALATED] What are the five domains of the Claude Certified Architect Foundation (CCAF) exam and what specific competencies does each domain assess?
+- [2026-04-04] resolved:true runs:1 How does the Model Context Protocol (MCP) differ from traditional tool use patterns, and what specific advantages does its client-server architecture provide for agentic workflows?
+- [2026-04-04] resolved:true runs:1 What is the architectural difference between Claude Code subagents and orchestrators, and how do they handle context isolation and task delegation differently?
+- [2026-04-04] resolved:false runs:3 [ESCALATED] How does context management scale in production Claude systems, and what are the key strategies for handling context degradation, token budgeting, and multi-session workflows?
+- [2026-04-04] resolved:false runs:3 [ESCALATED] What are the security implications and implementation patterns for Claude hooks in production environments, including validation patterns and permission systems?
+- [2026-04-04] resolved:false runs:2 What is the Model Context Protocol (MCP) architecture and how does it enable standardized tool integration across AI applications?
+- [2026-04-04] resolved:false runs:2 How do Claude Code hooks integrate with production AI safety patterns and what are the security implications?
+- [2026-04-04] resolved:true runs:1 What are the core components and lifecycle stages of agentic loops in production AI systems?
+- [2026-04-04] resolved:false runs:2 How does context window management work at scale with 1M+ token limits and what optimization strategies prevent degradation?
+- [2026-04-04] resolved:false runs:2 What are the authentication and security frameworks required for multi-agent systems using MCP in production environments?
+- [2026-04-10] resolved:false runs:1 How do MCP servers implement authentication and authorization patterns for multi-agent systems in production environments, and what are the security considerations for token delegation and credential translation?
+- [2026-04-10] resolved:false runs:1 What are the best practices for implementing server-side context compaction and thinking block management in Claude applications with 1M+ token contexts to prevent context degradation?
+- [2026-04-10] resolved:false runs:1 How does the Model Context Protocol enable standardized tool integration across agentic workflows, and what are the practical patterns for implementing MCP tool discovery and runtime capability negotiation?
+- [2026-04-10] resolved:false runs:1 What are the implementation patterns for Claude Code hooks in production AI systems, including event-driven workflows, hook security validation, and deterministic AI control mechanisms?
+- [2026-04-10] resolved:false runs:1 How do you design and implement effective tool schemas for agentic systems using JSON Schema validation, including parallel tool execution patterns, tool result formatting, and error handling strategies?
