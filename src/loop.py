@@ -161,10 +161,12 @@ def rank_by_expected_impact(docs: list[Path]) -> list[Path]:
 
 
 def safe_stage(repo: git.Repo) -> None:
-    """Stage only SAFE_STAGE_PATHS. Never stages .claude/, .dev-cdc/, .env, logs/."""
+    """Stage only SAFE_STAGE_PATHS. Never stages .claude/, .dev-cdc/, .env, logs/.
+    Uses -f to force-add paths that may be in .gitignore (wiki/, raw/ are gitignored
+    for GitHub but tracked locally for the commit-or-reset gate)."""
     for p in SAFE_STAGE_PATHS:
         if (WIKILOOP_ROOT / p).exists():
-            repo.git.add(p)
+            repo.git.add('-f', p)
 
 
 def update_memory(final_score: WikiScore, baseline_total: float, results: list[LoopResult]) -> None:

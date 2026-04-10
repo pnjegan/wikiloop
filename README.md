@@ -82,6 +82,40 @@ python src/cli.py domain add --url URL # add documentation
 python src/cli.py config --show       # LLM provider status
 ```
 
+## Real Example — Databricks (tested April 10, 2026)
+
+We tested WikiLoop on Databricks — a domain with zero prior knowledge in the wiki.
+
+**Setup:** Added domain and ingested 5 docs from docs.databricks.com/llms.txt (introduction, ETL quickstart, data pipeline, GenAI agent guide). Compiled 4 articles.
+
+**Q: "What is Databricks and what problem does it solve?"**
+
+WikiLoop returned a structured article explaining that Databricks is "a unified, open analytics platform" integrating Apache Spark, Delta Lake, MLflow, and Lakeflow. It listed 7 specific use cases (lakehouse, ETL, ML/AI, warehousing, governance, DevOps, streaming) with concrete technical details for each.
+
+**Verdict: USEFUL.** A newcomer gets a real overview with specific technologies and use cases. Not vague marketing — actual architecture.
+
+**Q: "How is Databricks different from a regular database?"**
+
+Same article hit. Explained the lakehouse concept (combines data warehouse reliability with data lake flexibility), open-source foundations, and specific differentiators (Unity Catalog governance, Auto Loader ingestion, Delta Sharing).
+
+**Verdict: USEFUL.** Answers the question directly with architectural specifics.
+
+**Q: "What should I learn first if I'm new to Databricks?"**
+
+BM25 search returned a non-Databricks article (idea-file-concept.md) because only 4 Databricks articles existed. The search couldn't find a good match.
+
+**Verdict: USELESS for this query.** WikiLoop needs more Databricks docs compiled to answer beginner questions well. With 4 articles it can explain what Databricks IS but can't provide a learning path.
+
+### What we learned
+
+| Metric | Before | After | Change |
+|--------|--------|-------|--------|
+| WikiScore | 0.4678 | 0.4549 | -0.013 (more uncompiled docs = lower coverage) |
+| Databricks articles | 0 | 4 | From nothing to real knowledge |
+| Answer quality | n/a | 2 of 3 useful | Good for "what is it" questions, weak for guidance |
+
+**Honest conclusion:** WikiLoop works for explaining a new domain from official docs. 4 compiled articles were enough to answer "what is X" and "how is X different" questions with real specifics. It failed on "what should I learn first" because that requires a breadth of content the wiki didn't have yet. Crawling 50+ docs and compiling overnight would likely fix this. The system does what it promises — but it needs enough source material to be genuinely useful.
+
 ## Credits
 
 Inspired by [@karpathy](https://x.com/karpathy)'s autoresearch loop.

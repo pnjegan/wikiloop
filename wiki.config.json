@@ -2,7 +2,6 @@
   "_comment": "WikiLoop configuration. Domain is config, not code.",
   "wiki_name": "My Knowledge Base",
   "wiki_description": "A self-improving wiki compiled from your docs and bookmarks",
-
   "domains": [
     {
       "id": "anthropic",
@@ -10,12 +9,26 @@
       "enabled": true,
       "source_type": "llms_txt",
       "source_url": "https://platform.claude.com/llms.txt",
-      "url_filters": ["/build-with-claude/", "/claude-code/", "/agents-and-tools/", "/agent-sdk/"],
+      "url_filters": [
+        "/build-with-claude/",
+        "/claude-code/",
+        "/agents-and-tools/",
+        "/agent-sdk/"
+      ],
       "weight": 3.0,
       "description": "Official Anthropic docs"
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks",
+      "enabled": true,
+      "source_type": "llms_txt",
+      "source_url": "https://docs.databricks.com/llms.txt",
+      "url_filters": [],
+      "weight": 2.0,
+      "description": "Databricks documentation"
     }
   ],
-
   "llm": {
     "provider": "openrouter",
     "model": "anthropic/claude-sonnet-4-5",
@@ -53,12 +66,11 @@
       }
     }
   },
-
   "scorer": {
     "weights": {
       "signal_coverage": 0.35,
       "trust_rate": 0.35,
-      "answer_quality": 0.30
+      "answer_quality": 0.3
     },
     "source_weights": {
       "llms_txt": 3.0,
@@ -72,15 +84,12 @@
       "default": 1.0
     }
   },
-
   "test_queries": [],
-
   "schedules": {
     "loop_cron": "0 2 * * *",
     "heal_cron": "0 3 * * 0",
     "forget_cron": "0 4 * * 0"
   },
-
   "thresholds": {
     "archive_staleness": 0.75,
     "review_staleness": 0.5,
@@ -89,6 +98,5 @@
     "index_max_tokens": 4000,
     "max_iterations": 20
   },
-
   "dry_run": false
 }

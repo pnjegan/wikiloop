@@ -220,8 +220,8 @@ def score_consistency() -> float:
         _logger.info('consistency | uncertain articles: %d', uncertain_count)
 
     result = max(0.0, 1.0 - min(penalty, 0.4))
-    _logger.info('consistency | penalty=%.3f | score=%.4f | synonyms=%d | orphans=%d',
-                 penalty, result, len(synonyms_found), len(orphans))
+    _logger.info('consistency | penalty=%.3f | score=%.4f | duplicates=%d | uncertain=%d',
+                 penalty, result, len(duplicates_found), uncertain_count)
     return result
 
 
