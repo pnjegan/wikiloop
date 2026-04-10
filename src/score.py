@@ -470,7 +470,9 @@ def score_fast() -> WikiScore:
                 snippets_found = entry.get('snippets_found', 0)
                 aq_details.append({'query': query, 'confidence': confidence, 'snippets_found': snippets_found})
                 total_conf += confidence
-            aq_score = total_conf / len(cached_queries) if cached_queries else 0.5
+            aq_score = total_conf / len(cached_queries)
+        else:
+            aq_score = 0.5  # neutral when no ratings and no cache
 
     # WikiScore v2 formula: coverage*0.35 + trust_rate*0.35 + answer_quality*0.30
     total = cov * 0.35 + trust * 0.35 + aq_score * 0.30
