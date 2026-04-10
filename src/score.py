@@ -202,15 +202,18 @@ def score_consistency() -> float:
         except:
             pass
 
-    # Check A: duplicate title detection (>80% word overlap)
+    # Check A: duplicate title detection
+    # Require >= 3 overlapping words AND >= 90% overlap to avoid false positives
+    # on short titles like "agentic loop" matching "claude agentic loop"
     for i in range(len(titles)):
         for j in range(i + 1, len(titles)):
             words_a = titles[i][1]
             words_b = titles[j][1]
-            if not words_a or not words_b:
+            if not words_a or not words_b or min(len(words_a), len(words_b)) < 2:
                 continue
-            overlap = len(words_a & words_b) / min(len(words_a), len(words_b))
-            if overlap >= 0.8:
+            common = words_a & words_b
+            overlap = len(common) / min(len(words_a), len(words_b))
+            if overlap >= 0.9 and len(common) >= 3:
                 penalty += 0.05
                 duplicates_found.append(f"{titles[i][0].name} ≈ {titles[j][0].name}")
 
@@ -219,7 +222,7 @@ def score_consistency() -> float:
     if uncertain_count:
         _logger.info('consistency | uncertain articles: %d', uncertain_count)
 
-    result = max(0.0, 1.0 - min(penalty, 0.4))
+    result = max(0.0, 1.0 - min(penalty, 0.20))
     _logger.info('consistency | penalty=%.3f | score=%.4f | duplicates=%d | uncertain=%d',
                  penalty, result, len(duplicates_found), uncertain_count)
     return result
