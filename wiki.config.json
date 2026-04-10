@@ -30,10 +30,10 @@
     }
   ],
   "llm": {
-    "provider": "openrouter",
-    "model": "anthropic/claude-sonnet-4-5",
-    "api_key_env": "OPENROUTER_API_KEY",
-    "base_url": "https://openrouter.ai/api/v1",
+    "provider": "groq",
+    "model": "llama-3.3-70b-versatile",
+    "api_key_env": "GROQ_API_KEY",
+    "base_url": "https://api.groq.com/openai/v1",
     "fallback_provider": "groq",
     "fallback_model": "llama-3.3-70b-versatile",
     "fallback_api_key_env": "GROQ_API_KEY",
@@ -96,7 +96,7 @@
     "plateau_days": 7,
     "token_budget": 50000,
     "index_max_tokens": 4000,
-    "max_iterations": 20
+    "max_iterations": 10
   },
   "dry_run": false
 }

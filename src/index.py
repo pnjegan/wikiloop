@@ -106,6 +106,14 @@ def update_index(article_path: Path, compile_result: CompileResult) -> IndexDelt
     system_prompt = (_PROMPTS_DIR / 'index_agent.md').read_text(encoding='utf-8')
     index_content = INDEX_PATH.read_text(encoding='utf-8') if INDEX_PATH.exists() else ''
 
+    # Truncate for Groq free tier (12K TPM)
+    article_words = article_content.split()
+    if len(article_words) > 1500:
+        article_content = ' '.join(article_words[:1500]) + '\n[Truncated]'
+    index_words = index_content.split()
+    if len(index_words) > 600:
+        index_content = ' '.join(index_words[:600]) + '\n[Index truncated]'
+
     # Build user prompt with compile_result hint
     user_prompt = (
         f"## Article to index\nPath: {compile_result.file}\n\n{article_content}\n\n"

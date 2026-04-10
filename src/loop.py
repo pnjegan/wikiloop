@@ -307,6 +307,11 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
     # Process each uncompiled doc
     for raw_path in uncompiled:
         ts = datetime.now(timezone.utc).isoformat()
+        # Rate limit: 30s between iterations for Groq free tier (12K TPM)
+        if results:
+            import time as _time
+            _time.sleep(30)
+
         print(f"\n--- Compiling: {raw_path.name} ---")
         _logger.info('iteration | doc=%s', raw_path.name)
 
