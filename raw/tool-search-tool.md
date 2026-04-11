@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-searc
 ingested_at: 2026-04-05T11:00:52.510643+00:00
 file_type: url
 word_count: 2894
-compiled: false
+compiled: true
+compiled_at: 2026-04-11T02:02:11.818500+00:00
 ---
 
 # [no-title]

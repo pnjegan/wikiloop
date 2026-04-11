@@ -112,6 +112,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -221,6 +223,9 @@
 
 
 ## Edges
+- tool search → context management [EXTENDS]
+- deferred loading → tool search [REQUIRES]
+- context management → tool selection accuracy [CONTRASTS]
 - WikiLoop → Bug Audit [EXTENDS]
 - Security → Architecture [REQUIRES]
 - Accuracy → Cost [CONTRASTS]
@@ -1040,6 +1045,7 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- tool catalog management
 - Code Quality
 - Testing
 - SSRF Vulnerability

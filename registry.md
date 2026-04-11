@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/syntheses/2026-04-10-bug-audit.md](wiki/syntheses/2026-04-10-bug-audit.md) — Bug audit report for WikiLoop identifying 47 bugs across 13 modules with 3 critical, 12 high, 18 medium, and 14 low severity issues | concepts: WikiLoop, Bug Audit, Security, Architecture, Accuracy, Cost | confidence: 0.95
+- [wiki/concepts/tool-search-tool.md](wiki/concepts/tool-search-tool.md) — Tool search enables Claude to dynamically discover and load tools on-demand, solving context bloat and tool selection accuracy issues. | concepts: tool search, deferred loading, context management | confidence: 0.95
