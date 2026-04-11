@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/server-tools.md](wiki/concepts/server-tools.md) — Server tools for interacting with external services in a secure and controlled manner | concepts: server tools, web search, web fetch, ZDR, domain filtering | confidence: 0.95
+- [wiki/concepts/structured-outputs.md](wiki/concepts/structured-outputs.md) — Structured outputs ensure Claude's responses are valid JSON, preventing parsing errors and schema violations. | concepts: structured-outputs, json-outputs, strict-tool-use | confidence: 0.95

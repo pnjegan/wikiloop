@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/build-with-claude/structured-outputs
 ingested_at: 2026-04-05T11:01:16.664886+00:00
 file_type: url
 word_count: 8394
-compiled: false
+compiled: true
+compiled_at: 2026-04-11T02:04:08.616060+00:00
 ---
 
 # [no-title]

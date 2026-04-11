@@ -111,6 +111,12 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
+
+
 
 
 
@@ -219,6 +225,17 @@
 
 
 ## Edges
+- structured-outputs → json-outputs [EXTENDS]
+- structured-outputs → strict-tool-use [CONTRASTS]
+- structured-outputs → api-design [REQUIRES]
+- tool search → context management [EXTENDS]
+- deferred loading → tool search [REQUIRES]
+- context management → tool selection accuracy [CONTRASTS]
+- WikiLoop → Bug Audit [EXTENDS]
+- Security → Architecture [REQUIRES]
+- Accuracy → Cost [CONTRASTS]
+- Bug Audit → Security [REQUIRES]
+- Architecture → Accuracy [EXTENDS]
 - server tools → web search [EXTENDS]
 - server tools → web fetch [EXTENDS]
 - ZDR → server tools [REQUIRES]
@@ -1033,6 +1050,14 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- error-handling
+- schema-validation
+- tool catalog management
+- Code Quality
+- Testing
+- SSRF Vulnerability
+- Circular Import Risk
+- Unbounded LLM Cost Exposure
 - security considerations
 - code execution
 - schema-design

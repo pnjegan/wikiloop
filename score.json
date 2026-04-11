@@ -1,9 +1,9 @@
 {
-  "coverage": 0.7245,
+  "coverage": 0.7477,
   "consistency": 0.8,
-  "trust_rate": 0.0166,
-  "answer_quality": 0.5927,
-  "total": 0.4372,
+  "trust_rate": 0.0163,
+  "answer_quality": 0.6745,
+  "total": 0.4698,
   "details": {
     "raw_files": 226,
     "test_queries": "auto",
@@ -20,7 +20,7 @@
       },
       {
         "query": "*This directly addresses the 0.30 and 0.50 scored queries about multi-agent MCP security, connecting isolated concepts (authentication, security-protocols, mcp-security-considerations, token-delegation, credential-translation) with the growing multi-agent orchestration patterns that currently lack security integration.*",
-        "confidence": 0.25,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
@@ -30,22 +30,22 @@
       },
       {
         "query": "*This fills the 0.50 scored gap around context-degradation-analysis, server-side-compaction, and thinking-block-management while connecting to cost-optimization patterns and the new context-window-optimization capabilities.*",
-        "confidence": 0.85,
+        "confidence": 1.0,
         "snippets_found": 5
       },
       {
         "query": "How does the Model Context Protocol enable standardized tool integration across agentic workflows, and what are the practical patterns for implementing MCP tool discovery and runtime capability negotiation?",
-        "confidence": 0.4,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
         "query": "*This addresses the 0.15 scored query connecting isolated MCP concepts (runtime-capability-discovery, tool-discovery, n-m-integration-problem) to broader tool-design and agentic-workflow patterns that are currently underspecified.*",
-        "confidence": 0.35,
+        "confidence": 0.15,
         "snippets_found": 5
       },
       {
         "query": "What are the implementation patterns for Claude Code hooks in production AI systems, including event-driven workflows, hook security validation, and deterministic AI control mechanisms?",
-        "confidence": 0.85,
+        "confidence": 0.8,
         "snippets_found": 5
       },
       {
@@ -60,10 +60,10 @@
       },
       {
         "query": "*This connects the isolated tool-design concepts (json-schema, parallel-tool-use, tool-result-formatting, error-handling) with the foundational agentic-loop and autonomous-systems patterns while filling gaps in tool-choice, schema-design, and tool-execution-security.*",
-        "confidence": 0.95,
+        "confidence": 1.0,
         "snippets_found": 5
       }
     ]
   },
-  "scored_at": "2026-04-10T12:54:07.620733+00:00"
+  "scored_at": "2026-04-11T02:06:01.987940+00:00"
 }
