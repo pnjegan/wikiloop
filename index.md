@@ -113,6 +113,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -223,6 +225,9 @@
 
 
 ## Edges
+- structured-outputs → json-outputs [EXTENDS]
+- structured-outputs → strict-tool-use [CONTRASTS]
+- structured-outputs → api-design [REQUIRES]
 - tool search → context management [EXTENDS]
 - deferred loading → tool search [REQUIRES]
 - context management → tool selection accuracy [CONTRASTS]
@@ -1045,6 +1050,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- error-handling
+- schema-validation
 - tool catalog management
 - Code Quality
 - Testing
