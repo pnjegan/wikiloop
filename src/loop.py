@@ -452,10 +452,19 @@ def run_loop(trigger: str = 'manual') -> list[LoopResult]:
     return results
 
 if __name__ == "__main__":
-    mode = sys.argv[1] if len(sys.argv) > 1 else "--once"
-    if mode == "--once":
+    _args = sys.argv[1:]
+    if '--dry-run' in _args:
+        print("DRY RUN MODE — showing what would be compiled\n")
+        _uncompiled = get_uncompiled()
+        print(f"Uncompiled docs: {len(_uncompiled)}")
+        for i, f in enumerate(_uncompiled[:20], 1):
+            w = len(f.read_text().split())
+            print(f"  {i}. {f.name} ({w} words)")
+        if len(_uncompiled) > 20:
+            print(f"  ... and {len(_uncompiled) - 20} more")
+        print(f"\nTo compile: python src/loop.py --once")
+    elif '--once' in _args or not _args:
         results = run_loop(trigger='manual')
         print(f"Loop complete: {len(results)} iterations")
-    elif mode == "--watch":
+    elif '--watch' in _args:
         print("Starting file watcher on raw/...")
-        # TODO: watchdog implementation

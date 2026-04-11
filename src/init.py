@@ -151,4 +151,24 @@ def main():
 
 
 if __name__ == '__main__':
+    import sys as _sys
+    if '--help' in _sys.argv or '-h' in _sys.argv:
+        print("WikiLoop Setup Wizard\n")
+        print("Usage: python src/init.py [options]\n")
+        print("Options:")
+        print("  --help, -h    Show this help\n")
+        print("What the wizard does:")
+        print("  1. Names your wiki")
+        print("  2. Adds your first domain")
+        print("  3. Configures your LLM provider")
+        print("  4. Optionally crawls your domain docs\n")
+        print("After setup:")
+        print("  python src/loop.py --once           Compile first batch")
+        print("  python src/cli.py score             Check WikiScore")
+        print('  python src/cli.py ask "question"    Ask your wiki')
+        _sys.exit(0)
+    if not _sys.stdin.isatty():
+        print("WikiLoop init requires interactive mode.")
+        print("Run: python src/init.py --help")
+        _sys.exit(1)
     main()

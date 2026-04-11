@@ -383,6 +383,32 @@ def _cmd_read(args: list[str]) -> None:
         print(f"Error: {e}")
 
 
+def extract_domain_id(url: str) -> str:
+    """Extract meaningful domain ID from URL. docs.snowflake.com -> snowflake."""
+    from urllib.parse import urlparse
+    hostname = urlparse(url).hostname or ''
+    parts = hostname.split('.')
+    skip = {'docs', 'developer', 'developers', 'dev', 'api', 'platform',
+            'learn', 'help', 'support', 'www', 'cloud',
+            'com', 'org', 'io', 'net', 'ai', 'dev'}
+    meaningful = [p for p in parts if p not in skip and len(p) > 2]
+    if meaningful:
+        return meaningful[0].lower().replace('-', '_')
+    if len(parts) >= 2:
+        return parts[-2].lower().replace('-', '_')
+    return parts[0].lower()
+
+
+def _strip_frontmatter(text: str) -> str:
+    """Remove YAML frontmatter from article content."""
+    text = text.strip()
+    if text.startswith('---'):
+        end = text.find('---', 3)
+        if end != -1:
+            return text[end + 3:].strip()
+    return text
+
+
 def _save_rating(query: str, rating: int, article_path: str) -> None:
     """Save user rating of an answer to ratings.json. Keeps last 100."""
     ratings_file = WIKILOOP_ROOT / 'ratings.json'
@@ -430,7 +456,7 @@ def _cmd_ask(args: list[str]) -> None:
     print(f"Best match: {best.path} (score: {best.score:.0f})\n")
     try:
         content = fetch_article(best.path)
-        print(content)
+        print(_strip_frontmatter(content))
     except FileNotFoundError:
         print(f"Error: could not read {best.path}")
 
@@ -579,7 +605,7 @@ def _cmd_domain(args: list[str]) -> None:
             # Auto-detect from URL
             from urllib.parse import urlparse
             parsed = urlparse(url)
-            domain_id = parsed.netloc.replace('www.', '').split('.')[0]
+            domain_id = extract_domain_id(url)
             if 'llms.txt' in url:
                 source_type = 'llms_txt'
             elif 'sitemap' in url:
