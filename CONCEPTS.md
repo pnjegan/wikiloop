@@ -8,7 +8,7 @@ This isn't a search problem. You could grep your notes. It's a compounding probl
 
 ## The Original Idea — Karpathy's Tweet
 
-In early 2025, Andrej Karpathy described a simple pattern: dump raw articles into a folder, have an LLM read them and compile structured wiki articles, and let the wiki grow over time. No vector database, no RAG pipeline — the LLM reads its own index to decide where new knowledge fits.
+In April 2026, Andrej Karpathy described a simple pattern: dump raw articles into a folder, have an LLM read them and compile structured wiki articles, and let the wiki grow over time. No vector database, no RAG pipeline — the LLM reads its own index to decide where new knowledge fits.
 
 This was a good idea but not a product. Three things were missing. First, no quality gate — how do you know if the wiki got better or worse after adding an article? Second, no outer loop — the system waits for you to manually add documents. Third, no forcing function — the wiki exists but nothing reminds you to actually use it.
 
