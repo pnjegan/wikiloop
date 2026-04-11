@@ -111,6 +111,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -219,6 +221,11 @@
 
 
 ## Edges
+- WikiLoop → Bug Audit [EXTENDS]
+- Security → Architecture [REQUIRES]
+- Accuracy → Cost [CONTRASTS]
+- Bug Audit → Security [REQUIRES]
+- Architecture → Accuracy [EXTENDS]
 - server tools → web search [EXTENDS]
 - server tools → web fetch [EXTENDS]
 - ZDR → server tools [REQUIRES]
@@ -1033,6 +1040,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- Code Quality
+- Testing
+- SSRF Vulnerability
+- Circular Import Risk
+- Unbounded LLM Cost Exposure
 - security considerations
 - code execution
 - schema-design
