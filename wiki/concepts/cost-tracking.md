@@ -1,6 +1,6 @@
 ---
-explored: false
 confidence: high
+explored: true
 wiki_role: article
 ---
 
