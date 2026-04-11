@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/agent-sdk/mcp.md
 ingested_at: 2026-04-05T11:00:17.363901+00:00
 file_type: url
 word_count: 2387
-compiled: false
+compiled: true
+compiled_at: 2026-04-11T12:47:26.757153+00:00
 ---
 
 # [no-title]

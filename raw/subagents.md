@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/agent-sdk/subagents.md
 ingested_at: 2026-04-05T11:00:28.489307+00:00
 file_type: url
 word_count: 3167
-compiled: false
+compiled: true
+compiled_at: 2026-04-11T12:48:01.961227+00:00
 ---
 
 # [no-title]

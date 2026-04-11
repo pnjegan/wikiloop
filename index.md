@@ -114,6 +114,14 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
+
+
+
 
 
 
@@ -225,6 +233,24 @@
 
 
 ## Edges
+- Claude Agent SDK → Migration Guide [REQUIRES]
+- Claude Code SDK → Claude Agent SDK [EXTENDS]
+- CLAUDE.md → output styles [EXTENDS]
+- systemPrompt → custom system prompts [REQUIRES]
+- modifying system prompts → Claude [EXTENDS]
+- subagents → context isolation [EXTENDS]
+- subagents → parallelization [EXTENDS]
+- subagents → specialized instructions and knowledge [EXTENDS]
+- subagents → tool restrictions [EXTENDS]
+- subagents → main agent [CONTRASTS]
+- subagents → main agent [REQUIRES]
+- subagents → main agent [CITES]
+- MCP → AI Agents [EXTENDS]
+- MCP → External Tools [REQUIRES]
+- MCP → Data Sources [REQUIRES]
+- MCP → APIs [CITES]
+- MCP → GitHub [CITES]
+- MCP → Slack [CITES]
 - structured-outputs → json-outputs [EXTENDS]
 - structured-outputs → strict-tool-use [CONTRASTS]
 - structured-outputs → api-design [REQUIRES]
@@ -1050,6 +1076,18 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- Custom Tools
+- MCP Integration
+- advanced prompt customization
+- Claude SDK limitations
+- subagent security
+- subagent scalability
+- subagent debugging
+- stdio
+- SSE
+- SDK MCP Servers
+- MCP Tool Search
+- Authentication methods
 - error-handling
 - schema-validation
 - tool catalog management

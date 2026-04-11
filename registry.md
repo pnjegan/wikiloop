@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/structured-outputs.md](wiki/concepts/structured-outputs.md) — Structured outputs ensure Claude's responses are valid JSON, preventing parsing errors and schema violations. | concepts: structured-outputs, json-outputs, strict-tool-use | confidence: 0.95
+- [wiki/concepts/migration-guide.md](wiki/concepts/migration-guide.md) — Migration guide from Claude Code SDK to Claude Agent SDK | concepts: Claude Agent SDK, Migration Guide, AI Agents | confidence: 0.95
