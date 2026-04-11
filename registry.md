@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/mcp.md](wiki/concepts/mcp.md) — The Model Context Protocol (MCP) is an open standard for connecting AI agents to external tools and data sources | concepts: MCP, AI Agents, External Tools, Data Sources | confidence: 0.95
+- [wiki/concepts/subagents.md](wiki/concepts/subagents.md) — Subagents are separate agent instances that can be spawned to handle focused subtasks, providing benefits such as context isolation, parallelization, specialized instructions and knowledge, and tool restrictions. | concepts: subagents, context isolation, parallelization, specialized instructions and knowledge, tool restrictions, main agent | confidence: 0.95

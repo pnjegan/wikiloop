@@ -115,6 +115,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -227,6 +229,13 @@
 
 
 ## Edges
+- subagents → context isolation [EXTENDS]
+- subagents → parallelization [EXTENDS]
+- subagents → specialized instructions and knowledge [EXTENDS]
+- subagents → tool restrictions [EXTENDS]
+- subagents → main agent [CONTRASTS]
+- subagents → main agent [REQUIRES]
+- subagents → main agent [CITES]
 - MCP → AI Agents [EXTENDS]
 - MCP → External Tools [REQUIRES]
 - MCP → Data Sources [REQUIRES]
@@ -1058,6 +1067,9 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- subagent security
+- subagent scalability
+- subagent debugging
 - stdio
 - SSE
 - SDK MCP Servers
