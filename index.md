@@ -117,6 +117,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -231,6 +233,8 @@
 
 
 ## Edges
+- Claude Agent SDK → Migration Guide [REQUIRES]
+- Claude Code SDK → Claude Agent SDK [EXTENDS]
 - CLAUDE.md → output styles [EXTENDS]
 - systemPrompt → custom system prompts [REQUIRES]
 - modifying system prompts → Claude [EXTENDS]
@@ -1072,6 +1076,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- Custom Tools
+- MCP Integration
 - advanced prompt customization
 - Claude SDK limitations
 - subagent security

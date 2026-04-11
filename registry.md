@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/modifying-system-prompts.md](wiki/concepts/modifying-system-prompts.md) — Modifying system prompts in Claude for custom behavior | concepts: CLAUDE.md, output styles, systemPrompt, custom system prompts | confidence: 0.95
+- [wiki/concepts/migration-guide.md](wiki/concepts/migration-guide.md) — Migration guide from Claude Code SDK to Claude Agent SDK | concepts: Claude Agent SDK, Migration Guide, AI Agents | confidence: 0.95

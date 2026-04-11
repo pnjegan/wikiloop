@@ -3,7 +3,8 @@ source: https://platform.claude.com/docs/en/agent-sdk/migration-guide.md
 ingested_at: 2026-04-05T11:00:18.098807+00:00
 file_type: url
 word_count: 1129
-compiled: false
+compiled: true
+compiled_at: 2026-04-11T12:49:09.946876+00:00
 ---
 
 # [no-title]
