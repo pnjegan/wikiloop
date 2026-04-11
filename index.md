@@ -116,6 +116,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -229,6 +231,9 @@
 
 
 ## Edges
+- CLAUDE.md → output styles [EXTENDS]
+- systemPrompt → custom system prompts [REQUIRES]
+- modifying system prompts → Claude [EXTENDS]
 - subagents → context isolation [EXTENDS]
 - subagents → parallelization [EXTENDS]
 - subagents → specialized instructions and knowledge [EXTENDS]
@@ -1067,6 +1072,8 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- advanced prompt customization
+- Claude SDK limitations
 - subagent security
 - subagent scalability
 - subagent debugging
