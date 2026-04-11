@@ -2,4 +2,4 @@
 
 ## Article Entries
 
-- [wiki/concepts/structured-outputs.md](wiki/concepts/structured-outputs.md) — Structured outputs ensure Claude's responses are valid JSON, preventing parsing errors and schema violations. | concepts: structured-outputs, json-outputs, strict-tool-use | confidence: 0.95
+- [wiki/concepts/mcp.md](wiki/concepts/mcp.md) — The Model Context Protocol (MCP) is an open standard for connecting AI agents to external tools and data sources | concepts: MCP, AI Agents, External Tools, Data Sources | confidence: 0.95

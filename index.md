@@ -114,6 +114,8 @@
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
 <!-- See registry.md for full article list -->
+<!-- See registry.md for full article list -->
+
 
 
 
@@ -225,6 +227,12 @@
 
 
 ## Edges
+- MCP → AI Agents [EXTENDS]
+- MCP → External Tools [REQUIRES]
+- MCP → Data Sources [REQUIRES]
+- MCP → APIs [CITES]
+- MCP → GitHub [CITES]
+- MCP → Slack [CITES]
 - structured-outputs → json-outputs [EXTENDS]
 - structured-outputs → strict-tool-use [CONTRASTS]
 - structured-outputs → api-design [REQUIRES]
@@ -1050,6 +1058,11 @@
 - agentic-loop → prompt-engineering [REQUIRES]
 
 ## Gaps
+- stdio
+- SSE
+- SDK MCP Servers
+- MCP Tool Search
+- Authentication methods
 - error-handling
 - schema-validation
 - tool catalog management
