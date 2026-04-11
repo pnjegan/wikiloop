@@ -524,3 +524,12 @@ def score() -> WikiScore:
     _logger.info('scored | cov=%.2f con=%.2f trust=%.2f aq=%.2f total=%.2f',
                  ws.coverage, ws.consistency, ws.trust_rate, ws.answer_quality, ws.total)
     return ws
+
+
+if __name__ == '__main__':
+    ws = score()
+    print(f'WikiScore: {ws.total:.4f}')
+    print(f'  Signal Coverage:  {ws.coverage:.4f}  (x0.35)')
+    print(f'  Consistency:      {ws.consistency:.4f}  (diagnostic)')
+    print(f'  Trust Rate:       {ws.trust_rate:.4f}  (x0.35)')
+    print(f'  Answer Quality:   {ws.answer_quality:.4f}  (x0.30)')

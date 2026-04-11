@@ -481,7 +481,13 @@ def _cmd_ask(args: list[str]) -> None:
 
 
 def _cmd_score(args: list[str]) -> None:
-    """Handle: cli.py score"""
+    """Handle: cli.py score — always recomputes fresh"""
+    import subprocess, sys
+    result = subprocess.run(
+        [sys.executable, str(WIKILOOP_ROOT / 'src' / 'score.py')],
+        cwd=str(WIKILOOP_ROOT),
+        capture_output=True, text=True
+    )
     s = get_score()
     if not s:
         print("No score.json found. Run: python src/score.py")
