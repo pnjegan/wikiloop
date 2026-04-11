@@ -16,3 +16,4 @@ Generated: 2026-04-10T10:05:21.475953+00:00
 5. How do you design and implement effective tool schemas for agentic systems using JSON Schema validation, including parallel tool execution patterns, tool result formatting, and error handling strategies?
    *This connects the isolated tool-design concepts (json-schema, parallel-tool-use, tool-result-formatting, error-handling) with the foundational agentic-loop and autonomous-systems patterns while filling gaps in tool-choice, schema-design, and tool-execution-security.*
 
+- HIGH PRIORITY: what is prompt caching threshold — returned wrong article (wiki/concepts/server-side-compaction.md)
